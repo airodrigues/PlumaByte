@@ -1,0 +1,16 @@
+# Dados locais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.log
+*.tmp
+*.zip
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

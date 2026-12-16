@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PlumaByte · Estudo de marca</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111216;color:#f8f8fa;font:14px system-ui;display:grid;grid-template-rows:1fr auto;height:100vh;height:100dvh}
+main{min-height:0;position:relative;cursor:zoom-in}main img{position:absolute;width:100%;height:100%;object-fit:contain}main:fullscreen{background:var(--paper);cursor:zoom-out}footer{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:14px 3vw;border-top:1px solid #ffffff20}nav{display:flex;gap:8px}button{cursor:pointer;border:none;background:none;color:white;font:inherit;padding:0}button img{width:clamp(44px,10vw,102px);display:block;border-radius:5px;opacity:.61}button:hover img,button[aria-pressed=true] img{opacity:1}button[aria-pressed=true] img{outline:2px solid white;outline-offset:2px}
+output{font-weight:580;min-width:180px}span{color:#adb1bd;font:12px monospace;margin-right:12px}#full{border:1px solid #51545e;border-radius:22px;padding:10px 17px}#full:hover{background:#32343a}
+@media(max-width:880px){footer{display:grid;grid-template-columns:1fr auto;gap:14px;padding:12px 4vw}nav{grid-row:1;grid-column:1/-1;justify-content:space-between}button img{width:16vw}#full{padding:7px 12px}output{min-width:auto}}
+@media(max-height:500px){footer{display:flex;gap:8px;padding:9px}button img{width:8vw}output{min-width:auto;font-size:12px}span{display:none}#full{font-size:12px;padding:7px}}
+</style>
+<main title="Clique para alternar a tela cheia. Use ← ou → para mudar de proposta."><img id="hero" src="01-beija-flor.png" alt="PlumaByte — Light software. Big impact."></main>
+<footer><output aria-live="polite"></output><nav aria-label="Escolha a proposta"><button title="Beija-flor digital"><img src="01-beija-flor.png" alt="Beija-flor digital"></button><button title="Pena de arara"><img src="02-pena.png" alt="Pena de arara"></button><button title="Tucano elétrico"><img src="03-tucano.png" alt="Tucano elétrico"></button><button title="Onça e ouro"><img src="04-onca.png" alt="Onça e ouro"></button><button title="Capivara de feltro"><img src="05-capivara.png" alt="Capivara de feltro"></button></nav><button id="full">Tela cheia ↗</button></footer>
+<script>
+const items=[...document.querySelectorAll("nav button")],hero=document.querySelector("#hero"),stage=document.querySelector("main");let index=0;
+function show(i){index=(i+5)%5;const pic=items[index].firstElementChild;hero.src=pic.src;hero.alt="PlumaByte — Light software. Big impact. "+pic.alt;document.querySelector('output').innerHTML='<span>0'+(index+1)+' / 05</span>'+pic.alt;items.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===index)));stage.style.setProperty('--paper',['#000513','#fffcfc','#0500ee','#000','#d0f5d5'][index])}
+items.forEach((b,i)=>b.onclick=()=>show(i));show(0);
+async function full(){try{if(document.fullscreenElement)await document.exitFullscreen();else await stage.requestFullscreen()}catch{window.open(hero.src,'_blank','noopener')}}
+document.querySelector('#full').onclick=stage.onclick=full;
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1);if(/^[1-5]$/.test(e.key))show(Number(e.key)-1);if(e.key==='f')full()});
+let x;stage.addEventListener('touchstart',e=>x=e.touches[0].clientX,{passive:true});stage.addEventListener('touchend',e=>{let d=e.changedTouches[0].clientX-x;if(Math.abs(d)>45){e.preventDefault();show(index+(d<0?1:-1))}},{passive:false});
+</script></html>

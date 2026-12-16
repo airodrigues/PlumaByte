@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+# Preservar exatamente os estudos históricos e os arquivos de licença.
+experiments/** -text
+brand/fonts/*.txt -text
+experiments/mockups/* whitespace=cr-at-eol

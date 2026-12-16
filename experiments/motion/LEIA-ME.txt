@@ -1,0 +1,9 @@
+PlumaByte · Light software. Big impact.
+
+Abra dist/index.html diretamente no navegador. A página funciona sem servidor, sem CDN e sem instalação.
+
+Mova o ponteiro na pluma ou no nome. Clique ou toque para dispersar os pixels. Troque de visual pelas cores, pela roda do mouse, pelas setas ou pelas teclas 1 a 5. No celular, deslize na horizontal. Use o botão no topo para pausar ou retomar o efeito. A página começa pausada se a preferência do sistema for reduzir movimentos.
+
+As variantes são Cobalt, Aurora, Scarlet, Mosaic e Gold. Representam um estudo interativo da mesma pena.
+
+Para editar, use page.html para a interface e feather.js para o desenho e a interação. Para montar novamente o arquivo autônomo, execute node build.mjs nesta pasta. A fonte Plus Jakarta Sans acompanha sua licença em OFL.txt.
