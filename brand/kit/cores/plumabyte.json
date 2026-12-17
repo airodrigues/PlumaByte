@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Cream",
+    "colors": {
+      "background": "#F6F3E9",
+      "title": "#181816",
+      "tagline": "#181816",
+      "hint": "#181816",
+      "shaft": "#68E6FF",
+      "upper-1": "#392794",
+      "upper-2": "#6333EC",
+      "upper-3": "#135BE3",
+      "upper-4": "#00BFC9",
+      "upper-5": "#00A5CE",
+      "upper-6": "#006DBF",
+      "lower-1": "#682278",
+      "lower-2": "#EB2682",
+      "lower-3": "#A020D3",
+      "lower-4": "#6032E8",
+      "lower-5": "#2552DB",
+      "lower-6": "#008CB9",
+      "pixel-1": "#009CBD",
+      "pixel-2": "#295CDF",
+      "pixel-3": "#7828DE",
+      "pixel-4": "#D8147D"
+    }
+  },
+  {
+    "name": "Silver",
+    "colors": {
+      "background": "#080B1B",
+      "title": "#DCE0EB",
+      "tagline": "#C5CBD9",
+      "hint": "#BDC5D6",
+      "shaft": "#8FFBFF",
+      "upper-1": "#4434B7",
+      "upper-2": "#8C33FF",
+      "upper-3": "#006AFF",
+      "upper-4": "#29FFEA",
+      "upper-5": "#4CFAFF",
+      "upper-6": "#B6FFEA",
+      "lower-1": "#7C237D",
+      "lower-2": "#FF429A",
+      "lower-3": "#B42BF0",
+      "lower-4": "#623CFF",
+      "lower-5": "#3673F5",
+      "lower-6": "#27FADA",
+      "pixel-1": "#28FBFF",
+      "pixel-2": "#326EFF",
+      "pixel-3": "#9839FF",
+      "pixel-4": "#F6269E"
+    }
+  }
+]

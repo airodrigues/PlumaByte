@@ -1,0 +1,1986 @@
+[
+  {
+    "path": "cores/plumabyte.json",
+    "name": "Paleta dos dois temas",
+    "theme": "neutral",
+    "size": 1274,
+    "sha256": "5eb902e6e7d7df1f96ec1e05d7d21ab561652d40b5e73eaf099eca708721e56e"
+  },
+  {
+    "path": "cores/plumabyte.ase",
+    "name": "Amostras Adobe",
+    "theme": "neutral",
+    "size": 2306,
+    "sha256": "4ee117982d8498ed198066338c7c9c470023d9f07ac76a95d123df1ad1f159a3"
+  },
+  {
+    "path": "cores/plumabyte.css",
+    "name": "Variáveis CSS",
+    "theme": "neutral",
+    "size": 1099,
+    "sha256": "f16487994cf7f0f835ee1b2e0e7bc6fa5eefdd71ac998aac5e5b40f51b7cfeda"
+  },
+  {
+    "path": "cores/plumabyte.gpl",
+    "name": "Paleta GIMP e Inkscape",
+    "theme": "neutral",
+    "size": 1189,
+    "sha256": "793981fe370bcf6fd9d7a7c47d2ca31bd8dab8683d0460afd9076058affd6d97"
+  },
+  {
+    "path": "cores/plumabyte.csv",
+    "name": "Tabela HEX e RGB",
+    "theme": "neutral",
+    "size": 1404,
+    "sha256": "7a46e57108e5d59c08ddf3830580677cd5efceb0930edcdb5af99460c035c280"
+  },
+  {
+    "path": "fontes/OFL-Plus-Jakarta-Sans.txt",
+    "name": "Licença · Plus Jakarta Sans",
+    "theme": "neutral",
+    "size": 4534,
+    "sha256": "e07fd1167c2aaaa6fb965dd66e1e73b13c9c95b76b2d648b6e938780f30b37af"
+  },
+  {
+    "path": "fontes/OFL-Space-Grotesk.txt",
+    "name": "Licença · Space Grotesk",
+    "theme": "neutral",
+    "size": 4401,
+    "sha256": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943"
+  },
+  {
+    "path": "fontes/plus-jakarta-sans-latin-wght-normal.woff2",
+    "name": "Fonte web · Plus Jakarta Sans",
+    "theme": "neutral",
+    "size": 27348,
+    "sha256": "153fc85b70298beeb1d61a5f723331649e7f23bb77302a66e61cb3e2fbdb5e79"
+  },
+  {
+    "path": "fontes/space-grotesk-latin-wght-normal.woff2",
+    "name": "Fonte web · Space Grotesk",
+    "theme": "neutral",
+    "size": 22288,
+    "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+  },
+  {
+    "path": "simbolos/pluma-black.svg",
+    "name": "Símbolo · Preto puro",
+    "theme": "cream",
+    "w": 660,
+    "h": 540,
+    "size": 316,
+    "sha256": "3dd863d27a836d6262fa5c6b8d0df9b6eef4392deb5e0b8756586c75c9d5844d"
+  },
+  {
+    "path": "simbolos/pluma-black-32.png",
+    "name": "Símbolo quadrado · Preto puro",
+    "theme": "cream",
+    "w": 32,
+    "h": 32,
+    "size": 339,
+    "sha256": "4ba6088761d02f4c4f3b025ac7ce7bda5e29b8f725dce3287241b311ef9f8c1e"
+  },
+  {
+    "path": "simbolos/pluma-black-64.png",
+    "name": "Símbolo quadrado · Preto puro",
+    "theme": "cream",
+    "w": 64,
+    "h": 64,
+    "size": 572,
+    "sha256": "7c2985425012384d9ca7486bb05392dcd9485d8d4180084fb2864411a767828c"
+  },
+  {
+    "path": "simbolos/pluma-black-256.png",
+    "name": "Símbolo quadrado · Preto puro",
+    "theme": "cream",
+    "w": 256,
+    "h": 256,
+    "size": 1646,
+    "sha256": "06b259ee83401eef4b28574248ffa2fc08cdc751638f78bdbc184c27b3c4a877"
+  },
+  {
+    "path": "simbolos/pluma-black-1024.png",
+    "name": "Símbolo quadrado · Preto puro",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 10692,
+    "sha256": "2b0d76f7e8a83190c7a7f4d6474b213f97cd1660b472d4eef511c4072ef54706"
+  },
+  {
+    "path": "assinaturas/horizontal-black.svg",
+    "name": "Horizontal · Preto puro",
+    "theme": "cream",
+    "w": 1230,
+    "h": 230,
+    "size": 3530,
+    "sha256": "13320d6bfc46d5a883bbfffdbaff09eada62afd561fc0b49e01673dda86b0dee"
+  },
+  {
+    "path": "assinaturas/horizontal-black.png",
+    "name": "Horizontal · Preto puro",
+    "theme": "cream",
+    "w": 2460,
+    "h": 460,
+    "size": 30434,
+    "sha256": "b3fc35cf45c3f4b7ba8ab122ae3edd4f8425541be6a953df4221d00676bcb971"
+  },
+  {
+    "path": "assinaturas/vertical-black.svg",
+    "name": "Vertical · Preto puro",
+    "theme": "cream",
+    "w": 1050,
+    "h": 672,
+    "size": 3532,
+    "sha256": "a9eb5307111df914127419907534ea8571443c565ac3d7659faf1139fad30bab"
+  },
+  {
+    "path": "assinaturas/vertical-black.png",
+    "name": "Vertical · Preto puro",
+    "theme": "cream",
+    "w": 2100,
+    "h": 1344,
+    "size": 44390,
+    "sha256": "6ee709c169a505b546c74ca66008223244a2ee93d2095ad6f352ff43960492df"
+  },
+  {
+    "path": "assinaturas/nome-black.svg",
+    "name": "Nome · Preto puro",
+    "theme": "cream",
+    "w": 1000,
+    "h": 230,
+    "size": 3259,
+    "sha256": "7e1ecff4983c46ba806cf74027a30f1b8e723b8802e7f2b4be45e616884bb0a5"
+  },
+  {
+    "path": "assinaturas/nome-black.png",
+    "name": "Nome · Preto puro",
+    "theme": "cream",
+    "w": 2000,
+    "h": 460,
+    "size": 24720,
+    "sha256": "734d6b15039d5870fa4fd72b4fd2b9b2cbd4007757a56e1299d4f3b2cee49ea2"
+  },
+  {
+    "path": "simbolos/pluma-ink.svg",
+    "name": "Símbolo · Ink",
+    "theme": "cream",
+    "w": 660,
+    "h": 540,
+    "size": 316,
+    "sha256": "7f4d52c5dc08ed12eca9955309a167668746a75301b5120267dc923e9b463802"
+  },
+  {
+    "path": "simbolos/pluma-ink-32.png",
+    "name": "Símbolo quadrado · Ink",
+    "theme": "cream",
+    "w": 32,
+    "h": 32,
+    "size": 443,
+    "sha256": "a6016975ad41c1745762ed4ce1eb5f464dd52cd42c2311edae6d3ca94e7e6263"
+  },
+  {
+    "path": "simbolos/pluma-ink-64.png",
+    "name": "Símbolo quadrado · Ink",
+    "theme": "cream",
+    "w": 64,
+    "h": 64,
+    "size": 735,
+    "sha256": "18a8425fd3285ca0544f8be5d63783124b85f4e2dc9cf04995de0e544b6ae2ff"
+  },
+  {
+    "path": "simbolos/pluma-ink-256.png",
+    "name": "Símbolo quadrado · Ink",
+    "theme": "cream",
+    "w": 256,
+    "h": 256,
+    "size": 1868,
+    "sha256": "de976ad891be0780e3347bb7533d7225ef9429a77890df81df6f02cf769a52c9"
+  },
+  {
+    "path": "simbolos/pluma-ink-1024.png",
+    "name": "Símbolo quadrado · Ink",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 12007,
+    "sha256": "9c81dd28c83675b95c8f5e30c37fee8d2984e48536c8367b124c171972f82dc4"
+  },
+  {
+    "path": "assinaturas/horizontal-ink.svg",
+    "name": "Horizontal · Ink",
+    "theme": "cream",
+    "w": 1230,
+    "h": 230,
+    "size": 3530,
+    "sha256": "a3aad39de94888fb1f567a6f232e7da4a83ff2905b0da444d44a6cfa82e99fc5"
+  },
+  {
+    "path": "assinaturas/horizontal-ink.png",
+    "name": "Horizontal · Ink",
+    "theme": "cream",
+    "w": 2460,
+    "h": 460,
+    "size": 34605,
+    "sha256": "694cb225be66b90d52f5b1219b59574088f9b7c9db70ed76e9896ded36f1c7a1"
+  },
+  {
+    "path": "assinaturas/vertical-ink.svg",
+    "name": "Vertical · Ink",
+    "theme": "cream",
+    "w": 1050,
+    "h": 672,
+    "size": 3532,
+    "sha256": "7c08c8dd8dd387d0e682db7e8405c912418a695f565a5da8bb27d17104018b22"
+  },
+  {
+    "path": "assinaturas/vertical-ink.png",
+    "name": "Vertical · Ink",
+    "theme": "cream",
+    "w": 2100,
+    "h": 1344,
+    "size": 51126,
+    "sha256": "5e279958816f726b698c28658b4fccd62b30d4e1a2c027058f609ac3f683417b"
+  },
+  {
+    "path": "assinaturas/nome-ink.svg",
+    "name": "Nome · Ink",
+    "theme": "cream",
+    "w": 1000,
+    "h": 230,
+    "size": 3259,
+    "sha256": "fb1406976fdf3364f4bad864452661bc1218771539c527031b2e3d33b4547f91"
+  },
+  {
+    "path": "assinaturas/nome-ink.png",
+    "name": "Nome · Ink",
+    "theme": "cream",
+    "w": 2000,
+    "h": 460,
+    "size": 27951,
+    "sha256": "db1f1234a2f5c676e39c29dc552a4f59e3bc13545dd66f5e369f9ce0aff913bc"
+  },
+  {
+    "path": "simbolos/pluma-white.svg",
+    "name": "Símbolo · Branco",
+    "theme": "silver",
+    "w": 660,
+    "h": 540,
+    "size": 316,
+    "sha256": "89c0813703c85e3912172095beaeb64a79aabbb2ff4c3cbd31c0a35d68b5b29b"
+  },
+  {
+    "path": "simbolos/pluma-white-32.png",
+    "name": "Símbolo quadrado · Branco",
+    "theme": "silver",
+    "w": 32,
+    "h": 32,
+    "size": 422,
+    "sha256": "770ec06e56c737250862d854728185a2688c7b2df74a2fcc85440b9cfb89dfff"
+  },
+  {
+    "path": "simbolos/pluma-white-64.png",
+    "name": "Símbolo quadrado · Branco",
+    "theme": "silver",
+    "w": 64,
+    "h": 64,
+    "size": 695,
+    "sha256": "7e33748fe0b9b40db8bab0f3083af4fc09017e6e10b8a26924b5f05d3f3b215c"
+  },
+  {
+    "path": "simbolos/pluma-white-256.png",
+    "name": "Símbolo quadrado · Branco",
+    "theme": "silver",
+    "w": 256,
+    "h": 256,
+    "size": 1840,
+    "sha256": "54d8bcf7531e8f547131e993c39ce209df157366d5bfe1b67a9f46b4f199e962"
+  },
+  {
+    "path": "simbolos/pluma-white-1024.png",
+    "name": "Símbolo quadrado · Branco",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 10952,
+    "sha256": "6641c19e0c47a2e40828cb283c0d9f5654bef7ee91029dc20ab08244c16c21fb"
+  },
+  {
+    "path": "assinaturas/horizontal-white.svg",
+    "name": "Horizontal · Branco",
+    "theme": "silver",
+    "w": 1230,
+    "h": 230,
+    "size": 3530,
+    "sha256": "c08bd785fdd2a5d353dabfde66f3f49165af89ebf51368bb489c3d7b6aa749b8"
+  },
+  {
+    "path": "assinaturas/horizontal-white.png",
+    "name": "Horizontal · Branco",
+    "theme": "silver",
+    "w": 2460,
+    "h": 460,
+    "size": 31959,
+    "sha256": "536e6e6b45f5fd8dddf64dba038cb503f1432f7118296b4bebf196348af2d72a"
+  },
+  {
+    "path": "assinaturas/vertical-white.svg",
+    "name": "Vertical · Branco",
+    "theme": "silver",
+    "w": 1050,
+    "h": 672,
+    "size": 3532,
+    "sha256": "4a43b858cc8c74fb8b497673094f2af38c0d848e715f58a70c4af054c3c995fa"
+  },
+  {
+    "path": "assinaturas/vertical-white.png",
+    "name": "Vertical · Branco",
+    "theme": "silver",
+    "w": 2100,
+    "h": 1344,
+    "size": 45906,
+    "sha256": "dd133d47802220980c0ffd5429f2990b3a7c3ae9bbbe5824aef9f8fece9a99ee"
+  },
+  {
+    "path": "assinaturas/nome-white.svg",
+    "name": "Nome · Branco",
+    "theme": "silver",
+    "w": 1000,
+    "h": 230,
+    "size": 3259,
+    "sha256": "a0b42f4edac343477835dfd7e970b979eef0c42142ac69a97c8ec694568e82d3"
+  },
+  {
+    "path": "assinaturas/nome-white.png",
+    "name": "Nome · Branco",
+    "theme": "silver",
+    "w": 2000,
+    "h": 460,
+    "size": 25664,
+    "sha256": "40ab1cc65503f4c61c716a44836656c8a38fc3404107b379ec90de2a47ad44fe"
+  },
+  {
+    "path": "simbolos/pluma-silver.svg",
+    "name": "Símbolo · Prata",
+    "theme": "silver",
+    "w": 660,
+    "h": 540,
+    "size": 316,
+    "sha256": "1c307fce8f3ff829dad6257a97cbe2a1aa5dc4b309dfeda7c920da0af48f9e57"
+  },
+  {
+    "path": "simbolos/pluma-silver-32.png",
+    "name": "Símbolo quadrado · Prata",
+    "theme": "silver",
+    "w": 32,
+    "h": 32,
+    "size": 471,
+    "sha256": "673cfce627cd80165d4b59a56cc3165fd5d7f83c2b0005ec15718bdc5c0521b2"
+  },
+  {
+    "path": "simbolos/pluma-silver-64.png",
+    "name": "Símbolo quadrado · Prata",
+    "theme": "silver",
+    "w": 64,
+    "h": 64,
+    "size": 782,
+    "sha256": "86ce638f6597b88b3228efc8df7c8dd4eb5bbafa3328243d07801087dce75e2a"
+  },
+  {
+    "path": "simbolos/pluma-silver-256.png",
+    "name": "Símbolo quadrado · Prata",
+    "theme": "silver",
+    "w": 256,
+    "h": 256,
+    "size": 1902,
+    "sha256": "e025a2b6a35a793a222fa05f725e2f0da2fc0acb6ec21ec5a0f5d072977d13cd"
+  },
+  {
+    "path": "simbolos/pluma-silver-1024.png",
+    "name": "Símbolo quadrado · Prata",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 12225,
+    "sha256": "14be352d0221beda3df31019453219488dc78a44c200971a8540c9a9dea9f07c"
+  },
+  {
+    "path": "assinaturas/horizontal-silver.svg",
+    "name": "Horizontal · Prata",
+    "theme": "silver",
+    "w": 1230,
+    "h": 230,
+    "size": 3530,
+    "sha256": "8ce7e0a2ffd26782cc1bc2683857ad1691723a50a264310fcb9f25923d6931d7"
+  },
+  {
+    "path": "assinaturas/horizontal-silver.png",
+    "name": "Horizontal · Prata",
+    "theme": "silver",
+    "w": 2460,
+    "h": 460,
+    "size": 34979,
+    "sha256": "e3c2a1a580cb6f186c0ba1966fa7f389c40bd9a020620cd8951ce9e7e415485f"
+  },
+  {
+    "path": "assinaturas/vertical-silver.svg",
+    "name": "Vertical · Prata",
+    "theme": "silver",
+    "w": 1050,
+    "h": 672,
+    "size": 3532,
+    "sha256": "42e86b2365acfcc873b0404ebbbd5b48f8db87cdd2e4db3574d339a1a86b4e9a"
+  },
+  {
+    "path": "assinaturas/vertical-silver.png",
+    "name": "Vertical · Prata",
+    "theme": "silver",
+    "w": 2100,
+    "h": 1344,
+    "size": 52060,
+    "sha256": "ba11a3f0141416d946eba2aad6df0a6efd7fc370d9b5b7b86f354b77b052d140"
+  },
+  {
+    "path": "assinaturas/nome-silver.svg",
+    "name": "Nome · Prata",
+    "theme": "silver",
+    "w": 1000,
+    "h": 230,
+    "size": 3259,
+    "sha256": "85d99b05facb54a799d6690944f1da57d68db3b8681da993f604f887654df18b"
+  },
+  {
+    "path": "assinaturas/nome-silver.png",
+    "name": "Nome · Prata",
+    "theme": "silver",
+    "w": 2000,
+    "h": 460,
+    "size": 28226,
+    "sha256": "02e4cd6d71e36021aa40384c2cb8f752169c50c3f9996ad516bf352f093dff81"
+  },
+  {
+    "path": "simbolos/pluma-color.svg",
+    "name": "Símbolo · Cor em fundo claro",
+    "theme": "cream",
+    "w": 660,
+    "h": 540,
+    "size": 591,
+    "sha256": "6a48830c851810c5c9e0a3b0196513a301fc948fc462eabea4c2303baaa52628"
+  },
+  {
+    "path": "simbolos/pluma-color-32.png",
+    "name": "Símbolo quadrado · Cor em fundo claro",
+    "theme": "cream",
+    "w": 32,
+    "h": 32,
+    "size": 952,
+    "sha256": "40ea01887041fcbe77b68c05914a1df30232bee454ad0acdd8482e684d2d1c26"
+  },
+  {
+    "path": "simbolos/pluma-color-64.png",
+    "name": "Símbolo quadrado · Cor em fundo claro",
+    "theme": "cream",
+    "w": 64,
+    "h": 64,
+    "size": 2217,
+    "sha256": "13d0b176d3f63d58eb803b2395021a693f579aab9dde6bed48e62b20dd078102"
+  },
+  {
+    "path": "simbolos/pluma-color-256.png",
+    "name": "Símbolo quadrado · Cor em fundo claro",
+    "theme": "cream",
+    "w": 256,
+    "h": 256,
+    "size": 6358,
+    "sha256": "30022761210090e151448620e72ffbc5d603c6d6f9e8d35e1e6b757ca27ce8fb"
+  },
+  {
+    "path": "simbolos/pluma-color-1024.png",
+    "name": "Símbolo quadrado · Cor em fundo claro",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 28599,
+    "sha256": "8cddca9ccaffda5f7ce6fd28627560a02eb5adcb3a094a11aed5b89281902ef0"
+  },
+  {
+    "path": "assinaturas/horizontal-color.svg",
+    "name": "Horizontal · Cor em fundo claro",
+    "theme": "cream",
+    "w": 1230,
+    "h": 230,
+    "size": 3805,
+    "sha256": "1b1bdcd531d6c9818f58b60152f5a994a182716eb27c0f866e51260512478fa7"
+  },
+  {
+    "path": "assinaturas/horizontal-color.png",
+    "name": "Horizontal · Cor em fundo claro",
+    "theme": "cream",
+    "w": 2460,
+    "h": 460,
+    "size": 53044,
+    "sha256": "2cd4deed5235af00be67991e8f6357d1c73ba90842db3861c678d62feade613b"
+  },
+  {
+    "path": "assinaturas/vertical-color.svg",
+    "name": "Vertical · Cor em fundo claro",
+    "theme": "cream",
+    "w": 1050,
+    "h": 672,
+    "size": 3807,
+    "sha256": "4bfc8f74dae5d7d73bca5eebce9525e70014b2749b901ca077fcd85fc8feb7d3"
+  },
+  {
+    "path": "assinaturas/vertical-color.png",
+    "name": "Vertical · Cor em fundo claro",
+    "theme": "cream",
+    "w": 2100,
+    "h": 1344,
+    "size": 88065,
+    "sha256": "cdb21a88122a1e2b7eacd975e4c63e575bebcae4e3808174c8b39ce645f537f4"
+  },
+  {
+    "path": "simbolos/pluma-neon.svg",
+    "name": "Símbolo · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 660,
+    "h": 540,
+    "size": 591,
+    "sha256": "94622f86d7bb08218e757006d0d7563385b58846f9094d2dcd879828e3b519e5"
+  },
+  {
+    "path": "simbolos/pluma-neon-32.png",
+    "name": "Símbolo quadrado · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 32,
+    "h": 32,
+    "size": 894,
+    "sha256": "353b53b5120a70236d69b04312d0769384c0d242d755d4b3a103fb93665bb691"
+  },
+  {
+    "path": "simbolos/pluma-neon-64.png",
+    "name": "Símbolo quadrado · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 64,
+    "h": 64,
+    "size": 2108,
+    "sha256": "1885bf8ef0520bc271a51c5d8aa79c7ce97f64725ffc8309c6b9f89e0bad5853"
+  },
+  {
+    "path": "simbolos/pluma-neon-256.png",
+    "name": "Símbolo quadrado · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 256,
+    "h": 256,
+    "size": 6038,
+    "sha256": "2ef33d46262f1381ccb79467721dc9ab897489010373a9887ecc6b7b600eb965"
+  },
+  {
+    "path": "simbolos/pluma-neon-1024.png",
+    "name": "Símbolo quadrado · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 27186,
+    "sha256": "015478d1e3414627b0699a91e8e90ca1a56f7e15b4c40313bb1489ab9a22c899"
+  },
+  {
+    "path": "assinaturas/horizontal-neon.svg",
+    "name": "Horizontal · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 1230,
+    "h": 230,
+    "size": 3805,
+    "sha256": "5f9309c27f1c88125663d9a43586d607b275e4e4d39070bfbb2ca4d65a5faa35"
+  },
+  {
+    "path": "assinaturas/horizontal-neon.png",
+    "name": "Horizontal · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 2460,
+    "h": 460,
+    "size": 53851,
+    "sha256": "d586616b13631ae369cece2a1fea5d7f28e7890aaee029037a95019e111ee807"
+  },
+  {
+    "path": "assinaturas/vertical-neon.svg",
+    "name": "Vertical · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 1050,
+    "h": 672,
+    "size": 3807,
+    "sha256": "58fc910322e0dc5bcfbc005394ae1a6d27c120f51344e983c0b3a3a730bf7dae"
+  },
+  {
+    "path": "assinaturas/vertical-neon.png",
+    "name": "Vertical · Cor em fundo escuro",
+    "theme": "silver",
+    "w": 2100,
+    "h": 1344,
+    "size": 81294,
+    "sha256": "bccca15382993858ddbca77738b6dcfbc4a81678d472943533f9dbd787fabaf6"
+  },
+  {
+    "path": "assinaturas/slogan-cream.svg",
+    "name": "Com slogan · Cream",
+    "theme": "cream",
+    "w": 1220,
+    "h": 296,
+    "size": 11700,
+    "sha256": "22df84315e8561e1e51b051f6819b6007ebffc402317112a95ae9d26c3cbd92b"
+  },
+  {
+    "path": "assinaturas/slogan-cream.png",
+    "name": "Com slogan · Cream",
+    "theme": "cream",
+    "w": 2440,
+    "h": 592,
+    "size": 66902,
+    "sha256": "404bcdb8d5a496b1f394adbeaf67a653a775728a82f1126a9b7a273587c90e8a"
+  },
+  {
+    "path": "plumas/pluma-cream.svg",
+    "name": "Pluma com pixels · Cream",
+    "theme": "cream",
+    "w": 1000,
+    "h": 1000,
+    "size": 633063,
+    "sha256": "0c4ef2eea36d1786cbe132823947bb3eb2c19cb6a16accf5025f08a85a5751b2"
+  },
+  {
+    "path": "plumas/pluma-cream-clean.svg",
+    "name": "Pluma sem pixels · Cream",
+    "theme": "cream",
+    "w": 1000,
+    "h": 1000,
+    "size": 632179,
+    "sha256": "1eed61cee40dccd901aa1b2e4f1dd7d7baf22334c9b83827355fb8c4ab4487c9"
+  },
+  {
+    "path": "plumas/pluma-cream-clean.png",
+    "name": "Pluma sem pixels · Cream",
+    "theme": "cream",
+    "w": 2048,
+    "h": 2048,
+    "size": 2339829,
+    "sha256": "f996dc50b45eee9df690333c8e171d86ae1114ada0e6a4b457963fc5daf88f68"
+  },
+  {
+    "path": "plumas/pluma-cream-512.png",
+    "name": "Pluma com pixels · Cream",
+    "theme": "cream",
+    "w": 512,
+    "h": 512,
+    "size": 228407,
+    "sha256": "a0e1b7d1d09c9cc220c08ca9844a1f54aa56250b3721b7fc5589b72602894d9f"
+  },
+  {
+    "path": "plumas/pluma-cream-1024.png",
+    "name": "Pluma com pixels · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 813955,
+    "sha256": "17a9d19bd6a7ca7da437c314d91ca13f4d9282e81f1bb90c1e6249ec0b39dd67"
+  },
+  {
+    "path": "plumas/pluma-cream-2048.png",
+    "name": "Pluma com pixels · Cream",
+    "theme": "cream",
+    "w": 2048,
+    "h": 2048,
+    "size": 2341025,
+    "sha256": "8b26a8f9a454acfe3679521afcf220ac3ae00d0bdbd8e1871ba65487d51aa3e8"
+  },
+  {
+    "path": "plumas/pluma-cream-4096.png",
+    "name": "Pluma com pixels · Cream",
+    "theme": "cream",
+    "w": 4096,
+    "h": 4096,
+    "size": 6233759,
+    "sha256": "cd3c5b45053494e000efb5c50a92085334cbf7ff7b8d90fea0753462bde92e48"
+  },
+  {
+    "path": "plumas/pluma-cream.webp",
+    "name": "Pluma para web · Cream",
+    "theme": "cream",
+    "w": 1600,
+    "h": 1600,
+    "size": 401218,
+    "sha256": "0675154418ed25c806bf221cfb52bb2fe8ce216b29e9f5b996d8a6efc63522e0"
+  },
+  {
+    "path": "plumas/pluma-cream.jpg",
+    "name": "Pluma com fundo · Cream",
+    "theme": "cream",
+    "w": 2048,
+    "h": 2048,
+    "size": 966515,
+    "sha256": "b922414bea9eda84992f410fe66732e28a87f8f8e72ee38767db3a22396320eb"
+  },
+  {
+    "path": "web/icon-cream.svg",
+    "name": "Ícone quadrado · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 692,
+    "sha256": "c52bad193fac646dad37b720efc62ec3532a04b895f98301ac936cd990d4dbf2"
+  },
+  {
+    "path": "web/icon-cream-16.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 16,
+    "h": 16,
+    "size": 266,
+    "sha256": "02de1561a0626bc9c936795b47e69200b7e0e87db202974b3a33eb781e51742c"
+  },
+  {
+    "path": "web/icon-cream-24.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 24,
+    "h": 24,
+    "size": 429,
+    "sha256": "fa180d2746cd643d3f8b4662ce8e8b4d9f874db4e3bd38ee12fe439681dbe4d6"
+  },
+  {
+    "path": "web/icon-cream-32.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 32,
+    "h": 32,
+    "size": 619,
+    "sha256": "25fb934d149497fb9b2e1b1771b2895395004746d9b437a6069c9ed96c81c2f5"
+  },
+  {
+    "path": "web/icon-cream-48.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 48,
+    "h": 48,
+    "size": 1086,
+    "sha256": "24ecb6bf64c93f72e43e4d75ba52bf0417330957c0b65dccaa23e3d65c28e8f1"
+  },
+  {
+    "path": "web/icon-cream-64.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 64,
+    "h": 64,
+    "size": 1558,
+    "sha256": "1cffee715c9380c781153825446c0e7cee69deb77c103b1ecba83e6a25235fa6"
+  },
+  {
+    "path": "web/icon-cream-128.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 128,
+    "h": 128,
+    "size": 3505,
+    "sha256": "2a5f34c64bc6d711d4ebcf4072274eac93868e62bc2401d501e419033f309d96"
+  },
+  {
+    "path": "web/apple-touch-icon-cream-180.png",
+    "name": "Apple Touch · Cream",
+    "theme": "cream",
+    "w": 180,
+    "h": 180,
+    "size": 5081,
+    "sha256": "425442bbcf03b03809692ea6297cb033e19e2c265d508bca40e8a6c6320ce738"
+  },
+  {
+    "path": "web/icon-cream-192.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 192,
+    "h": 192,
+    "size": 5398,
+    "sha256": "4b23ffa916734735821903226330fe7c38cb0cf6a468e24d16b49aa8f2317002"
+  },
+  {
+    "path": "web/icon-cream-256.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 256,
+    "h": 256,
+    "size": 7066,
+    "sha256": "d4cfe9b6b71068f7f1dd70a26b1b276860cf19e1b82a3749c34363bc89ee504c"
+  },
+  {
+    "path": "web/icon-cream-512.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 512,
+    "h": 512,
+    "size": 15604,
+    "sha256": "57fbbee93c28dd9310cbbbae77c68ad804696a938092711e6337970a0f8dbd3f"
+  },
+  {
+    "path": "web/icon-cream-1024.png",
+    "name": "Ícone · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 40887,
+    "sha256": "c18451693f8806ccdb5baa7b79e3899e2c37f53286b966f68739194271875ff0"
+  },
+  {
+    "path": "web/plumabyte-cream.ico",
+    "name": "Windows · Cream",
+    "theme": "cream",
+    "size": 14647,
+    "sha256": "1fed6d249e4e0aa6e6f564062b13df34d508d8dc7969500011e18aefb2f76259"
+  },
+  {
+    "path": "web/maskable-cream-512.png",
+    "name": "PWA com máscara · Cream",
+    "theme": "cream",
+    "w": 512,
+    "h": 512,
+    "size": 14533,
+    "sha256": "39e7e1a6822db668fe311006aac5e05c03a0cf2b2f4fbc4254d1c7a2673126a1"
+  },
+  {
+    "path": "midia/social-cream.svg",
+    "name": "Compartilhamento · Cream",
+    "theme": "cream",
+    "w": 1200,
+    "h": 630,
+    "size": 644781,
+    "sha256": "9acf0ef2bbf8b1fe0e715886da560b028b74cf4dec91befef80a59c212d80929"
+  },
+  {
+    "path": "midia/social-cream.jpg",
+    "name": "Compartilhamento · Cream",
+    "theme": "cream",
+    "w": 1200,
+    "h": 630,
+    "size": 110073,
+    "sha256": "962bca0acd2e04546788fc6316995d8232fd8946537f5dbba658e64ee3282267"
+  },
+  {
+    "path": "midia/social-cream.png",
+    "name": "Compartilhamento · Cream",
+    "theme": "cream",
+    "w": 1200,
+    "h": 630,
+    "size": 230035,
+    "sha256": "9d756e77b29c1bb5c4a98bb9cef5b496c3adde93dedacdc19428bac673966343"
+  },
+  {
+    "path": "midia/cover-cream.jpg",
+    "name": "Capa panorâmica · Cream",
+    "theme": "cream",
+    "w": 1500,
+    "h": 500,
+    "size": 86224,
+    "sha256": "bae588b11cd6bdfa9aedafaf55492053de2b857e094a70d34001bfda063309e2"
+  },
+  {
+    "path": "midia/desktop-cream.jpg",
+    "name": "Fundo de tela · Cream",
+    "theme": "cream",
+    "w": 3840,
+    "h": 2160,
+    "size": 868183,
+    "sha256": "3232f38f0c17155fdc03b845404fc49784a1bb0b72671ae14f3cad194ec7c370"
+  },
+  {
+    "path": "google-play/play-cream.svg",
+    "name": "Destaque Google Play · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 500,
+    "size": 644771,
+    "sha256": "98f6527e5921b3fa0086f91dd134d58e7bdc2107dc87c8bbc9fe15c91a68fabe"
+  },
+  {
+    "path": "google-play/play-cream.jpg",
+    "name": "Destaque Google Play · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 500,
+    "size": 72932,
+    "sha256": "5b50cf092211372b3024da2af4a06fbaf83eaaa46ba649722ebdda77e78cf44f"
+  },
+  {
+    "path": "google-play/play-cream.png",
+    "name": "Destaque Google Play · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 500,
+    "size": 144293,
+    "sha256": "941d63600ac2d799698a9e91e6d66127468bc7527c07d0ff3ae9c2c8ea837ac1"
+  },
+  {
+    "path": "google-play/developer-cream.jpg",
+    "name": "Cabeçalho de desenvolvedor · Cream",
+    "theme": "cream",
+    "w": 4096,
+    "h": 2304,
+    "size": 843533,
+    "sha256": "8598dbfdd220b7ea56eb41ad00eb7f77eb06769286a72f202f627be4424743fa"
+  },
+  {
+    "path": "midia/avatar-cream.png",
+    "name": "Avatar · Cream",
+    "theme": "cream",
+    "w": 1080,
+    "h": 1080,
+    "size": 42006,
+    "sha256": "8eeeb196b401945518be0d891506c540b24f67e6e5fb8d20a92acf731d48720d"
+  },
+  {
+    "path": "assinaturas/slogan-silver.svg",
+    "name": "Com slogan · Silver",
+    "theme": "silver",
+    "w": 1220,
+    "h": 296,
+    "size": 11700,
+    "sha256": "4343b2288566ae118ea383528265509c3ee873017c6fb8c9b2fe5454b49ba7d1"
+  },
+  {
+    "path": "assinaturas/slogan-silver.png",
+    "name": "Com slogan · Silver",
+    "theme": "silver",
+    "w": 2440,
+    "h": 592,
+    "size": 67903,
+    "sha256": "2dbd8d0949542e5123c7fde3f321121a974ec6d4e22fd97346a431626362b634"
+  },
+  {
+    "path": "plumas/pluma-silver.svg",
+    "name": "Pluma com pixels · Silver",
+    "theme": "silver",
+    "w": 1000,
+    "h": 1000,
+    "size": 635030,
+    "sha256": "9918f0ed3e844d344892429101d40906f3336789b9dce2b29d5af8a015446ebf"
+  },
+  {
+    "path": "plumas/pluma-silver-clean.svg",
+    "name": "Pluma sem pixels · Silver",
+    "theme": "silver",
+    "w": 1000,
+    "h": 1000,
+    "size": 634139,
+    "sha256": "31b705a11e978219d3459b72d3f7377276eee6f1d21d4708bfc0d2c5686ce9fd"
+  },
+  {
+    "path": "plumas/pluma-silver-clean.png",
+    "name": "Pluma sem pixels · Silver",
+    "theme": "silver",
+    "w": 2048,
+    "h": 2048,
+    "size": 2379302,
+    "sha256": "bcbf06514d4a7e91d151e7caedef0ba7a3814c91c4b12fa60527d47e81b9ca09"
+  },
+  {
+    "path": "plumas/pluma-silver-512.png",
+    "name": "Pluma com pixels · Silver",
+    "theme": "silver",
+    "w": 512,
+    "h": 512,
+    "size": 228897,
+    "sha256": "abcca5a76251bb0ecfccbd5836372a16380852c5162f524c1a86bd22a488589c"
+  },
+  {
+    "path": "plumas/pluma-silver-1024.png",
+    "name": "Pluma com pixels · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 818861,
+    "sha256": "c223061f632701a34fca4a8bcc1116baa505c93ea50175a4d98f3082a5e4f5f9"
+  },
+  {
+    "path": "plumas/pluma-silver-2048.png",
+    "name": "Pluma com pixels · Silver",
+    "theme": "silver",
+    "w": 2048,
+    "h": 2048,
+    "size": 2380736,
+    "sha256": "6b68b9b62ec0f4c8459b4f6673adc062cd19b805cdd550a21e0705f2a124e9cc"
+  },
+  {
+    "path": "plumas/pluma-silver-4096.png",
+    "name": "Pluma com pixels · Silver",
+    "theme": "silver",
+    "w": 4096,
+    "h": 4096,
+    "size": 6314550,
+    "sha256": "a153161208dd3c7b420a7d30e81e0ee868e53e5a302f37639c1c9359a921eee2"
+  },
+  {
+    "path": "plumas/pluma-silver.webp",
+    "name": "Pluma para web · Silver",
+    "theme": "silver",
+    "w": 1600,
+    "h": 1600,
+    "size": 406518,
+    "sha256": "1b76fce6f80392cff4623883e284cb1182206de26e002ab079c4388d33d196f1"
+  },
+  {
+    "path": "plumas/pluma-silver.jpg",
+    "name": "Pluma com fundo · Silver",
+    "theme": "silver",
+    "w": 2048,
+    "h": 2048,
+    "size": 979425,
+    "sha256": "1137c578b05ea7817b85682f6aee95f8084bbb1f0400829857dae2e2bcf86b39"
+  },
+  {
+    "path": "web/icon-silver.svg",
+    "name": "Ícone quadrado · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 692,
+    "sha256": "04e68a5f3ab9891a5bdf7f9ceecf3fb1503af73f72e7fa3f24cc53808f19a191"
+  },
+  {
+    "path": "web/icon-silver-16.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 16,
+    "h": 16,
+    "size": 261,
+    "sha256": "c4a4c099a43fa9b05d1522de4079ff7305ee670a6a0fe702d3b37d70f412d787"
+  },
+  {
+    "path": "web/icon-silver-24.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 24,
+    "h": 24,
+    "size": 414,
+    "sha256": "a8017ba884e3884b6d1ae9c49fd6a9c42e608bb2ca3ad55ea1906daad31a5530"
+  },
+  {
+    "path": "web/icon-silver-32.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 32,
+    "h": 32,
+    "size": 600,
+    "sha256": "dce5ce8973634ef106e5230d905012c8f1d9f4f53616b99c95f08059f5de5b2b"
+  },
+  {
+    "path": "web/icon-silver-48.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 48,
+    "h": 48,
+    "size": 1027,
+    "sha256": "747387f41995fa2d26a7ab5b5ebd6c66a314538e8d4341eabed44a2213cd26ba"
+  },
+  {
+    "path": "web/icon-silver-64.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 64,
+    "h": 64,
+    "size": 1517,
+    "sha256": "11c59ff58f4dad1fcc1a4659620f140073d750a1731a3b63dff4e29601a088e2"
+  },
+  {
+    "path": "web/icon-silver-128.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 128,
+    "h": 128,
+    "size": 3518,
+    "sha256": "12f5d53902bdef823b7c4a1ba8e1587feca02ba0d8e05ca1ea1ba6f3b840ef18"
+  },
+  {
+    "path": "web/apple-touch-icon-silver-180.png",
+    "name": "Apple Touch · Silver",
+    "theme": "silver",
+    "w": 180,
+    "h": 180,
+    "size": 5300,
+    "sha256": "5210809cf28dce234f3e5351ed9d1ae8101729a255d560071076d2a8edd2699b"
+  },
+  {
+    "path": "web/icon-silver-192.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 192,
+    "h": 192,
+    "size": 5566,
+    "sha256": "ea9359296118bb60e9ed660c08e579445bf51248deb9df24c4c6c9e0b8b6d0de"
+  },
+  {
+    "path": "web/icon-silver-256.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 256,
+    "h": 256,
+    "size": 7231,
+    "sha256": "26c6a1c4173060b9f52b0bbeb33e081221d2ecd21067f208afe8e1a0215330a4"
+  },
+  {
+    "path": "web/icon-silver-512.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 512,
+    "h": 512,
+    "size": 16042,
+    "sha256": "84cd29062ae5b50f2d2718d704eaedef32478d0a5f1a7f4e91d369c65a650d44"
+  },
+  {
+    "path": "web/icon-silver-1024.png",
+    "name": "Ícone · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 42611,
+    "sha256": "4394883d747e776f12240573eba29b11968f57db3a21b6278559152ce60260c6"
+  },
+  {
+    "path": "web/plumabyte-silver.ico",
+    "name": "Windows · Silver",
+    "theme": "silver",
+    "size": 14686,
+    "sha256": "f495d1d381b13429e160ad9cfaadec5de5f82f80548db8bf8b849cc575c78861"
+  },
+  {
+    "path": "web/maskable-silver-512.png",
+    "name": "PWA com máscara · Silver",
+    "theme": "silver",
+    "w": 512,
+    "h": 512,
+    "size": 14183,
+    "sha256": "07d435527631589e4d3e85efeca722cfaa0216ad242536f38c8c2bcd394056af"
+  },
+  {
+    "path": "midia/social-silver.svg",
+    "name": "Compartilhamento · Silver",
+    "theme": "silver",
+    "w": 1200,
+    "h": 630,
+    "size": 646751,
+    "sha256": "b075ca96d7be63463c4915dad2cf7921dd00001429ae9f8cf74c84cca4c2b465"
+  },
+  {
+    "path": "midia/social-silver.jpg",
+    "name": "Compartilhamento · Silver",
+    "theme": "silver",
+    "w": 1200,
+    "h": 630,
+    "size": 125756,
+    "sha256": "5cc28bd59d46db86e24983fb35d83a7189ba37a715866aeac2cb605025aebe8b"
+  },
+  {
+    "path": "midia/social-silver.png",
+    "name": "Compartilhamento · Silver",
+    "theme": "silver",
+    "w": 1200,
+    "h": 630,
+    "size": 287568,
+    "sha256": "9aeac854c331b4f4d525e700d5bbfb9bd22dc15f614efaf8d4755f05cdbc77a3"
+  },
+  {
+    "path": "midia/cover-silver.jpg",
+    "name": "Capa panorâmica · Silver",
+    "theme": "silver",
+    "w": 1500,
+    "h": 500,
+    "size": 103849,
+    "sha256": "0eaf7ec6dcf75e1894586fce156da10f1035765b5597e248b4aa7b6ef272936a"
+  },
+  {
+    "path": "midia/desktop-silver.jpg",
+    "name": "Fundo de tela · Silver",
+    "theme": "silver",
+    "w": 3840,
+    "h": 2160,
+    "size": 932726,
+    "sha256": "63e047765702dc687662a61bca9d52e1835da80729a923e60b0442138b39b379"
+  },
+  {
+    "path": "google-play/play-silver.svg",
+    "name": "Destaque Google Play · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 500,
+    "size": 646741,
+    "sha256": "7089bfceb70cda8f40f1448c7f4946b90f58e2dc1fc43c1d660903c12a41daa6"
+  },
+  {
+    "path": "google-play/play-silver.jpg",
+    "name": "Destaque Google Play · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 500,
+    "size": 85923,
+    "sha256": "b00964f584fc81a795b0c84c82fd98e9a7fd45f57c941bbd1be6cca0e01ff470"
+  },
+  {
+    "path": "google-play/play-silver.png",
+    "name": "Destaque Google Play · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 500,
+    "size": 193638,
+    "sha256": "5e5082bb6131c65cb930d2ebe85c732f328476bc042c908998f909e312b30e9e"
+  },
+  {
+    "path": "google-play/developer-silver.jpg",
+    "name": "Cabeçalho de desenvolvedor · Silver",
+    "theme": "silver",
+    "w": 4096,
+    "h": 2304,
+    "size": 919223,
+    "sha256": "eb7a5731c9cf7cfa8ee0e112f8fde7c1923e196e9afc5fa3e1cfbbcda0755e81"
+  },
+  {
+    "path": "midia/avatar-silver.png",
+    "name": "Avatar · Silver",
+    "theme": "silver",
+    "w": 1080,
+    "h": 1080,
+    "size": 43700,
+    "sha256": "08aba988c84dc4c4da75689f649009d0ecf5939bd0a4eb91900e4b7f6ebd65dc"
+  },
+  {
+    "path": "web/favicon.svg",
+    "name": "Favicon oficial",
+    "theme": "silver",
+    "w": 40,
+    "h": 40,
+    "size": 255,
+    "sha256": "d21b3ef1fe36f599e8130049089c2eedd435725e845de82cd12eebeef44ada46"
+  },
+  {
+    "path": "web/favicon-16.png",
+    "name": "Favicon oficial",
+    "theme": "silver",
+    "w": 16,
+    "h": 16,
+    "size": 331,
+    "sha256": "42930fbe84eddd790671010c1737412d421c550f8473948080f6d6020afef412"
+  },
+  {
+    "path": "web/favicon-32.png",
+    "name": "Favicon oficial",
+    "theme": "silver",
+    "w": 32,
+    "h": 32,
+    "size": 580,
+    "sha256": "93f3159e4d1ddb8597f622d62ed174a0a6ba1a77b6f7ec7ee83ec4bfca834da2"
+  },
+  {
+    "path": "web/favicon-48.png",
+    "name": "Favicon oficial",
+    "theme": "silver",
+    "w": 48,
+    "h": 48,
+    "size": 845,
+    "sha256": "740b1dc19f303e19cd806ba91d2f7e1f805cfa625fd7816e3529db740108a8b1"
+  },
+  {
+    "path": "web/favicon-64.png",
+    "name": "Favicon oficial",
+    "theme": "silver",
+    "w": 64,
+    "h": 64,
+    "size": 1035,
+    "sha256": "a90a509c54611429f5cff0333e3a9b9310c0ce847b5498f88f08b67bdf393b33"
+  },
+  {
+    "path": "web/favicon-128.png",
+    "name": "Favicon oficial",
+    "theme": "silver",
+    "w": 128,
+    "h": 128,
+    "size": 1974,
+    "sha256": "0f348f1f9f9f7fd03c23eb5416a252a4c8f1a9dbe551193d3f6641ec592cd17f"
+  },
+  {
+    "path": "web/favicon-256.png",
+    "name": "Favicon oficial",
+    "theme": "silver",
+    "w": 256,
+    "h": 256,
+    "size": 4439,
+    "sha256": "146abbe0b2b1a3c7db5c4a6927ee21f3726f2d82a7f47eebbb8930af1603fdfc"
+  },
+  {
+    "path": "web/favicon.ico",
+    "name": "Favicon oficial multirresolução",
+    "theme": "silver",
+    "size": 9306,
+    "sha256": "0356d58d4129d5f0166333a387200043aa80ebcd35ad444187f31dbb01b4f82d"
+  },
+  {
+    "path": "web/site.webmanifest",
+    "name": "Manifesto de exemplo",
+    "theme": "neutral",
+    "size": 561,
+    "sha256": "674283fb06ec08090439721df21cb6b0712e4de77f1d642597c5e3ce21a113c4"
+  },
+  {
+    "path": "interface/moon.svg",
+    "name": "Lua",
+    "theme": "cream",
+    "w": 24,
+    "h": 24,
+    "size": 247,
+    "sha256": "caca75179edc06a13a71ffcbcc68f2c7ccc1cfdbdb6d86a390f15ed4533d0fcc"
+  },
+  {
+    "path": "interface/moon-black.png",
+    "name": "Lua",
+    "theme": "cream",
+    "w": 96,
+    "h": 96,
+    "size": 1367,
+    "sha256": "eed32ec9a66d51a1cb1190e8a8abebe78eb0747d5065a64f98039ca7cf9fcc91"
+  },
+  {
+    "path": "interface/moon-white.png",
+    "name": "Lua",
+    "theme": "silver",
+    "w": 96,
+    "h": 96,
+    "size": 1344,
+    "sha256": "aa715ce63c387ea2ebe489e491e99d1ba9b3e275b5763f86e5e209f97958723d"
+  },
+  {
+    "path": "interface/sun.svg",
+    "name": "Sol",
+    "theme": "cream",
+    "w": 24,
+    "h": 24,
+    "size": 316,
+    "sha256": "bf10ddbd83effa089dbd29d00ffd4d451e079862d719b6298975441f85e0f69b"
+  },
+  {
+    "path": "interface/sun-black.png",
+    "name": "Sol",
+    "theme": "cream",
+    "w": 96,
+    "h": 96,
+    "size": 1124,
+    "sha256": "aab92eb87dc2d3c93cbf3f33c8d3d40b8b8834ca3f6df6e9779a78b5bcc2e169"
+  },
+  {
+    "path": "interface/sun-white.png",
+    "name": "Sol",
+    "theme": "silver",
+    "w": 96,
+    "h": 96,
+    "size": 1084,
+    "sha256": "6ece26c847a84de8444d0b131b2a37cab61b516e40ed2282a66b4996493f2fed"
+  },
+  {
+    "path": "interface/pause.svg",
+    "name": "Pausa",
+    "theme": "cream",
+    "w": 20,
+    "h": 20,
+    "size": 153,
+    "sha256": "d6bf2c31250ac3d31a4973702efaa0be81f2ef62914b720165d2300feb1680a5"
+  },
+  {
+    "path": "interface/pause-black.png",
+    "name": "Pausa",
+    "theme": "cream",
+    "w": 96,
+    "h": 96,
+    "size": 315,
+    "sha256": "32d84f7014f0af59f72c688a9a7416f3bb1c7ebaef65b1f45686a960c7663b10"
+  },
+  {
+    "path": "interface/pause-white.png",
+    "name": "Pausa",
+    "theme": "silver",
+    "w": 96,
+    "h": 96,
+    "size": 300,
+    "sha256": "a314784f2d5f2b3540c43efafc2a14052f91c6ebfaeb77a800cb545e09cdeb5f"
+  },
+  {
+    "path": "interface/play.svg",
+    "name": "Reproduzir",
+    "theme": "cream",
+    "w": 20,
+    "h": 20,
+    "size": 143,
+    "sha256": "cd849a8d6a98c43ba785d6eb67993672e2bd552700eac3a36af4e7553e3f0754"
+  },
+  {
+    "path": "interface/play-black.png",
+    "name": "Reproduzir",
+    "theme": "cream",
+    "w": 96,
+    "h": 96,
+    "size": 501,
+    "sha256": "665c1ebd45ff6baed94dafdf645a59e55c004e2e1714cc3fa8fe47bb3a248836"
+  },
+  {
+    "path": "interface/play-white.png",
+    "name": "Reproduzir",
+    "theme": "silver",
+    "w": 96,
+    "h": 96,
+    "size": 524,
+    "sha256": "4bb37ee596f2354ea5cedc2f39f177b5111d9794672a6e5598f9d6ceec9b8348"
+  },
+  {
+    "path": "interface/fullscreen.svg",
+    "name": "Ampliar",
+    "theme": "cream",
+    "w": 20,
+    "h": 20,
+    "size": 244,
+    "sha256": "e4a1a59aee05728ddb3ed5e5e28d3df88053a4634643984c2da12ecc4eb55f25"
+  },
+  {
+    "path": "interface/fullscreen-black.png",
+    "name": "Ampliar",
+    "theme": "cream",
+    "w": 96,
+    "h": 96,
+    "size": 702,
+    "sha256": "7f1566dd0a078e072fcdca6ee882972ea28d3bd36d0b4051595a39ac2834a4f1"
+  },
+  {
+    "path": "interface/fullscreen-white.png",
+    "name": "Ampliar",
+    "theme": "silver",
+    "w": 96,
+    "h": 96,
+    "size": 676,
+    "sha256": "f90d95eddfa38988efeb42e5c6a80b3c814a88bcfbd6b388f715f9d935050ad5"
+  },
+  {
+    "path": "interface/exit.svg",
+    "name": "Restaurar",
+    "theme": "cream",
+    "w": 20,
+    "h": 20,
+    "size": 246,
+    "sha256": "aaaa01b216a31b77488e94b76ca1164aebcff5d60e9530811368b6e432a3d305"
+  },
+  {
+    "path": "interface/exit-black.png",
+    "name": "Restaurar",
+    "theme": "cream",
+    "w": 96,
+    "h": 96,
+    "size": 704,
+    "sha256": "56fc39ad39670e4d2f2292bcfb4da7cc9a3907b716e0888803bf3377f1fee8a5"
+  },
+  {
+    "path": "interface/exit-white.png",
+    "name": "Restaurar",
+    "theme": "silver",
+    "w": 96,
+    "h": 96,
+    "size": 688,
+    "sha256": "789af936c012a414ccfe4c05b298678bbc817d2f10ee5a170bef23a149697b49"
+  },
+  {
+    "path": "interface/mouse.svg",
+    "name": "Mouse",
+    "theme": "cream",
+    "w": 26,
+    "h": 26,
+    "size": 330,
+    "sha256": "13474e43242234864cb48388fbd7c9bf473ffd005b2cd90f3de86cbd33b742de"
+  },
+  {
+    "path": "interface/mouse-black.png",
+    "name": "Mouse",
+    "theme": "cream",
+    "w": 96,
+    "h": 96,
+    "size": 1241,
+    "sha256": "c847c06303e41a9d198641c2335abb7a4be181ac1613d4f346851faa23ba35d8"
+  },
+  {
+    "path": "interface/mouse-white.png",
+    "name": "Mouse",
+    "theme": "silver",
+    "w": 96,
+    "h": 96,
+    "size": 1218,
+    "sha256": "89cec6d41734c5e8f151ef91eebc01e5858216973eff9bf6b8f9b4795959e337"
+  },
+  {
+    "path": "google-play/icon-cream-512.png",
+    "name": "Ícone Google Play · Cream",
+    "theme": "cream",
+    "w": 512,
+    "h": 512,
+    "size": 18081,
+    "sha256": "a587dc0d9c09421b30f772e2ab6e3b502981c489439ff72edcfe67b97c5c9862"
+  },
+  {
+    "path": "apple/Cream.appiconset/PlumaByte.png",
+    "name": "Ícone iOS · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 40887,
+    "sha256": "c18451693f8806ccdb5baa7b79e3899e2c37f53286b966f68739194271875ff0"
+  },
+  {
+    "path": "apple/Cream.appiconset/Contents.json",
+    "name": "Catálogo Xcode · Cream",
+    "theme": "cream",
+    "size": 205,
+    "sha256": "9cb58bfb09d6f6b3d57caa3ecc975878956e140cc217070480532ae2e1ad8004"
+  },
+  {
+    "path": "apple/layers/cream-foreground.svg",
+    "name": "Símbolo · Icon Composer · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 624,
+    "sha256": "eeccdc1c3fc665b026762ae98524ca086e54069d140110d56d1f3c551ca3771d"
+  },
+  {
+    "path": "apple/layers/cream-foreground.png",
+    "name": "Símbolo · Icon Composer · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 32368,
+    "sha256": "c3c903eccd451fccf6a02e6561401eeca5d7325e2657db517b0d2231bbfcbe2c"
+  },
+  {
+    "path": "apple/layers/cream-background.svg",
+    "name": "Fundo · Icon Composer · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 165,
+    "sha256": "07e91dc9f0ae4926d787764ed23a743c9e7b4ec1efe507410beaf16f53cb63f6"
+  },
+  {
+    "path": "apple/layers/cream-background.png",
+    "name": "Fundo · Icon Composer · Cream",
+    "theme": "cream",
+    "w": 1024,
+    "h": 1024,
+    "size": 23063,
+    "sha256": "7e8b10b689c0bd0a01c5313f285daaf2c2e2750c724865d3f376bf78fed4973b"
+  },
+  {
+    "path": "android/cream/foreground.svg",
+    "name": "Camada adaptativa · Cream",
+    "theme": "cream",
+    "w": 108,
+    "h": 108,
+    "size": 627,
+    "sha256": "b7522dd12a93d0d7d984ec32b8f9f2aef5150a320863cc1d37283a1bc19acf50"
+  },
+  {
+    "path": "android/cream/res/mipmap-mdpi/pb_foreground.png",
+    "name": "Adaptativo · Cream · mdpi",
+    "theme": "cream",
+    "w": 108,
+    "h": 108,
+    "size": 1931,
+    "sha256": "b63284c78a613517a50e35828a8d7c50b412e501c5bc68203b498dfc079b3063"
+  },
+  {
+    "path": "android/cream/res/mipmap-mdpi/pb_launcher.png",
+    "name": "Clássico · Cream · mdpi",
+    "theme": "cream",
+    "w": 48,
+    "h": 48,
+    "size": 1408,
+    "sha256": "647545c24ded609550d7bea67ebcf5d87e11abaf842dff70a286426e75eb27d5"
+  },
+  {
+    "path": "android/cream/res/mipmap-hdpi/pb_foreground.png",
+    "name": "Adaptativo · Cream · hdpi",
+    "theme": "cream",
+    "w": 162,
+    "h": 162,
+    "size": 2983,
+    "sha256": "28cf24a14265a2e050ee5b1410d68b1ba74a5aa1a3bbfe6625bdcfaa91483117"
+  },
+  {
+    "path": "android/cream/res/mipmap-hdpi/pb_launcher.png",
+    "name": "Clássico · Cream · hdpi",
+    "theme": "cream",
+    "w": 72,
+    "h": 72,
+    "size": 2265,
+    "sha256": "9fe705303e47cb62f8440a7e8bae04ab8e7ab0ceb4b18526c91f7b1800367429"
+  },
+  {
+    "path": "android/cream/res/mipmap-xhdpi/pb_foreground.png",
+    "name": "Adaptativo · Cream · xhdpi",
+    "theme": "cream",
+    "w": 216,
+    "h": 216,
+    "size": 4232,
+    "sha256": "702904b5d088da9cceed8708c1a6ee5d5fc8ed9a39f5608910b815e366dd2c30"
+  },
+  {
+    "path": "android/cream/res/mipmap-xhdpi/pb_launcher.png",
+    "name": "Clássico · Cream · xhdpi",
+    "theme": "cream",
+    "w": 96,
+    "h": 96,
+    "size": 2994,
+    "sha256": "b910607b98a1f0939da35a6c7659c7cce60ac9d5a86d826205156276c2533e64"
+  },
+  {
+    "path": "android/cream/res/mipmap-xxhdpi/pb_foreground.png",
+    "name": "Adaptativo · Cream · xxhdpi",
+    "theme": "cream",
+    "w": 324,
+    "h": 324,
+    "size": 6171,
+    "sha256": "0ddf486e5d16ea1bc8b2d49e09ea6777fb84c9fb37b1957c0f0f6ab2ae9c0189"
+  },
+  {
+    "path": "android/cream/res/mipmap-xxhdpi/pb_launcher.png",
+    "name": "Clássico · Cream · xxhdpi",
+    "theme": "cream",
+    "w": 144,
+    "h": 144,
+    "size": 4767,
+    "sha256": "989345f390c1e5a3532d079b701fdf6f6af7a7d70bc24ed211f0b8afa0791f3e"
+  },
+  {
+    "path": "android/cream/res/mipmap-xxxhdpi/pb_foreground.png",
+    "name": "Adaptativo · Cream · xxxhdpi",
+    "theme": "cream",
+    "w": 432,
+    "h": 432,
+    "size": 8235,
+    "sha256": "9162b05ca805b790d2249a98231d5757fa84be9b5688d882b40fdb9c18d5d3bb"
+  },
+  {
+    "path": "android/cream/res/mipmap-xxxhdpi/pb_launcher.png",
+    "name": "Clássico · Cream · xxxhdpi",
+    "theme": "cream",
+    "w": 192,
+    "h": 192,
+    "size": 6649,
+    "sha256": "a2cdefed2f39c2119f3c32a92e4f8d8f9b6f8075050a8dc2014958ea65c5ab61"
+  },
+  {
+    "path": "android/cream/res/drawable/pb_mono.xml",
+    "name": "Ícone temático · Cream",
+    "theme": "cream",
+    "size": 555,
+    "sha256": "5ee620f7a5b9ef1799c1bb6303d6b20b9de2ceb71dba72738bdd99fc0c6c7e7f"
+  },
+  {
+    "path": "android/cream/res/values/pb_colors.xml",
+    "name": "Fundo Android · Cream",
+    "theme": "cream",
+    "size": 66,
+    "sha256": "5684b233933a4256954d56bd2457292716a9fc754a1c2956133e3ee207c9b368"
+  },
+  {
+    "path": "android/cream/res/mipmap-anydpi-v26/pb_launcher.xml",
+    "name": "Android API 26 · Cream",
+    "theme": "cream",
+    "size": 204,
+    "sha256": "b27536d82033930d683866c98b87b19ffe463f76dccb96f08532a981dfd561d9"
+  },
+  {
+    "path": "android/cream/res/mipmap-anydpi-v33/pb_launcher.xml",
+    "name": "Android API 33 · Cream",
+    "theme": "cream",
+    "size": 257,
+    "sha256": "4e9bf1bc80ded522beeffb4af463f2526ce956be754dcc053841e6ffa50bb509"
+  },
+  {
+    "path": "modelos/android-cream.svg",
+    "name": "Modelo editável · android · Cream",
+    "theme": "cream",
+    "w": 1080,
+    "h": 1920,
+    "size": 1185,
+    "sha256": "05d2274d1547a61675f74e0a974440fd717886cb477cf0774d6b3b44d1e06029"
+  },
+  {
+    "path": "modelos/iphone-cream.svg",
+    "name": "Modelo editável · iphone · Cream",
+    "theme": "cream",
+    "w": 1206,
+    "h": 2622,
+    "size": 1193,
+    "sha256": "fe9466bc3c870959518fa8b3db2e6a61c97645d3d5edfe8a26995547538d0a64"
+  },
+  {
+    "path": "modelos/iphone-large-cream.svg",
+    "name": "Modelo editável · iphone-large · Cream",
+    "theme": "cream",
+    "w": 1320,
+    "h": 2868,
+    "size": 1201,
+    "sha256": "c468d5b2e2cff3552b1529b8449eadfe362f89121e7c81e7a64660c6e30f3a89"
+  },
+  {
+    "path": "modelos/ipad-cream.svg",
+    "name": "Modelo editável · ipad · Cream",
+    "theme": "cream",
+    "w": 2064,
+    "h": 2752,
+    "size": 1206,
+    "sha256": "0431b2acc29eaf0ea0f11c68a4ede2753d522dc1be762aa9cb69748bad074f4a"
+  },
+  {
+    "path": "google-play/icon-silver-512.png",
+    "name": "Ícone Google Play · Silver",
+    "theme": "silver",
+    "w": 512,
+    "h": 512,
+    "size": 18590,
+    "sha256": "45917aa41249c140e9951557cab17706e431341a349d4c3a4863f9abf7a24d1e"
+  },
+  {
+    "path": "apple/Silver.appiconset/PlumaByte.png",
+    "name": "Ícone iOS · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 42611,
+    "sha256": "4394883d747e776f12240573eba29b11968f57db3a21b6278559152ce60260c6"
+  },
+  {
+    "path": "apple/Silver.appiconset/Contents.json",
+    "name": "Catálogo Xcode · Silver",
+    "theme": "silver",
+    "size": 205,
+    "sha256": "9cb58bfb09d6f6b3d57caa3ecc975878956e140cc217070480532ae2e1ad8004"
+  },
+  {
+    "path": "apple/layers/silver-foreground.svg",
+    "name": "Símbolo · Icon Composer · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 624,
+    "sha256": "002da3d9ad2c8156f0288353f6e5ded595a30127e4439d7e0d0965e742c8d0b6"
+  },
+  {
+    "path": "apple/layers/silver-foreground.png",
+    "name": "Símbolo · Icon Composer · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 33704,
+    "sha256": "e10c0b114de675a8b4b0dfdf4aa27e81095249799dddf0a342dc182d983812b9"
+  },
+  {
+    "path": "apple/layers/silver-background.svg",
+    "name": "Fundo · Icon Composer · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 165,
+    "sha256": "8c97556cc641b9f875c7404c0f66a11990d6f2f7958cb7b7c041c3811cbae885"
+  },
+  {
+    "path": "apple/layers/silver-background.png",
+    "name": "Fundo · Icon Composer · Silver",
+    "theme": "silver",
+    "w": 1024,
+    "h": 1024,
+    "size": 23063,
+    "sha256": "89aeae3c8ed135a196749a655ebed16277cd82619d43d6da96d28b80d4fd02b2"
+  },
+  {
+    "path": "android/silver/foreground.svg",
+    "name": "Camada adaptativa · Silver",
+    "theme": "silver",
+    "w": 108,
+    "h": 108,
+    "size": 627,
+    "sha256": "2f288c76af4bf561a1a664d50486d12435030fa2d631457cca7065dc6f1b064b"
+  },
+  {
+    "path": "android/silver/res/mipmap-mdpi/pb_foreground.png",
+    "name": "Adaptativo · Silver · mdpi",
+    "theme": "silver",
+    "w": 108,
+    "h": 108,
+    "size": 1854,
+    "sha256": "a1918af420edebd1ea7476f5910c703e9cf1cd4474be5cabe5e980b16ccf4182"
+  },
+  {
+    "path": "android/silver/res/mipmap-mdpi/pb_launcher.png",
+    "name": "Clássico · Silver · mdpi",
+    "theme": "silver",
+    "w": 48,
+    "h": 48,
+    "size": 1316,
+    "sha256": "9b89b61a2be0bdd17e7418f78693b738241a4b4f13d83d88cd718e7a893a228b"
+  },
+  {
+    "path": "android/silver/res/mipmap-hdpi/pb_foreground.png",
+    "name": "Adaptativo · Silver · hdpi",
+    "theme": "silver",
+    "w": 162,
+    "h": 162,
+    "size": 2895,
+    "sha256": "c28aef014f14d80a23d2727b9b4fb932566c34c5e4a0232733c7555f5fc600ee"
+  },
+  {
+    "path": "android/silver/res/mipmap-hdpi/pb_launcher.png",
+    "name": "Clássico · Silver · hdpi",
+    "theme": "silver",
+    "w": 72,
+    "h": 72,
+    "size": 2154,
+    "sha256": "9cff08ca50b6f660d68cf0d0cec32bce0a7579df6069c2d6db3679169fbd9e60"
+  },
+  {
+    "path": "android/silver/res/mipmap-xhdpi/pb_foreground.png",
+    "name": "Adaptativo · Silver · xhdpi",
+    "theme": "silver",
+    "w": 216,
+    "h": 216,
+    "size": 4089,
+    "sha256": "1860ca4ae5ae6f9e61477bb98425c8e5427a3f6a616c0a76dc7fe55bd2f83d2d"
+  },
+  {
+    "path": "android/silver/res/mipmap-xhdpi/pb_launcher.png",
+    "name": "Clássico · Silver · xhdpi",
+    "theme": "silver",
+    "w": 96,
+    "h": 96,
+    "size": 2970,
+    "sha256": "b5ab149ce625988f25513cb5d636add0f05dc5a3aae32a33b77bc08441845cdd"
+  },
+  {
+    "path": "android/silver/res/mipmap-xxhdpi/pb_foreground.png",
+    "name": "Adaptativo · Silver · xxhdpi",
+    "theme": "silver",
+    "w": 324,
+    "h": 324,
+    "size": 6044,
+    "sha256": "f6c9c8a6803697496243d2a2554f484c1c86f836ed241e4edc01d92b650b4234"
+  },
+  {
+    "path": "android/silver/res/mipmap-xxhdpi/pb_launcher.png",
+    "name": "Clássico · Silver · xxhdpi",
+    "theme": "silver",
+    "w": 144,
+    "h": 144,
+    "size": 4563,
+    "sha256": "7b86657b8e92ef04eea07c35ebc07ab37eeb08cc813520aad5854f3f6190a12a"
+  },
+  {
+    "path": "android/silver/res/mipmap-xxxhdpi/pb_foreground.png",
+    "name": "Adaptativo · Silver · xxxhdpi",
+    "theme": "silver",
+    "w": 432,
+    "h": 432,
+    "size": 8117,
+    "sha256": "a957b72feb4d750cc7d34abba2b9f5db5dc536d186047b43d99e51ddb635482c"
+  },
+  {
+    "path": "android/silver/res/mipmap-xxxhdpi/pb_launcher.png",
+    "name": "Clássico · Silver · xxxhdpi",
+    "theme": "silver",
+    "w": 192,
+    "h": 192,
+    "size": 6559,
+    "sha256": "e674bf6260abb9ab0676ebc9e617a28eb7e9f57fd4403217677ac7597cb82e53"
+  },
+  {
+    "path": "android/silver/res/drawable/pb_mono.xml",
+    "name": "Ícone temático · Silver",
+    "theme": "silver",
+    "size": 555,
+    "sha256": "5ee620f7a5b9ef1799c1bb6303d6b20b9de2ceb71dba72738bdd99fc0c6c7e7f"
+  },
+  {
+    "path": "android/silver/res/values/pb_colors.xml",
+    "name": "Fundo Android · Silver",
+    "theme": "silver",
+    "size": 66,
+    "sha256": "07a7048579527235c532e4b2c3207942b2a5cb47943e947e63e81a32e8da1325"
+  },
+  {
+    "path": "android/silver/res/mipmap-anydpi-v26/pb_launcher.xml",
+    "name": "Android API 26 · Silver",
+    "theme": "silver",
+    "size": 204,
+    "sha256": "b27536d82033930d683866c98b87b19ffe463f76dccb96f08532a981dfd561d9"
+  },
+  {
+    "path": "android/silver/res/mipmap-anydpi-v33/pb_launcher.xml",
+    "name": "Android API 33 · Silver",
+    "theme": "silver",
+    "size": 257,
+    "sha256": "4e9bf1bc80ded522beeffb4af463f2526ce956be754dcc053841e6ffa50bb509"
+  },
+  {
+    "path": "modelos/android-silver.svg",
+    "name": "Modelo editável · android · Silver",
+    "theme": "silver",
+    "w": 1080,
+    "h": 1920,
+    "size": 1185,
+    "sha256": "23f15d4abe5ae06eb95c786cf760384ae543d40f08c697b98611afca463237d4"
+  },
+  {
+    "path": "modelos/iphone-silver.svg",
+    "name": "Modelo editável · iphone · Silver",
+    "theme": "silver",
+    "w": 1206,
+    "h": 2622,
+    "size": 1193,
+    "sha256": "eefc7b84f61ab0be915f31801e2b6115124c59ecaa9f57a10e28c05f1249a794"
+  },
+  {
+    "path": "modelos/iphone-large-silver.svg",
+    "name": "Modelo editável · iphone-large · Silver",
+    "theme": "silver",
+    "w": 1320,
+    "h": 2868,
+    "size": 1201,
+    "sha256": "8ab70951360b0993733e8559bbd331f77ae019110e78b989e6d429efba5cd025"
+  },
+  {
+    "path": "modelos/ipad-silver.svg",
+    "name": "Modelo editável · ipad · Silver",
+    "theme": "silver",
+    "w": 2064,
+    "h": 2752,
+    "size": 1206,
+    "sha256": "dc260b9ec8976373b784607e0c83850d8dd604215c25b4654f78110397f460b1"
+  },
+  {
+    "path": "midia/identidade.png",
+    "name": "Mapa da identidade",
+    "theme": "neutral",
+    "w": 2400,
+    "h": 1800,
+    "size": 839264,
+    "sha256": "e00a6dbe837a2edeb2999e1843f76fb3a42e3d54f4f7310a2d66eb37169d2b16"
+  },
+  {
+    "path": "guia.md",
+    "name": "Guia de uso",
+    "theme": "neutral",
+    "size": 6652,
+    "sha256": "620245b4ab3b3a1e321e9983bb187344507edee1ba486e79e30284c53bfcaf2f"
+  },
+  {
+    "path": "studio.html",
+    "name": "Estúdio de capturas",
+    "theme": "neutral",
+    "size": 37621,
+    "sha256": "7653a8c586f5ebc4f286559d616ff6f5db7827a6846a5c01ddebf1f98e8b5eff"
+  }
+]

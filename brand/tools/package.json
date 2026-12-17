@@ -1,0 +1,1 @@
+{"name":"plumabyte-brand-tools","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node verify.mjs"},"dependencies":{"@resvg/resvg-js":"2.6.2","fflate":"0.8.4","fontkit":"3.1.1","marked":"18.4.2","sharp":"0.35.6"}}

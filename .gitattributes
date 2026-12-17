@@ -4,4 +4,10 @@
 # Preservar exatamente os estudos históricos e os arquivos de licença.
 experiments/** -text
 brand/fonts/*.txt -text
+brand/kit/** -text
+brand/kit/**/*.jpg binary
+brand/kit/**/*.webp binary
+brand/kit/**/*.ico binary
+brand/kit/**/*.ase binary
 experiments/mockups/* whitespace=cr-at-eol
+experiments/home/cream-silver.html whitespace=cr-at-eol

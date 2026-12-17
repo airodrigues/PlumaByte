@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estúdio de capturas · PlumaByte</title>
+<style>
+@font-face{font-family:Space;src:url(data:font/woff2;base64,@FONT@);font-weight:300 700}
+*{box-sizing:border-box}
+body{background:#f6f3e9;color:#181816;font:450 16px/1.5 Space,system-ui;margin:0}
+main{width:min(1060px,90%);margin:30px auto 50px}a{color:inherit}
+section{display:grid;grid-template-columns:1fr 1.15fr;gap:6%;margin-top:28px}
+h1{font-size:clamp(36px,4vw,58px);line-height:1.05;letter-spacing:-.06em;font-weight:560;margin:10px 0 15px}
+p{color:#514f49}label{display:block;margin:16px 0 6px;font-weight:550}
+input,select,button{font:inherit;display:block;width:100%;padding:11px 14px;border-radius:12px;border:1px solid #d6d2c7;background:#fffdf7;color:inherit;min-width:0}
+input[type=file]{font-size:14px}button{background:#181816;color:white;cursor:pointer;margin-top:20px}button:disabled{opacity:.48;cursor:default}
+figure{margin:0;display:grid;place-items:center;background:#dad7ce;border-radius:22px;padding:28px 18px}
+canvas{max-width:100%;max-height:75vh;box-shadow:0 10px 32px #0002;border-radius:2px}
+small{display:block;color:#514f49;margin-top:12px}
+@media(max-width:760px){section{grid-template-columns:100%;gap:20px}canvas{max-height:60vh}}
+</style>
+<main>
+<a href="index.html">← Acervo PlumaByte</a>
+<section>
+<div>
+<h1>Estúdio de capturas</h1>
+<p>Monte uma imagem de loja com uma tela real do seu app. O arquivo fica neste navegador.</p>
+<label for="size">Destino</label>
+<select id="size">
+<option value="1080x1920">Google Play · 1080 × 1920</option>
+<option value="1206x2622">iPhone · 1206 × 2622</option>
+<option value="1320x2868">iPhone grande · 1320 × 2868</option>
+<option value="2064x2752">iPad · 2064 × 2752</option>
+</select>
+<label for="theme">Tema</label><select id="theme"><option>Cream</option><option>Silver</option></select>
+<label for="feature">Título da funcionalidade</label><input id="feature" maxlength="46" placeholder="Ex. Organize your files">
+<label for="shot">Captura de tela</label><input type="file" id="shot" accept="image/jpeg,image/png,image/webp">
+<div style="display:flex;gap:10px"><button id="export" disabled>Baixar PNG</button><button id="jpeg" disabled>Baixar JPEG</button></div>
+<small role="status" id="message">Adicione o título e a captura em retrato para exportar.</small>
+<small>Confira se a tela representa o aparelho selecionado e se está livre de dados pessoais. O estúdio mantém a proporção original.</small>
+</div>
+<figure><canvas aria-label="Prévia da arte da loja"></canvas></figure>
+</section>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d');
+let screenshot, error='', generation=0;
+function draw(){
+  const [w,h]=el('size').value.split('x').map(Number);
+  canvas.width=w;canvas.height=h;
+  const dark=el('theme').value==='Silver',ink=dark?'#dce0eb':'#181816',accent=dark?'#28fbff':'#6333ec';
+  ctx.fillStyle=dark?'#080b1b':'#f6f3e9';ctx.fillRect(0,0,w,h);
+  const title=el('feature').value.trim();
+  ctx.fillStyle=ink;ctx.save();ctx.translate(w*.066,h*.049);ctx.scale(w/1260,w/1260);
+  ctx.fill(new Path2D('@MARK@'));ctx.restore();
+  ctx.textBaseline='middle';ctx.font='555 '+w*.043+'px Space, sans-serif';
+  ctx.fillText('PlumaByte',w*.135,h*.049+w*.022);
+  const caption=title||'Título da funcionalidade';
+  let size=w*.074;
+  const lines=[];
+  function wrap(){
+    lines.length=0;ctx.font='600 '+size+'px Space, sans-serif';
+    let line='';
+    for(const word of caption.split(/\s+/)){
+      if(line&&ctx.measureText(line+' '+word).width>w*.87){lines.push(line);line=word}
+      else line+=(line?' ':'')+word;
+    }
+    lines.push(line);
+  }
+  wrap();
+  while((lines.length>2||lines.some(l=>ctx.measureText(l).width>w*.87))&&size>10){size*=.95;wrap()}
+  lines.forEach((l,i)=>ctx.fillText(l,w*.065,h*.148+(i-(lines.length-1)/2)*size*1.08));
+  ctx.fillStyle=accent;ctx.fillRect(w*.067,h*.21,w*.11,w*.007);
+  if(screenshot){
+    const scale=Math.min(w*.87/screenshot.width,h*.725/screenshot.height);
+    const sw=screenshot.width*scale,sh=screenshot.height*scale;
+    ctx.imageSmoothingQuality='high';
+    ctx.shadowBlur=w*.025;ctx.shadowColor='#0002';
+    ctx.drawImage(screenshot,(w-sw)/2,h*.605-sh/2,sw,sh);
+  }else{
+    ctx.fillStyle=dark?'#161e35':'#eae6da';ctx.fillRect(w*.065,h*.25,w*.87,h*.7);
+    ctx.fillStyle=ink;ctx.textAlign='center';ctx.font='450 '+w*.04+'px Space, sans-serif';
+    ctx.fillText('Sua captura aparecerá aqui',w*.5,h*.6);
+  }
+  el('jpeg').disabled=el('export').disabled=!screenshot||!title;
+  el('message').textContent=error||(!screenshot?'Selecione uma captura real em retrato.':!title?'Digite o título da funcionalidade.':'PNG opaco · '+w+' × '+h+' px');
+}
+for(const id of ['feature','size','theme'])el(id).oninput=draw;
+el('shot').onchange=async e=>{
+  const token=++generation;
+  const file=e.target.files[0];screenshot?.close();screenshot=null;error='';draw();
+  if(!file)return;
+  try{
+    if(!['image/png','image/jpeg','image/webp'].includes(file.type))throw Error();
+    const pic=await createImageBitmap(file);
+    if(token!==generation){pic.close();return}
+    if(pic.width>=pic.height){pic.close();error='Escolha uma captura em retrato.'}
+    else screenshot=pic;
+  }catch{error='Escolha um arquivo PNG, JPEG ou WebP válido.'}
+  draw();
+};
+// Canvas.toBlob can write RGBA even for opaque pixels. Encode truecolor PNG
+// with an RGB scanline per row and the Sub filter for screen content.
+function u32(n){
+  const bytes=new Uint8Array(4);
+  new DataView(bytes.buffer).setUint32(0,n);
+  return bytes;
+}
+const table=Uint32Array.from({length:256},(_,n)=>{
+  for(let i=0;i<8;i++)n=(n>>>1)^((n&1)?0xedb88320:0);
+  return n;
+});
+function chunk(type,data){
+  const name=new TextEncoder().encode(type);
+  let crc=0xffffffff;
+  for(const bytes of [name,data])for(const byte of bytes)crc=table[(crc^byte)&255]^(crc>>>8);
+  return new Blob([u32(data.length),name,data,u32(crc^0xffffffff)]);
+}
+async function rgbPng(){
+  const {width:w,height:h}=canvas;
+  const pixels=ctx.getImageData(0,0,w,h).data;
+  const rows=new Uint8Array((w*3+1)*h);
+  let p=0,k=0;
+  for(let y=0;y<h;y++){
+    rows[k++]=1;
+    let r=0,g=0,b=0;
+    for(let x=0;x<w;x++,p+=4){
+      rows[k++]=pixels[p]-r;rows[k++]=pixels[p+1]-g;rows[k++]=pixels[p+2]-b;
+      r=pixels[p];g=pixels[p+1];b=pixels[p+2];
+    }
+  }
+  const head=new Uint8Array([...u32(w),...u32(h),8,2,0,0,0]);
+  const stream=new Blob([rows]).stream().pipeThrough(new CompressionStream('deflate'));
+  const data=new Uint8Array(await new Response(stream).arrayBuffer());
+  return new Blob([new Uint8Array([137,80,78,71,13,10,26,10]),chunk('IHDR',head),chunk('IDAT',data),chunk('IEND',new Uint8Array())],{type:'image/png'});
+}
+async function save(format){
+  await document.fonts.ready;draw();if(el('export').disabled)return;
+  const name='PlumaByte-'+el('theme').value+'-'+el('size').value+'.'+format;
+  try{
+    const blob=format==='png'?await rgbPng():await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.95));
+    if(!blob||blob.size>8000000){el('message').textContent='A imagem excede 8 MB. Tente JPEG ou use uma captura mais simples.';return}
+    const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download=name;link.click();
+    setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+    el('message').textContent='Imagem gerada · '+name;
+  }catch{el('message').textContent='Não foi possível gerar a imagem neste navegador. Experimente JPEG ou atualize o navegador.'}
+}
+el('export').onclick=()=>save('png');
+el('jpeg').onclick=()=>save('jpg');
+draw();document.fonts.ready.then(draw);
+</script></html>
