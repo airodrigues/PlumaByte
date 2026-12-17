@@ -24,7 +24,7 @@ Edite os arquivos de [tools](tools/), não as saídas de [kit](kit/). A geraçã
 
 ## Referências da página
 
-A prévia local usa fundos uniformes. Cream combina fundo `#F6F3E9` e texto `#121212`. Petrol combina fundo `#394446` e texto `#DEE2E3`. A pluma mantém as cores originais nos dois modos. O acervo e a versão publicada ainda usam Cream e Silver. As referências abaixo documentam a Silver original.
+A página oficial usa fundos uniformes. Cream combina fundo `#F6F3E9` e texto `#121212`. Petrol combina fundo `#394446` e texto `#DEE2E3`. A pluma mantém as cores originais nos dois modos. O acervo gráfico anterior conserva as referências Cream e Silver. As referências abaixo documentam a Silver original.
 
 A marca se escreve **PlumaByte**, com P e B maiúsculos. O slogan é **Light software. Big impact.** A pena remete à leveza e os pixels ao software. O título tem menos brilho que a pena para manter a ilustração em destaque.
 

@@ -2,7 +2,7 @@
 
 *Light software. Big impact.*
 
-**Cream e Petrol** — prévia local da página inicial com fundo uniforme. A versão pública permanece em Cream e Silver até nova publicação. Funciona offline. O projeto está somente em Git local.
+**Cream e Petrol** — página oficial publicada com fundo uniforme e pluma interativa. Funciona offline. O projeto está somente em Git local.
 
 [plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O Worker `plumabyte` serve apenas a saída de `website/dist/`. A publicação foi manual, sem sincronização com o Git. Os estudos continuam locais.
 

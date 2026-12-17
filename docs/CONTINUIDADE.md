@@ -9,7 +9,7 @@ Abra a pasta `D:\IA\PlumaByte` como raiz de um novo projeto. O Codex encontrará
 - **PlumaByte** é a marca independente escolhida para distribuir software útil. A intenção inicial é oferecer produtos gratuitos para construir reputação. Ainda não há produto anunciado nesta página.
 - O site inicial é uma apresentação visual em inglês. Manter o slogan *Light software. Big impact.* e a interação da pena.
 - Entre Aurora e Gold, Alexandre escolheu experimentar a Aurora e considerou a **Aurora Silver** adequada para uma primeira versão. O estudo Gold permanece acessível na [galeria](../experiments/motion/dist/index.html), tecla 5.
-- Segundo Alexandre, `plumabyte.com` e `plumabyte.app` foram registrados na Cloudflare. O papel de cada domínio continua em aberto.
+- Segundo Alexandre, `plumabyte.com` e `plumabyte.app` foram registrados na Cloudflare. Os dois domínios servem a mesma página pelo Worker plumabyte.
 
 ## Estado da v0.1.0
 
@@ -157,6 +157,13 @@ Na galeria, Cream usa texto #121212 e mantém o progresso #394446. Os botões de
 - **Conferido** com 13 testes, geradores e navegador integrado em 1080 × 625 e 390 × 844. Verificados os temas, pausa, interação, persistência ao recarregar e retorno ao modo automático. Sem teste em aparelho físico.
 - **Aceite e publicação**. Aguardando avaliação de Alexandre. Sem commit, mesclagem ou deploy. A publicação existente continua em Cream e Silver.
 
+## Publicação de Cream e Petrol · 16 de dezembro de 2026
+
+- **Aceite**. Alexandre aprovou a página sem Aurora nem catálogo e autorizou o commit, a mesclagem e a publicação nos dois domínios.
+- **Git local**. Acervo e estudos em 1754e9a, site em 6f9fe80, integração de codex/cream-petrol em main no merge d845642. Sem remoto configurado.
+- **Publicado**. Wrangler 4.171.0, versions upload e versions deploy a 100% no Worker plumabyte, versão 4104562b-cd1c-4490-ac57-e74336d25f57. Apenas website/dist/index.html foi enviado, sem alteração de DNS ou rotas. Versão anterior 856875ff-3942-4315-b240-c848e7373a77.
+- **Conferido**. 13 testes, verificações dos geradores e do acervo. Prévia e workers.dev retornaram HTTP 200 e o SHA-256 local DF9AFA418BEFED9BAC3646A5D92118DC7CB637EEBA78F4DEDAA2E74506085A56. Os dois domínios responderam HTTP 200. O HTML corresponde ao arquivo aprovado exceto pela inclusão de 367 bytes do beacon Cloudflare Insights em cada domínio.
+
 ## Próximo passo sugerido
 
-Aguardar o pedido de Alexandre para as operações de Git e Workers. Conferir o estado do repositório antes de prosseguir, pois o trabalho local está em main com alterações anteriores e arquivos novos.
+Conferir a versão publicada em aparelho físico. O catálogo fictício e o Design System permanecem locais.
