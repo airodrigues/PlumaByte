@@ -2,7 +2,9 @@
 
 *Light software. Big impact.*
 
-**Aurora Silver · v0.1.0** — primeira página da marca independente de Alexandre. Funciona offline. O projeto está somente em Git local.
+**Cream e Petrol** — prévia local da página inicial com fundo uniforme. A versão pública permanece em Cream e Silver até nova publicação. Funciona offline. O projeto está somente em Git local.
+
+[plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O Worker `plumabyte` serve apenas a saída de `website/dist/`. A publicação foi manual, sem sincronização com o Git. Os estudos continuam locais.
 
 ## Abrir agora
 
@@ -14,19 +16,21 @@ No Windows, abra [website/dist/index.html](website/dist/index.html) no navegador
 Start-Process .\website\dist\index.html
 ```
 
+A página acompanha o tema do aparelho. O botão de lua e sol salva a escolha no navegador por domínio. Use “Use device theme” no rodapé para retomar o modo automático. Veja [theme.js](website/theme.js).
+
 Mova o ponteiro sobre a pena e o nome. Clique ou toque para dispersar os pixels. Os controles superiores permitem pausar e, em navegadores compatíveis, entrar em tela cheia. O site respeita a preferência do sistema por menos movimento.
 
 ![Aurora Silver em tela ampla, com seletor da prévia de comparação](brand/previews/silver.png)
 
-A captura acima é do comparador. O seletor no rodapé só aparece no estudo.
+A captura acima é do comparador histórico com Aurora. O seletor no rodapé só aparece no estudo.
 
 ## Trabalhar no site
 
-Edite [website/page.html](website/page.html) e [website/feather.js](website/feather.js). O primeiro contém o HTML e o CSS. O segundo desenha a pena e o fundo em Canvas 2D e controla a interação. Para gerar e testar, use Node.js com suporte a `node --test`. A montagem foi verificada no Node.js 26.13.0 e usa apenas módulos nativos.
+Edite [website/page.html](website/page.html) e [website/feather.js](website/feather.js). O primeiro contém o HTML e o CSS. O segundo desenha a pena em Canvas 2D transparente sobre o fundo uniforme do CSS e controla a interação. Para gerar e testar, use Node.js com suporte a `node --test`. A montagem foi verificada no Node.js 26.13.0 e usa apenas módulos nativos.
 
 ```powershell
 node website/build.mjs
-node --test tests/site.test.mjs
+node --test tests/*.test.mjs
 git status --short
 ```
 
@@ -34,6 +38,7 @@ O [gerador](website/build.mjs) incorpora código, fontes e licenças em um únic
 
 ## Referências
 
+- [Acervo gráfico local](brand/kit/index.html) · [Mapa visual](brand/kit/midia/identidade.png) · [Estúdio de capturas para lojas](brand/kit/studio.html)
 - [Orientações para o Codex](AGENTS.md) e [continuidade](docs/CONTINUIDADE.md)
 - [Identidade visual, símbolo e fontes](brand/README.md)
 - [Galerias e histórico de estudos](experiments/README.md)

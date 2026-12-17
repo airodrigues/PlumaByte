@@ -9,6 +9,7 @@ const sources = {
   "@SPACE@": read(fonts + "space-grotesk-latin-wght-normal.woff2", "base64"),
   "@OFLSPACE@": read(fonts + "OFL-Space-Grotesk.txt"),
   "@OFL@": read(fonts + "OFL-Plus-Jakarta-Sans.txt"),
+  "@THEME@": read("theme.js"),
   "@ART@": read("feather.js"),
 };
 

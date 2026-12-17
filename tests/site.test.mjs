@@ -13,12 +13,17 @@ test("HTML versionado corresponde ao código e aos arquivos da marca", () => {
   execFileSync(process.execPath, [fileURLToPath(url("website/build.mjs")), "--check"]);
 });
 
-test("Entrada principal abre Silver sem o seletor de versões", () => {
-  assert.match(site, /<body data-clean data-version="silver">/);
+test("Entrada principal oferece Cream e Petrol sem iluminação, catálogo ou comparador", () => {
+  assert.match(site, /prefers-color-scheme: dark/);
   assert.match(site, />PlumaByte<\/h1>/);
   assert.ok(site.includes("Light software. Big impact."));
   assert.ok(site.includes("prefers-reduced-motion"));
-  assert.ok(site.includes("nav.hidden = clean"));
+  assert.match(site, /background:#394446;color:#dee2e3/);
+  assert.match(site, /background:#f6f3e9;color:#121212/);
+  assert.doesNotMatch(site, /paintLight|prepareLight|createImageData|auroraToggle/);
+  assert.match(site, /id="theme"/);
+  assert.match(site, /id="automatic"/);
+  assert.doesNotMatch(site, /swatches|TidyDrop|FocusTick|HueKit|Our apps|Pearl/);
 });
 
 test("HTML autônomo tem código válido, fontes incorporadas e licenças", () => {
@@ -27,9 +32,9 @@ test("HTML autônomo tem código válido, fontes incorporadas e licenças", () =
   for (const family of ["Space-Grotesk", "Plus-Jakarta-Sans"]) {
     assert.ok(site.includes(read("brand/fonts/OFL-" + family + ".txt")));
   }
-  const js = site.match(/<script>([\s\S]*?)<\/script>/);
-  assert.ok(js);
-  new Script(js[1]);
+  const scripts = [...site.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+  assert.equal(scripts.length, 2);
+  new Script(scripts.map(m => m[1]).join("\n"));
 });
 
 test("As três galerias históricas estão disponíveis localmente", () => {
