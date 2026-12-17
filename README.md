@@ -2,9 +2,9 @@
 
 *Light software. Big impact.*
 
-**Cream e Petrol** — página oficial publicada com fundo uniforme e pluma interativa. Funciona offline. O projeto está somente em Git local.
+**Cream e Petrol** — página oficial publicada com fundo uniforme e pluma interativa. Funciona offline. O [repositório privado da PlumaByte](https://github.com/airodrigues/PlumaByte) reúne o site, o Design System, o acervo e os estudos. A pasta local `Apps/` é ignorada porque cada aplicativo tem seu próprio repositório.
 
-[plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O Worker `plumabyte` serve apenas a saída de `website/dist/`. A publicação foi manual, sem sincronização com o Git. Os estudos continuam locais.
+[plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O Worker `plumabyte` serve apenas a saída de `website/dist/`. A publicação é manual. Enviar commits ao GitHub não atualiza o Worker.
 
 ## Abrir agora
 

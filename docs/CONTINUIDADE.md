@@ -164,6 +164,10 @@ Na galeria, Cream usa texto #121212 e mantém o progresso #394446. Os botões de
 - **Publicado**. Wrangler 4.171.0, versions upload e versions deploy a 100% no Worker plumabyte, versão 4104562b-cd1c-4490-ac57-e74336d25f57. Apenas website/dist/index.html foi enviado, sem alteração de DNS ou rotas. Versão anterior 856875ff-3942-4315-b240-c848e7373a77.
 - **Conferido**. 13 testes, verificações dos geradores e do acervo. Prévia e workers.dev retornaram HTTP 200 e o SHA-256 local DF9AFA418BEFED9BAC3646A5D92118DC7CB637EEBA78F4DEDAA2E74506085A56. Os dois domínios responderam HTTP 200. O HTML corresponde ao arquivo aprovado exceto pela inclusão de 367 bytes do beacon Cloudflare Insights em cada domínio.
 
+## Repositório privado no GitHub
+
+Alexandre autorizou a publicação privada. O remoto `origin` aponta para [airodrigues/PlumaByte](https://github.com/airodrigues/PlumaByte). A visibilidade privada foi confirmada antes do envio. A pasta `/Apps/`, incluindo Zerup, fica fora do Git da PlumaByte. A regra foi conferida com `git check-ignore` e o histórico da main não contém essa pasta. O deploy no Workers continua independente.
+
 ## Próximo passo sugerido
 
 Conferir a versão publicada em aparelho físico. O catálogo fictício e o Design System permanecem locais.

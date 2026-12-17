@@ -1,3 +1,6 @@
+# Aplicativos com repositórios próprios
+/Apps/
+
 # Dados locais
 .wrangler/
 .env
