@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PlumaByte · Design System</title>
+<link rel="icon" href="@favicon@">
+<style id="system">@system@</style>
+<style>@gallery@</style>
+</head>
+<body class="pb" data-theme="Petrol">
+<a class="skip pb-button" href="#library">[Skip to components|Ir aos componentes]</a>
+<header class="bar">
+ <div class="shell pb-between">
+  <div class="pb-row"><button class="mobile" id="openNav" aria-label="Menu" aria-expanded="false" aria-controls="side">@menu@</button>
+  <a class="brand" aria-label="PlumaByte" href="#top">@logo@PlumaByte</a><span class="version">v1.0</span></div>
+  <div class="pb-row tools">
+   <button id="lang" aria-label="Português" title="Português">@globe@<span>EN</span></button>
+   <div class="pb-tabs" aria-label="Theme" role="group">
+    <button aria-pressed="false" data-palette="Cream">@sun@Cream</button>
+    <button aria-pressed="false" data-palette="Silver">@moon@Silver</button>
+    <button aria-pressed="true" data-palette="Petrol">@palette@Petrol</button>
+   </div>
+  </div>
+ </div>
+</header>
+<div class="shell layout" id="top">
+ <aside id="side">
+  <label class="pb-search">@search@<input class="pb-input" type="search" id="search" aria-label="Search components" placeholder="Search..." aria-keyshortcuts="/"><kbd>/</kbd></label>
+  <nav aria-label="Sections">
+   <p class="eyebrow">[Library|Biblioteca]</p>
+   <a href="#top" class="current">@grid@[Overview|Visão geral]</a>
+   <a href="#foundations">@layers@[Foundations|Fundamentos]</a>
+   <a href="#icons">@palette@[Icons|Ícones]</a>
+   <p class="eyebrow">[Components|Componentes]</p>
+   <a href="#buttons">@cursor@[Buttons|Botões]</a>
+   <a href="#fields">@mail@[Inputs|Campos]</a>
+   <a href="#selection">@sliders@[Selection|Seleção]</a>
+   <a href="#navigation">@nav@[Navigation|Navegação]</a>
+   <a href="#feedback">@bell@[Feedback|Avisos]</a>
+   <a href="#data">@table@[Data table|Tabela]</a>
+   <a href="#settings">@settings@[Settings|Ajustes]</a>
+  </nav>
+  <button class="pb-button outline" id="cssDownload">@download@[Download CSS|Baixar CSS]</button>
+ </aside>
+ <main>
+  <div class="hero">
+   <div>
+    <h1>Design <span>System<svg viewBox="0 0 300 21" aria-hidden="true" preserveAspectRatio="none"><path d="M4 14Q143 -7 298 12Q304 15 288 16Q139 7 10 21Q-3 21 4 14"/></svg></span></h1>
+    <p>[Explore the building blocks of PlumaByte.|Explore a interface da PlumaByte.]<br>[Try the controls, switch themes and copy the code.|Teste os controles, troque o tema e copie o código.]</p>
+   </div>
+   <div class="plume"><img src="@light@" alt=""><img src="@dark@" alt=""></div>
+  </div>
+  <section id="library">
+   <div class="pb-between heading"><h2>[Components|Componentes]</h2><button class="reset" id="reset">@refresh@[Reset demos|Restaurar exemplos]</button></div>
+   <p hidden id="empty" role="status">[No matches. Try a different search.|Nenhum resultado. Tente outra busca.]</p>
+   <div class="cards">
+    <article id="buttons" data-tags="action primary secondary danger disabled botões">
+     <h3>[Buttons|Botões]</h3>
+     <div class="pb-stack">
+      <div class="pb-row"><button class="pb-button primary" data-action="add">@plus@[Create|Criar]</button>
+       <button class="pb-button" data-action="save">[Save|Salvar]</button>
+       <button class="pb-button outline" data-action="cancel">[Cancel|Cancelar]</button></div>
+      <div class="pb-row"><button class="pb-button outline" data-action="download">@download@[Download|Baixar]</button>
+       <button class="pb-button ghost" data-action="details">[Details|Detalhes]@arrow@</button>
+       <button class="pb-button square outline" aria-label="Favorite" aria-pressed="false" data-action="favorite">@heart@</button></div>
+      <div class="pb-row"><button class="pb-button danger" data-action="remove">@bin@[Delete|Excluir]</button>
+       <button class="pb-button" disabled>[Disabled|Inativo]</button></div>
+     </div>
+    </article>
+    <article id="fields" data-tags="input form validation text password email formulário senha campos">
+     <h3>[Input fields|Campos de texto]</h3>
+     <div class="pb-stack">
+      <label class="pb-field">[Email address|E-mail]<span class="pb-search">@mail@<input class="pb-input" id="email" type="email" placeholder="hello@plumabyte.com" autocomplete="off" aria-describedby="error"></span></label>
+      <small id="error" role="alert" hidden>[Enter a valid email.|Digite um e-mail válido.]</small>
+      <div class="pair"><label class="pb-field">[Format|Formato]<select id="format" class="pb-input"><option>PNG</option><option>SVG</option><option>JPEG</option></select></label>
+      <label class="pb-field">[File name|Nome do arquivo]<input class="pb-input" id="file" placeholder="PlumaByte"></label></div>
+     </div>
+    </article>
+    <article id="selection" data-tags="checkbox radio switch toggle slider range controles seleção">
+     <h3>[Selection controls|Controles de seleção]</h3>
+     <div class="pb-stack">
+      <div class="pb-row"><label class="pb-choice"><input type="checkbox" checked>[Selected|Selecionado]</label><label class="pb-choice"><input type="checkbox">[Optional|Opcional]</label></div>
+      <div class="pb-row"><label class="pb-choice"><input type="radio" name="size" checked>[Original|Original]</label><label class="pb-choice"><input type="radio" name="size">[Compact|Compacto]</label></div>
+      <label class="pb-choice"><input class="pb-switch" type="checkbox" role="switch" checked>[Auto-save|Salvar automaticamente]</label>
+      <label class="pb-field"><span class="pb-between">[Quality|Qualidade]<output id="qualityValue">75%</output></span><input type="range" class="pb-slider" aria-label="Quality" id="quality" value="75"></label>
+     </div>
+    </article>
+    <article id="badges" data-tags="feedback status labels chips tags badges etiquetas estados">
+     <h3>[Badges & progress|Estados e progresso]</h3>
+     <div class="pb-stack">
+      <div class="pb-row"><span class="pb-badge good">[Ready|Pronto]</span><span class="pb-badge info">[Syncing|Sincronizando]</span><span class="pb-badge warn">[Pending|Pendente]</span><span class="pb-badge bad">[Error|Erro]</span></div>
+      <div class="pb-between"><span class="pb-row">@folder@[Exporting files|Exportando arquivos]</span><output id="percent">64%</output></div>
+      <progress class="pb-progress" max="100" value="64" aria-label="Export"></progress>
+      <button class="pb-button outline" id="run">@refresh@[Run demo|Simular exportação]</button>
+     </div>
+    </article>
+    <article id="navigation" data-tags="navigation tabs menu breadcrumbs navegação abas">
+     <h3>[Navigation|Navegação]</h3>
+     <div class="pb-stack">
+      <div class="pb-tabs" id="views" role="group" aria-label="Files">
+       <button aria-pressed="true">[Recent|Recentes]</button><button aria-pressed="false">[Shared|Compartilhados]</button><button aria-pressed="false">[Starred|Favoritos]</button>
+      </div>
+      <div class="pb-between"><span class="pb-row">@file@<span id="viewName">PlumaByte.svg</span></span>
+       <details class="pb-menu"><summary class="pb-button outline">[Actions|Ações]@down@</summary><div>
+        <button data-action="copyName">@copy@[Copy name|Copiar nome]</button>
+        <button data-action="details">@info@[Details|Detalhes]</button>
+        <button data-action="remove">@bin@[Delete|Excluir]</button>
+       </div></details>
+      </div>
+      <details class="faq"><summary>[Where are files saved?|Onde ficam os arquivos?]</summary><p class="pb-muted">[Downloads go to the folder you choose in your browser.|O navegador salva os arquivos na pasta escolhida para downloads.]</p></details>
+     </div>
+    </article>
+    <article id="feedback" data-tags="feedback toast alerts notification dialog modal mensagens alertas avisos">
+     <h3>[Alerts & dialogs|Avisos e diálogos]</h3>
+     <div class="pb-stack">
+      <div class="pb-alert good">@checkring@[Changes saved.|Alterações salvas.]</div>
+      <div class="pb-alert warn">@warning@[Storage is almost full.|Pouco espaço disponível.]</div>
+      <div class="pb-row"><button class="pb-button primary" data-action="add">[Open dialog|Abrir diálogo]</button>
+       <button class="pb-button outline" data-action="save">@bell@[Show toast|Notificar]</button></div>
+     </div>
+    </article>
+    <article id="data" class="wide" data-tags="table pagination sort files tabela ordenação paginação">
+     <h3>[Data table|Tabela de dados]</h3>
+     <div class="pb-stack">
+      <div class="scroll"><table class="pb-table"><thead><tr><th><button id="sort">[Name|Nome]@sort@</button></th><th>[Status|Estado]</th><th>[Size|Tamanho]</th><th>[Type|Tipo]</th></tr></thead><tbody></tbody></table></div>
+      <div class="pb-between"><span class="pb-muted" id="range" aria-live="polite"></span><div class="pb-row"><button class="pb-button outline square" id="prev" aria-label="Previous">@back@</button><button class="pb-button outline square" id="next" aria-label="Next">@next@</button></div></div>
+     </div>
+    </article>
+    <article id="settings" data-tags="preferences accessibility offline settings motion language acessibilidade idioma perfil">
+     <h3>[Preferences|Preferências]</h3>
+     <div class="pb-stack">
+      <label class="pb-between pb-choice">[Reduce motion|Reduzir movimento]<input class="pb-switch" id="motion" type="checkbox" role="switch"></label>
+      <label class="pb-between pb-choice">[Larger text|Texto maior]<input class="pb-switch" id="big" type="checkbox" role="switch"></label>
+      <label class="pb-field">[Language|Idioma]<select id="language" class="pb-input"><option value="en">English</option><option value="pt-BR">Português (Brasil)</option></select></label>
+      <div class="pb-alert info">@info@[Works offline. Demos use sample data.|Funciona offline. Os dados são fictícios.]</div>
+     </div>
+    </article>
+    <article id="typography" data-tags="foundations fonts typography space grotesk fontes tipografia">
+     <h3>[Typography|Tipografia]</h3>
+     <div class="pb-stack">
+      <div class="specimen">Aa <span>Space Grotesk</span></div>
+      <div class="pb-between"><h2>PlumaByte</h2><small>555</small></div>
+      <div class="pb-between"><p style="font-size:1.18em;font-weight:380">Light software. Big impact.</p><small>380</small></div>
+      <div class="pb-between">[Body text|Texto corrido]<small>450</small></div>
+     </div>
+    </article>
+    <article id="foundations" class="wide" data-tags="foundations cores paleta colors palette token espaçamento tipografia">
+     <h3>[Color palette|Paleta de cores]</h3>
+     <div class="swatches"></div>
+    </article>
+    <article id="icons" class="wide" data-tags="icons svg ícones">
+     <h3>[Icons|Ícones]</h3>
+     <div class="iconGrid">@iconGrid@</div>
+    </article>
+   </div>
+  </section>
+  <footer class="pb-between"><span>PlumaByte · Light software. Big impact.</span><a href="#top">[Back to top|Voltar ao topo] ↑</a></footer>
+ </main>
+</div>
+<dialog class="pb-dialog" id="popup" aria-labelledby="dialogTitle">
+ <div class="pb-stack"><div class="pb-between"><h2 id="dialogTitle"></h2><button class="pb-button square outline" id="close" aria-label="Close">@x@</button></div>
+ <div id="content"></div><div class="pb-row"><button id="confirm" class="pb-button primary"></button><button id="dismiss" class="pb-button outline">[Cancel|Cancelar]</button></div></div>
+</dialog>
+<div class="pb-toast" role="status" id="toast"></div>
+<script>@js@</script>
+<!-- @license@ -->
+</body></html>

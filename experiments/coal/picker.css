@@ -1,0 +1,29 @@
+#palette[aria-expanded=true]{background:#dce0eb;color:#181816}
+#picker{position:absolute;top:calc(max(env(safe-area-inset-top),var(--inset)) + 54px);right:var(--edge);width:min(296px,calc(100% - 2 * var(--edge)));box-sizing:border-box;max-height:calc(100dvh - 134px);overflow:auto;touch-action:pan-y;padding:12px 17px;border:1px solid #ffffff35;border-radius:20px;background:#19191bf5;color:#fafafa;box-shadow:0 12px 36px #0004;font-size:14px;color-scheme:dark}
+#picker .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#picker strong{font-size:17px;font-weight:550;letter-spacing:-.03em}
+#closePicker{font:24px/1 Space;width:32px;height:32px;margin-right:-6px}
+#tones{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:10px 0 15px}
+#tones button{background:var(--tone);height:34px;border-radius:10px;border:1px solid #ffffff42}
+#tones button:hover{border-color:white}
+#tones [aria-pressed=true]{outline:2px solid white;outline-offset:2px}
+#tones [aria-pressed=true]::before{content:"✓";color:white}
+#hex,#custom,#restore{box-sizing:border-box;height:36px;border:1px solid #ffffff35;border-radius:10px;background:#ffffff08;color:white}
+#custom{width:42px;padding:3px;cursor:pointer}
+#custom::-webkit-color-swatch-wrapper{padding:0}
+#custom::-webkit-color-swatch{border:none;border-radius:6px}
+#hex{font:16px monospace;text-align:center;min-width:0;width:100%;flex:1;user-select:text}
+#hex[aria-invalid=true]{outline:2px solid #ff957f}
+#restore{font:500 13px Space;padding:0 12px}
+#restore:hover,#closePicker:hover{color:#ffd58c}
+#picker label{font-size:13px;color:#dcdcdc;margin-top:12px}
+#brightness{width:100%;margin:0;accent-color:#eee;height:28px;cursor:pointer;touch-action:none}
+@media(min-aspect-ratio:1/1){#picker{right:auto;left:var(--edge)}}
+@media(max-aspect-ratio:1/1){
+  #picker{top:auto;bottom:calc(max(2vh,env(safe-area-inset-bottom)) + 52px);right:50%;transform:translateX(50%);width:min(380px,calc(100% - 24px));padding:9px 14px}
+  #tones{grid-template-columns:repeat(9,1fr);gap:6px;margin:6px 0 10px}
+  #tones button{height:30px;border-radius:8px}
+  #picker label{margin-top:6px}
+  #brightness{height:23px}
+}
+@media(max-height:430px){#picker{top:8px;right:auto;left:8px;max-height:calc(100dvh - 16px);transform:none}}

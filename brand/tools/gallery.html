@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="web/favicon.svg">
+<title>PlumaByte · Acervo gráfico</title>
+<style>
+@font-face{font-family:Space;src:url(data:font/woff2;base64,@FONT@);font-weight:300 700;font-display:swap}
+*{box-sizing:border-box}body{margin:0;color:#181816;background:#f6f3e9;font:450 16px/1.48 Space,system-ui,sans-serif}
+a,button,select,input{font:inherit;color:inherit}
+button,select,a{cursor:pointer}
+a{text-decoration:none}button{background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #6333ec;outline-offset:4px}
+.wrap{width:min(91%,1380px);margin:auto}
+header,.tools,.line,.links,.title,.hero,nav,.word,.meta,footer{display:flex;align-items:center}
+header,footer,.title,.meta,.line{justify-content:space-between}
+header{height:84px;border-bottom:1px solid #d6d2c7}
+.word{font-size:25px;letter-spacing:-.06em;font-weight:620;gap:9px}.word img{width:39px}
+.links,.tools{gap:18px;font-size:14px}
+.pill,.tools>*{border:1px solid #cecbbf;border-radius:30px;padding:10px 16px}
+.pill{display:inline-flex;align-items:center;gap:12px}
+.primary,.pill:hover,nav .active{background:#181816;color:white;border-color:#181816}
+.primary:hover{background:#562add;border-color:#562add}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.055em;font-weight:565}
+h1{font-size:clamp(48px,6.2vw,96px);line-height:.98;margin:14px 0 22px}
+.hero{justify-content:space-between;position:relative;padding:54px 0 52px;gap:20px}
+.hero p{max-width:485px;margin-bottom:24px;color:#514f49;font-size:clamp(16px,1.38vw,20px)}
+.kicker{font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:.14em;color:#5830c0}
+.art{display:flex;gap:0;width:46%;align-self:stretch;border:1px solid #d7d3c8;border-radius:24px;overflow:hidden;position:relative;background:linear-gradient(90deg,#fffdf7 50%,#080b1b 50%)}
+.art img{width:100%;height:96%;object-fit:contain;position:absolute;left:0;top:1%}
+.art img:first-child{clip-path:inset(0 50% 0 0)}
+.art img:nth-child(2){clip-path:inset(0 0 0 50%)}
+.art span{position:absolute;bottom:18px;left:22px;font-size:14px}
+.art span:last-child{color:#dce0eb;left:auto;right:22px}
+nav{gap:7px;flex-wrap:wrap;padding:20px 0;border-block:1px solid #d6d2c7}
+nav button{padding:9px 14px;border-radius:28px;font-size:14px;font-weight:530}
+nav button:hover:not(.active){background:#e9e5da}
+.title{padding:30px 0 12px;gap:12px}
+h2{font-size:36px}.tools{gap:9px;flex-wrap:wrap}
+.tools>*{padding:10px 14px;background:#fffdf7;min-width:0}
+input{width:205px}#note{max-width:860px;color:#514f49;margin:0 0 23px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+article,.swatches,.memo{border:1px solid #d8d5ca;background:#fffdf7;border-radius:18px;overflow:hidden}
+article{display:flex;flex-direction:column}
+.tile{display:grid;place-items:center;background:var(--bg,#eeeae0);height:clamp(180px,17vw,246px);position:relative}
+.tile img{position:absolute;inset:0;margin:auto;width:78%;height:76%;object-fit:contain}
+.tile.scale img{height:90%;width:90%}
+.tile.silver{background:#0b1022;color:#dce0eb}.tile.cream{background:#f1eee5}
+.tile.flat img{width:100%;height:100%;object-fit:contain}
+.tile b{font-size:58px;font-weight:555;letter-spacing:-.065em}
+.tile:hover img{transform:scale(1.025)}
+.tile.flat:hover img{transform:none}
+.desc{padding:20px;display:flex;flex-direction:column;flex:1}
+h3{font-size:22px;overflow-wrap:anywhere;letter-spacing:-.035em}
+small{font-size:13px;color:#5e5d56;overflow-wrap:anywhere;display:block;margin:7px 0 16px}
+.meta{margin-top:auto;font-size:13px;gap:8px}
+.meta span{color:#595950}.meta a{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#562add}
+.meta a:hover,.links a:not(.pill):hover,footer a:hover{text-decoration:underline}
+.swatches,.memo{padding:24px;margin-bottom:24px}
+.swatches h3,.memo h3{margin-bottom:16px}
+.chips{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:16px}
+.chips button{text-align:left;font-size:14px}
+.chips i{display:block;height:65px;border-radius:11px;border:1px solid #0001;background:var(--c);margin-bottom:7px}
+.chips small{margin:2px 0 0}
+.chips button:hover i{outline:2px solid #181816;outline-offset:2px}
+.memo{line-height:1.7}.memo a{text-decoration:underline}.memo li{margin-bottom:8px}
+.memo p{max-width:850px;margin-bottom:12px}
+.memo{overflow-x:auto}.memo table{border-collapse:collapse}.memo th,.memo td{text-align:left;border-bottom:1px solid #dedbd2;padding:7px 18px 7px 0;overflow-wrap:anywhere}
+.memo h1{display:none}.memo h2{font-size:26px;margin:32px 0 16px}
+footer{border-top:1px solid #d6d2c7;margin-top:60px;padding:24px 0 45px;font-size:14px;gap:16px;flex-wrap:wrap}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#181816;color:white;border-radius:24px;padding:10px 20px;font-size:14px}#toast:empty{display:none}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.title{flex-wrap:wrap}.chips{grid-template-columns:repeat(4,minmax(0,1fr))}.art{width:43%;flex-shrink:0}.hero{padding:36px 0}.links{gap:10px}.links .pill{font-size:13px}}
+@media(max-width:720px){
+header{height:68px}.word{font-size:20px}.word img{width:30px}.links a:not(.pill){display:none}
+.hero{display:block;padding:30px 0 20px}.art{width:100%;height:220px;margin-top:22px}
+.hero .pill{font-size:14px;padding:10px 12px}nav{padding:12px 0;gap:4px}nav button{padding:7px 10px}
+.tools{display:grid;grid-template-columns:1fr 1fr;width:100%}input{width:100%;grid-column:1/-1}
+h2{font-size:30px}.grid{grid-template-columns:100%}.tile{height:235px}.chips{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.chips button{font-size:12px}.swatches{padding:16px}.memo{padding:16px}
+}
+</style>
+<div class="wrap">
+<header><a class="word" href="index.html"><img src="simbolos/pluma-ink.svg" alt="">PlumaByte</a>
+<div class="links"><a href="midia/identidade.png" target="_blank">Mapa visual ↗</a><a href="studio.html" class="pill">Estúdio de capturas ↗</a></div></header>
+<section class="hero">
+<div><span class="kicker" id="count"></span>
+<h1>Acervo gráfico</h1>
+<p>Uma marca, dois temas. Encontre a pluma, o logotipo e as peças para cada tela.</p>
+<a class="pill primary" href="midia/identidade.png" download>Baixar mapa visual ↓</a>
+<button class="pill" id="help">Guia de uso</button>
+</div>
+<div class="art"><img src="plumas/pluma-cream-1024.png" alt="Pluma nos dois temas"><img src="plumas/pluma-silver-1024.png" alt=""><span>Cream</span><span>Silver</span></div>
+</section>
+<nav aria-label="Coleções"></nav>
+<main id="catalog">
+<div class="title"><h2 id="section"></h2><div class="tools">
+<input type="search" placeholder="Buscar no acervo" aria-label="Buscar no acervo">
+<select id="filter" aria-label="Formato"><option value="">Formatos</option></select>
+<select id="tone" aria-label="Tema"><option value="">Dois temas</option><option value="cream">Cream</option><option value="silver">Silver</option></select>
+</div></div>
+<p id="note"></p><div id="extra"></div><div class="grid"></div>
+</main>
+<footer><a href="guia.md" download>Baixar guia em Markdown ↓</a><a href="manifest.json" download>Inventário SHA-256 ↓</a><a href="#">Voltar ao topo ↑</a></footer>
+</div>
+<div id="toast" role="status"></div>
+<script>
+const {entries,colors}=@DATA@;
+const el=s=>document.querySelector(s);
+const groups={
+  start:['Essenciais','Comece por aqui. Clique na imagem para ampliar ou use o link para baixar o arquivo.'],
+  assinaturas:['Logotipos','Assinaturas em curvas. Os textos em SVG mantêm a tipografia mesmo sem a fonte instalada.'],
+  simbolos:['Símbolos','Versões compactas da marca. Os arquivos PNG têm prancheta quadrada e fundo transparente.'],
+  plumas:['Plumas','Ilustração em curvas para ampliação. As opções clean vêm sem os pixels da ponta.'],
+  cores:['Cores','Clique em uma amostra para copiar o HEX. Cada tema traz as duas faces da pena e os pixels.'],
+  interface:['Interface','Os sete controles do site em SVG e PNG. O SVG herda a cor ao ser inserido no HTML.'],
+  web:['Web e Windows','O favicon é o desenho da aba do site. Para um executável Windows, prefira o ICO multirresolução do tema.'],
+  midia:['Mídia','Compartilhamento, avatar, capa, fundo de tela e o mapa da identidade.'],
+  'google-play':['Google Play','Bases da marca. Personalize para cada app. O cabeçalho de desenvolvedor é diferente da arte de destaque.'],
+  android:['Android','Escolha um tema e copie sua pasta res inteira. Veja os detalhes de instalação no guia.'],
+  apple:['Apple','Escolha um conjunto .appiconset completo para Xcode ou use as camadas no Icon Composer.'],
+  modelos:['Capturas','Modelos editáveis. Substitua o texto e o espaço da captura por conteúdo real antes da publicação.'],
+  fontes:['Fontes','Space Grotesk é a família da marca. Plus Jakarta Sans faz parte dos estudos históricos.'],
+  all:['Tudo','O inventário completo inclui as variantes, os arquivos de configuração e as licenças.'],
+  guide:['Guia de uso','Recomendações para aplicar a identidade e preparar os aplicativos.']
+};
+const picks=['assinaturas/horizontal-ink.svg','simbolos/pluma-black.svg','plumas/pluma-cream-2048.png','assinaturas/horizontal-silver.svg','simbolos/pluma-color.svg','plumas/pluma-silver-2048.png','web/favicon.ico','google-play/icon-cream-512.png','apple/Silver.appiconset/PlumaByte.png','midia/social-cream.jpg','midia/social-silver.jpg','midia/identidade.png'];
+let group='start',timer;
+const fmt=e=>e.path.split('.').pop().toUpperCase();
+const normalize=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+el('#count').textContent='Identidade visual  /  '+entries.length+' arquivos';
+for(const f of [...new Set(entries.map(fmt))].sort())el('#filter').add(new Option(f,f));
+for(const [k,[title]] of Object.entries(groups)){
+  const b=document.createElement('button');b.textContent=title;b.dataset.key=k;b.onclick=()=>choose(k);el('nav').append(b);
+}
+function choose(k){
+  group=k;el('input').value=el('#tone').value=el('#filter').value='';draw();
+  el('nav').scrollIntoView({block:'start'});
+}
+function chips(){
+  const labels={title:'Nome',background:'Fundo',tagline:'Slogan',hint:'Dica',shaft:'Haste',upper:'Face A',lower:'Face B',pixel:'Pixel'};
+  return colors.filter(t=>!el('#tone').value||el('#tone').value===t.name.toLowerCase()).map(t=>
+    '<div class="swatches"><h3>'+t.name+'</h3><div class="chips">'+Object.entries(t.colors).map(([name,c])=>{
+      const [k,n]=name.split('-');
+      return '<button data-color="'+c+'"><i style="--c:'+c+'"></i>'+c+'<small>'+labels[k]+' '+(n||'')+'</small></button>';
+    }).join('')+'</div></div>').join('');
+}
+el('#extra').onclick=async e=>{
+  const c=e.target.closest('[data-color]')?.dataset.color;if(!c)return;
+  try{await navigator.clipboard.writeText(c);el('#toast').textContent=c+' copiado';clearTimeout(timer);timer=setTimeout(()=>el('#toast').textContent='',1600)}
+  catch{window.prompt('Copie o código da cor',c)}
+};
+function tile(e){
+  const format=fmt(e),dim=e.w?e.w+' × '+e.h+' · ':'';
+  const kb=e.size/1024;
+  const size=kb<1024?Math.max(1,Math.round(kb))+' KB':(kb/1024).toFixed(1)+' MB';
+  const pic=['SVG','JPG','PNG','WEBP','ICO'].includes(format);
+  const display=e.path.startsWith('plumas/')&&!e.path.includes('clean')&&!e.path.endsWith('jpg')?'plumas/pluma-'+e.theme+'-512.png':e.path;
+  const img=pic?'<img loading="lazy" alt="'+e.name+'" src="'+display+'">':'<b>'+(format==='WOFF2'?'Aa':format)+'</b>';
+  const style=e.path.startsWith('midia/')?'flat':e.path.includes('pluma-')?'scale':'';
+  return '<article><a class="tile '+e.theme+' '+style+'" href="'+e.path+'" target="_blank" rel="noopener">'+img+'</a><div class="desc"><h3>'+e.name+'</h3><small>'+e.path+'</small><div class="meta"><span>'+dim+size+'</span><a href="'+e.path+'" download>Baixar '+format+' ↓</a></div></div></article>';
+}
+function draw(){
+  const q=normalize(el('input').value.trim()),format=el('#filter').value,tone=el('#tone').value;
+  const k=q?'all':group;
+  el('nav').querySelectorAll('button').forEach(b=>{b.classList.toggle('active',b.dataset.key===k);b.setAttribute('aria-pressed',b.dataset.key===k)});
+  const source=k==='start'?picks.map(path=>entries.find(e=>e.path===path)):entries;
+  const results=source.filter(e=>(['start','all','guide'].includes(k)||e.path.startsWith(k+'/'))&&(!format||fmt(e)===format)&&(!tone||e.theme===tone||e.theme==='neutral')&&normalize(e.name+' '+e.path).includes(q));
+  el('#section').textContent=groups[k][0]+(k==='guide'?'':' · '+results.length);
+  el('#note').textContent=groups[k][1];
+  el('#extra').innerHTML=k==='cores'?chips():k==='guide'?document.querySelector('template').innerHTML:k==='modelos'?'<p class="memo"><a href="studio.html">Gerar um PNG com a captura do seu aplicativo ↗</a></p>':'';
+  el('.grid').innerHTML=k==='guide'?'':results.length?results.map(tile).join(''):'Nenhum arquivo encontrado. Altere os filtros.';
+}
+el('input').oninput=el('#tone').onchange=el('#filter').onchange=draw;
+el('#help').onclick=()=>choose('guide');
+draw();
+</script>
+<template>@GUIDE@</template>
+</html>

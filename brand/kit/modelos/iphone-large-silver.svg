@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2868" viewBox="0 0 1320 2868"><rect x="0" y="0" width="1320" height="2868" rx="0" fill="#080B1B"/><g transform="translate(85.8 143.4) scale(2.046)"><defs><linearGradient id="prism" x1="0" y1="1" x2=".85" y2="0"><stop offset="0" stop-color="#ff429a"/><stop offset="0.37" stop-color="#9839ff"/><stop offset="0.69" stop-color="#326eff"/><stop offset="1" stop-color="#28fbff"/></linearGradient></defs><g fill="url(#prism)"><path d="M1 52C6 32 19 9 49 9c-1 8-6 13-16 18l11-2c-6 11-19 14-29 14C24 27 31 23 37 19 22 25 11 38 3 53Z"/></g><g fill="#28fbff"><path d="M51 2h7v7h-7zm1 12h5v5h-5zm9-3h4v4h-4z"/></g></g><text x="19%" y="8%" fill="#DCE0EB" font-family="Space Grotesk, sans-serif" font-size="60.72">PlumaByte</text>
+<text x="6.5%" y="16%" fill="#DCE0EB" font-family="Space Grotesk, sans-serif" font-weight="bold" font-size="87.12">Your feature title</text>
+<g id="replace-with-screenshot">
+<rect x="6.5%" y="21%" width="87%" height="76%" fill="#DCE0EB" opacity=".06" rx="35"/>
+<text x="50%" y="60%" text-anchor="middle" fill="#DCE0EB" font-family="sans-serif" font-size="48.839999999999996">Place real app screenshot here</text>
+</g></svg>

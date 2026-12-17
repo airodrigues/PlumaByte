@@ -4,16 +4,17 @@ Na raiz, com Node.js instalado,
 
 ```powershell
 node website/build.mjs --check
-node --test tests/site.test.mjs
+node --test tests/*.test.mjs
 ```
 
 A primeira linha compara o HTML salvo com o que seria gerado a partir dos fontes. Se o código mudou de propósito, execute `node website/build.mjs`, revise o diff e repita os testes.
 
-A suíte confere a montagem, a abertura em Silver sem seletor, o código JavaScript incorporado, as fontes e licenças e a presença dos estudos históricos. Ela não renderiza pixels nem simula gestos.
+A suíte confere a montagem, os temas Cream e Petrol sem Aurora ou catálogo, a preferência salva e o retorno ao modo automático, o código JavaScript incorporado, as fontes e licenças e a presença dos estudos históricos. Ela não renderiza pixels nem simula gestos.
 
 ## Revisão no navegador após mudanças visuais
 
 1. Abra [o HTML principal](../website/dist/index.html) com a rede desligada. Confira o nome, o slogan, o símbolo e a ausência do comparador.
+   Teste o botão de tema, recarregue e confira a persistência. Retome o modo automático com “Use device theme”.
 2. Em janela ampla, confira texto à esquerda e pena à direita. Em tela estreita, confira pena acima do texto, sem cortes nem sobreposição com os controles.
 3. Mova o ponteiro sobre a pena e o nome. Clique para dispersar os pixels. Em tela de toque, arraste e toque. Confira se a pena se recompõe.
 4. Pause e retome pelos controles. Experimente tela cheia quando disponível. Com redução de movimento ativada, recarregue e confira que o movimento começa pausado.

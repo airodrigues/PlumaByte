@@ -1,14 +1,13 @@
 "use strict";
 const find = (s) => document.querySelector(s),
   canvas = find("canvas"),
-  ctx = canvas.getContext("2d", { alpha: false });
+  ctx = canvas.getContext("2d");
 const layer = document.createElement("canvas"),
   over = layer.getContext("2d");
 let g = ctx;
 const main = find("main"),
   copy = find("#copy"),
   title = find("h1"),
-  nav = find("#swatches"),
   motion = find("#motion");
 const { sin, cos, pow, PI, abs, max, min, sqrt, exp, floor } = Math,
   TAU = PI * 2;
@@ -26,18 +25,21 @@ const ink = (c, s = 1) =>
   min(255, max(0, (c[2] * s) | 0)) +
   ")";
 const aurora = {
-  name: "Aurora",
-  bg: ["#133252", "#080f29", "#030619"],
-  text: "#e8faff",
-  chip: ["#12ffc7", "#5310d8"],
   angle: -0.865,
   a: ["#4434b7", "#8c33ff", "#006aff", "#29ffea", "#4cfaff", "#b6ffea"],
   b: ["#7c237d", "#ff429a", "#b42bf0", "#623cff", "#3673f5", "#27fada"],
   stem: "#8ffbff",
   dust: ["#28fbff", "#326eff", "#9839ff", "#f6269e"],
 };
-for (const k of ["bg", "a", "b", "dust"]) aurora[k] = aurora[k].map(rgb);
+for (const k of ["a", "b", "dust"]) aurora[k] = aurora[k].map(rgb);
 aurora.stem = rgb(aurora.stem);
+const cream = {
+  light: true,
+  a: ["#392794", "#6333ec", "#135be3", "#00bfc9", "#00a5ce", "#006dbf"].map(rgb),
+  b: ["#682278", "#eb2682", "#a020d3", "#6032e8", "#2552db", "#008cb9"].map(rgb),
+  stem: rgb("#68e6ff"),
+  dust: ["#009cbd", "#295cdf", "#7828de", "#d8147d"].map(rgb),
+};
 let seed = 32741;
 function rnd() {
   seed = (seed * 16807) % 2147483647;
@@ -48,8 +50,7 @@ function sample(p, u) {
     i = min(p.length - 2, floor(f));
   return mix(p[i], p[i + 1], f - i);
 }
-let scene = 1,
-  clock = 0,
+let clock = 0,
   previous = 0,
   frame = 0,
   w,
@@ -88,10 +89,6 @@ const letters = Array.from(title.textContent, (c) => {
   return el;
 });
 title.replaceChildren(...letters);
-const buttons = Array.from(nav.querySelectorAll("button"));
-buttons.forEach((button, i) => (button.onclick = () => select(i)));
-const clean = document.body.hasAttribute("data-clean");
-nav.hidden = clean;
 function label(el, s) {
   el.title = s;
   el.setAttribute("aria-label", s);
@@ -140,95 +137,10 @@ document.addEventListener("fullscreenchange", () => {
       : "M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5",
   );
 });
-function select(n) {
-  if (clean) return;
-  scene = (n + 2) % 2;
-  const mode = scene ? "silver" : "original";
-  document.body.dataset.version = mode;
-  buttons.forEach((b, i) =>
-    b.setAttribute("aria-pressed", String(i === scene)),
-  );
-  wake();
-}
-// Low-resolution light field. The feather itself stays at display resolution.
-const veil = document.createElement("canvas");
-const sky = veil.getContext("2d", { alpha: false });
-let field;
-function prepareLight() {
-  const scale = 360 / Math.max(w, h);
-  veil.width = Math.ceil(w * scale);
-  veil.height = Math.ceil(h * scale);
-  field = sky.createImageData(veil.width, veil.height);
-}
-function paintLight(t, dx, dy) {
-  const W = veil.width,
-    H = veil.height;
-  const image = field.data;
-  const x0 = X / w + 0.028 * dx,
-    y0 = Y / h + 0.026 * dy;
-  for (let i = 0; i < W; i++) {
-    const x = i / W;
-    const a = x + 0.023 * dx;
-    const bend =
-      0.72 +
-      0.19 * sin(4.4 * a + 0.6 + 0.14 * sin(t * 0.21)) -
-      0.55 * a * a +
-      0.034 * cos(t * 0.23 + a * 6) +
-      dy * 0.045;
-    const bend2 =
-      0.76 +
-      0.18 * sin(4.1 * a + 0.26 + 0.16 * cos(t * 0.23)) -
-      0.52 * a * a +
-      0.038 * cos(t * 0.19 + a * 5) -
-      dy * 0.05;
-    const amp = 0.8 + 0.2 * cos(a * 7 - t * 0.15);
-    const sweep = 1 / (1 + (x - x0) * (x - x0) * 5);
-    const cool = ease((x - 0.32) * 1.72);
-    const violet = 1 - cool;
-    const bands =
-      0.9 + 0.05 * sin(55 * x + t * 0.32) + 0.05 * sin(91 * x - t * 0.45);
-    const glowX = (x - x0) * (x - x0) * 6;
-    for (let j = 0, k = 4 * i; j < H; j++, k += 4 * W) {
-      const y = j / H;
-      const d = y - bend,
-        e = y - bend2;
-      const u = d * (d > 0 ? 5 : 18),
-        v = e * (e > 0 ? 14 : 4);
-      const haze = 1 / (1 + glowX + 6 * (y - y0) * (y - y0));
-      const glow = haze * haze;
-      const aurora =
-        amp *
-        (0.58 / (1 + u * u) + 0.35 / (1 + v * v) + 0.07 / (1 + 1900 * d * d)) *
-        bands;
-      const l = aurora * (0.56 + 0.44 * sweep);
-      image[k] = 5 + glow * 9 + l * (6 + violet * 42);
-      image[k + 1] = 8 + glow * 31 + l * (5 + cool * 37);
-      image[k + 2] = 22 + glow * 46 + l * (42 + violet * 18);
-      image[k + 3] = 255;
-    }
-  }
-  sky.putImageData(field, 0, 0);
-  g.drawImage(veil, 0, 0, w, h);
-  // Dim pinpoints, kept sparse behind the lettering.
-  g.fillStyle = "#b2d9fa";
-  for (let i = 1; i <= 118; i++) {
-    const x = ((i * 0.61803399) % 1) * w + sin(0.074 * t + i) * 6 + dx * 7;
-    const y =
-      ((i * i * 0.38719) % 1) * h + cos(t * 0.058 + i * 0.34) * 9 + dy * 9;
-    const r = i % 9 === 0 ? 1.45 : 0.85;
-    g.globalAlpha =
-      (0.13 + 0.078 * sin(i * 2 + t * 0.41)) *
-      (x < w * 0.53 && y > 0.33 * h && y < 0.61 * h ? 0.34 : 1);
-    g.fillRect(x, y, r, r);
-  }
-  g.globalAlpha = 1;
-}
-
 function resize() {
   w = main.clientWidth;
   h = main.clientHeight;
   small = w <= h;
-  prepareLight();
   px = min(devicePixelRatio || 1, 2, 2300 / max(w, h));
   canvas.width = layer.width = w * px;
   canvas.height = layer.height = h * px;
@@ -238,14 +150,13 @@ function resize() {
 function layout() {
   return small
     ? [w * 0.5, h * 0.393, min(w * 1.035, h * 0.642), -0.81]
-    : [w * 0.718, h * 0.5, min(0.565 * w, 0.974 * h), aurora.angle];
+    : [w * 0.718, h * 0.515, min(0.565 * w, 0.9 * h, max(0.72 * h, 1.09 * h - 110)), aurora.angle];
 }
 function setPointer(e) {
   pt.tx = e.clientX / w;
   pt.ty = e.clientY / h;
   pt.active = true;
 }
-let sw;
 const trail = [];
 let lastMove = -1;
 function brush(e) {
@@ -292,7 +203,6 @@ canvas.onpointerdown = (e) => {
   canvas.setPointerCapture(e.pointerId);
   setPointer(e);
   pt.down = true;
-  sw = { x: e.clientX, y: e.clientY, t: performance.now() };
   pulseX = pt.tx;
   pulseY = pt.ty;
   burst = 0;
@@ -301,45 +211,15 @@ canvas.onpointerup = (e) => {
   if (!e.isPrimary) return;
   pt.down = false;
   if (e.pointerType !== "mouse") pt.active = false;
-  if (!sw) return;
-  const dx = e.clientX - sw.x,
-    dy = e.clientY - sw.y;
-  if (
-    e.pointerType !== "mouse" &&
-    abs(dx) > w * 0.24 &&
-    abs(dx) > abs(dy) * 1.6 &&
-    performance.now() - sw.t < 530
-  )
-    select(scene - (dx > 0 ? 1 : -1));
-  sw = null;
 };
 canvas.onpointerleave = () => {
   if (!pt.down) pt.active = false;
 };
 canvas.onpointercancel = () => {
-  sw = null;
   pt.down = pt.active = false;
 };
-let wheel = 0,
-  lastWheel = -1000;
-window.addEventListener(
-  "wheel",
-  (e) => {
-    if (e.ctrlKey || performance.now() - lastWheel < 850) return;
-    wheel += e.deltaY * (e.deltaMode === 1 ? 16 : 1);
-    if (abs(wheel) >= 46) {
-      select(scene + (wheel > 0 ? 1 : -1));
-      wheel = 0;
-      lastWheel = performance.now();
-    }
-  },
-  { passive: true },
-);
 window.addEventListener("keydown", (e) => {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
-  if (e.key === "ArrowRight" || e.key === "ArrowDown") select(scene + 1);
-  if (e.key === "ArrowLeft" || e.key === "ArrowUp") select(scene - 1);
-  if (/^[1-2]$/.test(e.key)) select(+e.key - 1);
   if (e.code === "Space" && e.target.tagName !== "BUTTON") {
     e.preventDefault();
     toggle();
@@ -621,7 +501,7 @@ function pixel(x, y, size, color, angle, cube) {
   g.fill();
 }
 function floating(c) {
-  const dark = true;
+  const dark = !c.light;
   for (let i = 0; i < motes.length; i++) {
     const m = motes[i],
       age = (m.t + time * m.speed) % 1;
@@ -635,7 +515,7 @@ function floating(c) {
     point(A, t, v, 0.14 * sin(m.p + time * 0.5));
     const radius = L * m.size * (loose ? 0.28 : 0.84);
     g.globalAlpha = sin(age * PI) * (loose ? 0.35 : 1) * ease((A.y - 42) / 64);
-    if (A.x > w - 165 && A.y < 106) continue;
+    if (A.x > w - 220 && A.y < 106) continue;
     const color = c.dust[i % 4];
     if (dark && radius > 5) {
       g.shadowColor = ink(color);
@@ -707,7 +587,7 @@ function render(ms) {
     my = h / 2;
     force = 0;
   }
-  const c = aurora;
+  const c = document.body.dataset.theme === "Cream" ? cream : aurora;
   const pose = layout();
   phase = 0;
   flare = ease(burst / 0.42) * (1 - ease((burst - 0.45) / 1.06));
@@ -731,24 +611,7 @@ function render(ms) {
     0.72 * flare;
   ca = cos(rot);
   sa = sin(rot);
-  if (scene === 1) {
-    paintLight(time, dx, dy);
-  } else {
-    const colors = c.bg;
-    const grad = g.createRadialGradient(
-      X + 0.08 * dx * w,
-      Y + 0.13 * dy * h,
-      0,
-      X,
-      Y,
-      max(w, h) * 0.91,
-    );
-    grad.addColorStop(0, ink(colors[0]));
-    grad.addColorStop(0.58, ink(colors[1]));
-    grad.addColorStop(1, ink(colors[2]));
-    g.fillStyle = grad;
-    g.fillRect(0, 0, w, h);
-  }
+  g.clearRect(0, 0, w, h);
   floating(c);
   const fade = ease((amt - 0.045) / 0.58);
   if (fade < 1) {
@@ -823,4 +686,9 @@ function render(ms) {
   }
   if (!paused) wake();
 }
+connectTheme(find("#theme"), find("#automatic"), () => {
+  find('meta[name="theme-color"]').content =
+    document.body.dataset.theme === "Petrol" ? "#394446" : "#f6f3e9";
+  wake();
+});
 resize();

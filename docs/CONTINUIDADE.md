@@ -27,6 +27,136 @@ Abra a pasta `D:\IA\PlumaByte` como raiz de um novo projeto. O Codex encontrará
 
 O site tem seu próprio gerador para que a única saída de `website/dist/` seja a página Silver. Os experimentos ficam fora dessa pasta. As quebras de linha dos originais arquivados foram preservadas no Git. O [roteiro de verificação](VERIFICACAO.md) descreve os testes e o hash inicial.
 
+## Estudo de paletas · 16 de dezembro de 2026
+
+- **Implementado** em [experiments/palettes](../experiments/palettes/index.html). As teclas 1 a 5 alternam Silver, Pearl, Sky, Mist e Twilight sem reiniciar a animação. As três claras compartilham uma pena de contraste reforçado. O estudo reserva espaço para os controles em paisagem. A página principal e os estudos anteriores permanecem intactos.
+- **Conferido** no navegador integrado via servidor local, com pausa, botões, teclas, setas e console sem erros. Tamanhos observados de 320 × 568, 390 × 844, 568 × 320, 844 × 390, 954 × 1261 e 1152 × 700. Após ajustar a escala em paisagem, nova conferência em 568 × 320. Simulação em Node de redução de movimento, toque e retomada. Os dois geradores passaram em `--check`, os quatro testes do site passaram e o hash da Silver continua igual ao da v0.1.0.
+- **Aceite e publicação** pendentes para as alternativas. A Silver continua como referência. Nada foi publicado.
+
+### Duas opções adicionais
+
+- **Implementado** no mesmo comparador. A tecla 6 abre Ink, com creme `#f6f3e9`, preto `#181816` e vermelho `#e31300` da referência de Alexandre. A tecla 7 abre Gray, com a mesma pena e textos da Pearl sobre fundo cinza claro `#e6e6e6` e iluminação neutra.
+- **Conferido** no navegador integrado com a animação pausada em 320 × 568, 844 × 390 e 1120 × 680. Atalhos 6 e 7 funcionais e console sem erros. Os dois geradores passaram em `--check`, os quatro testes passaram e o hash do site foi preservado. Sem teste em aparelho físico, aceite das novas opções ou publicação.
+
+### Ajuste da Gray
+
+Alexandre pediu para substituir o cinza da Gray pelo creme da Ink. A opção 7 mantém o nome Gray, a pena e os textos da Pearl. O fundo e a iluminação agora são compartilhados com a Ink. Conferidos os sete itens, os parâmetros do HTML gerado, a seleção e a cor no navegador integrado, os dois geradores em `--check` e os quatro testes do site. A escolha final continua em aberto. Sem publicação.
+
+### Gray renomeada para Cream
+
+A opção 7 agora se chama Cream. Nome e slogan usam o preto da Ink (`#181816`), com fundo creme da Ink e pena colorida da Pearl. Conferidos o nome e as cores do texto no navegador, os parâmetros da pena no HTML gerado, ambos os geradores em `--check` e os quatro testes do site. A escolha final continua em aberto. Sem publicação.
+
+## Experimento de página inicial com catálogo
+
+- **Implementado** em [experiments/home](../experiments/home/index.html), separado da Silver principal. Cream abre por padrão. As teclas 1, 2 e 3 alternam Cream, Pearl e Silver. O catálogo inclui filtros e demonstrações locais de TidyDrop, FocusTick e HueKit. Os produtos são fictícios e a simulação de download não entrega um instalador.
+- **Conferido** no navegador integrado em 1366 × 940, 390 × 844 e 320 × 568. Testados os temas, a pausa, os filtros Windows e Linux, a organização de exemplos, a contagem do temporizador, a geração de tons e o aviso de download simulado. Console sem erros. Após compactar o diálogo, conferido novamente o HueKit em 320 × 568. Os geradores passaram em `--check`, os quatro testes do site passaram e o hash da Silver permaneceu igual. Sem aparelho físico.
+- **Aceite e publicação** em aberto. Alexandre pediu o estudo. Nenhum produto, tema definitivo ou plataforma de distribuição foi escolhido. Nada foi publicado.
+
+### Temas escolhidos para a demonstração
+
+Alexandre escolheu Cream como tema claro inicial e Silver como tema escuro. O botão de lua e sol alterna entre os dois, assim como as teclas 1 e 2. Pearl permanece no comparador de sete paletas. A página principal não mudou.
+
+Testada a troca nos dois sentidos no navegador integrado em 390 × 844, sem erros no console. Os três geradores passaram em `--check` e os quatro testes passaram. A prévia temporária na rede local serve apenas a demonstração. O acesso pelo IP local foi conferido no computador, sem teste em aparelho físico nem publicação externa.
+
+### Tema automático e preferência manual
+
+Alexandre confirmou que abriu o catálogo no celular pelo Wi-Fi. Na atualização seguinte, o catálogo passou a acompanhar o tema do sistema até a primeira escolha manual. O navegador guarda a escolha em `plumabyte.home.theme` por origem. Sem armazenamento disponível, a troca vale para a página atual. “Use device theme” no rodapé remove a preferência.
+
+Conferidos os geradores do catálogo e do site e os sete testes com `node --test tests/home-theme.test.mjs tests/site.test.mjs`. No navegador integrado, a escolha de Cream persistiu após recarregar e a volta ao automático restaurou Silver. O endereço da rede local entregou o HTML atualizado. Falta validar esta atualização no celular. Sem publicação externa.
+
+## Primeira publicação · 16 de dezembro de 2026
+
+Alexandre autorizou publicar a página oficial Aurora Silver sem catálogo e reservou a configuração dos domínios para o painel. Foi criado o Worker [plumabyte](https://plumabyte.alexandre-iglesias.workers.dev/) com apenas `website/dist/index.html`. Nenhum domínio personalizado, DNS, plano ou remoto Git foi alterado. A pasta local de cache `.wrangler/` foi ignorada.
+
+O gerador passou em `--check`, os quatro testes do site passaram e o ensaio do Wrangler detectou um arquivo. Publicação manual com Wrangler 4.171.0, `--name plumabyte --assets ./website/dist --compatibility-date 2026-01-01 --no-autoconfig`. Versão `98c7c993-a2f6-44c7-8080-3a2737a2b8fd`. A URL pública retornou HTTP 200 e os mesmos 104797 bytes e SHA-256 da v0.1.0. Uma nova publicação requer novo pedido.
+
+## Página oficial com dois temas · 16 de dezembro de 2026
+
+Alexandre autorizou a atualização e publicação nos dois domínios sem catálogo. Cream e Silver seguem o sistema até a escolha manual. O botão salva a preferência em `plumabyte.theme` por origem quando o armazenamento está disponível. “Use device theme” restaura o modo automático. A escala da pena em paisagem foi ajustada para os três controles.
+
+Os dez testes passaram. No navegador integrado foram conferidos 390 × 844, 568 × 320 e 1152 × 700, incluindo pausa, retomada e troca de tema. A composição final foi conferida em produção em 1024 × 620, com persistência após recarregar e retorno ao sistema.
+
+Publicado pelo Wrangler com versions upload e versions deploy a 100% no Worker plumabyte, versão 856875ff-3942-4315-b240-c848e7373a77. Sem alteração de DNS. [plumabyte.com](https://plumabyte.com/), [plumabyte.app](https://plumabyte.app/) e workers.dev retornaram HTTP 200 e os mesmos bytes do HTML local. SHA-256 446124B5A1FDB47F655B39D4C0DCD7D3D3EDA78FB60E01584129DCF43F177BD2.
+
+## Acervo de identidade visual · 16 de dezembro de 2026
+
+- **Implementado** em [brand/kit](../brand/kit/index.html), com guia em português, galeria offline, 226 itens, mapa visual, fontes e licenças, estúdio local para capturas e inventário SHA-256. Geração e verificação em [brand/tools](../brand/tools/). O ZIP local com 228 arquivos é regenerável e ignorado pelo Git. As curvas da pluma vêm do site em pose fixa. O arranjo dos pixels, as assinaturas combinadas, as variantes em gradiente e as aplicações são propostas.
+- **Conferido** com o verificador do kit, leitura dos SVG e XML, dimensões, canais, quadros ICO, integridade do ZIP e dez testes do site. Galeria testada no navegador integrado, incluindo busca, filtros e cores em 375 × 812. Teste local com a captura histórica em vez de um produto real. O estúdio entregou PNG RGB 1080 × 1920 e JPEG 2064 × 2752 sem canal alfa. Hash do HTML oficial inalterado.
+- **Aceite e publicação**. As extensões visuais aguardam análise de Alexandre. Nenhum envio às lojas, alteração do site ou publicação. Os recursos móveis ainda precisam ser adaptados a cada produto e validados no Xcode e no Android Studio.
+
+## PlumaByte Design System · 16 de dezembro de 2026
+
+- **Implementado** em [experiments/design-system](../experiments/design-system/index.html). Galeria local bilíngue com 11 cartões, 37 ícones, busca, Cream e Silver. A escolha de tema e idioma fica separada do site. O HTML dos exemplos usa o CSS disponível no menu. As interações de demonstração ficam em `showcase.js`.
+- **Geração**. Edite `page.html`, `system.css`, `gallery.css`, `icons.json` e `showcase.js` nessa pasta. Execute `node experiments/design-system/build.mjs` na raiz. Use `--check` para comparar sem gravar. A geração incorpora a fonte, a licença e as plumas do acervo.
+- **Conferido** no navegador integrado com os dois temas, idiomas, busca, diálogo de criação e prévia de HTML, incluindo larguras simuladas de 320 e 390 px. Teste automatizado em `tests/design-system.test.mjs`. SHA-256 da página oficial preservado.
+- **Aceite e publicação**. A proposta aguarda avaliação de Alexandre. Sem publicação ou alteração do site. Próximo passo para a galeria é validar os componentes no primeiro produto escolhido.
+
+## Fundo Coal · 16 de dezembro de 2026
+
+- **Implementado** em [experiments/coal](../experiments/coal/index.html). Coal é um nome provisório para a Silver com o fundo do layout Comanda do Rachaí (#141311) e sem iluminação azul e violeta. A prévia abre em Coal e não grava preferências. O seletor compara os fundos escuros sem reiniciar a pluma.
+- **Conferido** no navegador integrado em 390 × 844 e 1080 × 620, com comparação pausada, troca para Cream, retorno e retomada do movimento. Sem erros no console.
+- **Aceite e publicação**. Aguardando avaliação de Alexandre antes de considerar o fundo no Design System. Nenhuma publicação. Site, galeria de componentes e Rachaí preservados.
+
+### Ajuste do Coal
+
+Alexandre achou o fundo original escuro demais. A prévia agora usa o marrom #292521 das superfícies secundárias do Rachaí. Conferidos o gerador com `--check` e o novo fundo no navegador. Aguardando avaliação da cor, sem publicação.
+
+### Coal Aurora
+
+A comparação abre em Coal Aurora (3), com base #292521, halo quente, luzes cobre e âmbar e pontos dourados. Coal (1) e Silver (2) permanecem disponíveis. Conferidos os atalhos com a animação pausada, a retomada, o layout em 320 × 568 e 1000 × 615, os geradores em `--check` e os 11 testes. Aguardando escolha de Alexandre antes de adaptar o Design System. Sem publicação.
+
+### Base original na Coal Aurora
+
+Por pedido de Alexandre, somente a Coal Aurora voltou ao fundo #141311 do Rachaí, preservando a iluminação quente. Coal segue em #292521. Cor conferida no navegador, geradores e 11 testes aprovados. Aguardando avaliação, sem publicação.
+
+### Dark Gray
+
+Dark Gray (#252525) substitui Coal na tecla 1 e abre por padrão. Silver e Coal Aurora permanecem iguais. Conferidos a cor e o seletor no navegador, os geradores e os 11 testes. Aguardando avaliação, sem publicação.
+
+Dark Gray agora usa a aurora animada em tons neutros sobre #252525, com pontos prateados. Conferidos a prévia no navegador, os geradores e os 11 testes. Aguarda avaliação, sem publicação.
+
+### Paleta interativa de fundos escuros
+
+O comparador local incorpora os arquivos picker.html, picker.css e picker.js. Permite ajustar a base de cada aurora com amostras, cor livre, HEX e brilho. A chave local plumabyte.coal.palette.v1 guarda as escolhas por versão. Conferidos no navegador o HEX, amostras, pausa, brilho, persistência, restauração e o painel compacto em 375 × 760. Aguardando escolha de Alexandre. Sem publicação ou mudança no site e no Design System.
+
+### Dark Gray em cinza-petróleo
+
+A base da Dark Gray passou para #394446, com nome e slogan em #DEE2E3 e a mesma aurora prateada. Na primeira abertura após a mudança, o comparador aplica a nova base e mantém as cores salvas de Silver e Coal Aurora. Conferidos os valores no navegador, os geradores e os 11 testes. Aguardando avaliação local, sem publicação.
+
+### Petrol no Design System
+
+Terceiro tema experimental na galeria e no CSS exportável, com fundo #394446, texto #DEE2E3, cartões #303B3D e destaque proposto #9FE2DC. Cream e Silver preservados. Petrol é o padrão sem preferência salva. Conferidas as três combinações no navegador, a persistência e o cabeçalho de 320 a 1160 px. Aguarda avaliação de Alexandre. Site oficial inalterado, sem publicação.
+
+### Controle da Aurora
+
+No comparador local, o botão Aurora e a tecla A alternam entre fundo iluminado e cor uniforme nas três opções escuras, sem interferir na pausa da pluma. Conferidos botão e atalho em 320 × 568, geradores e 11 testes. Aguardando avaliação. Sem publicação.
+
+### Cream com texto em cinza-petróleo
+
+Na galeria e no CSS exportável, a Cream usa #394446 nos textos e na barra de progresso. Os botões receberam fundos claros para manter o contraste. Avisos mantêm cores de estado nos ícones e fundos. Conferidos os estilos calculados no navegador, os geradores e os 11 testes. Aguardando avaliação. Silver, Petrol e site oficial preservados, sem publicação.
+
+### Botões da Cream
+
+No cartão Buttons, Create usa #394446, Save #5A6667 e Delete #B62A41, todos com texto branco. As cores renderizadas foram conferidas no navegador. O restante da galeria permanece igual. Aguardando avaliação local, sem publicação.
+
+No mesmo cartão da Cream, Details recebeu fundo #DFE6E5 com texto e seta #394446. Disabled recebeu fundo #394446 e texto branco, com opacidade de 42% no botão inteiro. Conferidos os estilos dos oito botões no navegador e os 11 testes. Sem publicação.
+
+### Legibilidade e fundos dos botões
+
+Na galeria, Cream usa texto #121212 e mantém o progresso #394446. Os botões de ação agora têm fundos consistentes também fora do cartão Buttons. Em Petrol, Details usa fundo #254849 e texto #9FE2DC. Os botões de contorno de ambos os temas ganharam fundo suave. Estilos conferidos no navegador e 11 testes aprovados. Aguardando avaliação, sem publicação.
+
+### Catálogo fictício com Cream e Petrol
+
+- **Implementado** em [experiments/home](../experiments/home/index.html). O gerador incorpora o CSS do Design System, com cartões, botões, filtro e diálogo. O modo escuro e a preferência anterior por Silver usam Petrol. Mantidos o modo automático e os atalhos 1 e 2. A [versão anterior](../experiments/home/cream-silver.html) ficou arquivada.
+- **Conferido** no navegador integrado em 1200 × 870, 390 × 844 e 320 × 568. Verificados os temas, preferência após recarga, retorno ao automático, filtros, ordenação simulada, contagem regressiva, tons do HueKit e download simulado. Sem teste em celular físico.
+- **Aceite e publicação**. Aguardando avaliação visual de Alexandre. Nenhuma publicação ou alteração no site oficial.
+
+## Prévia oficial sem Aurora
+
+- **Implementado localmente** em [website/dist/index.html](../website/dist/index.html). Cream (#F6F3E9 / #121212) e Petrol (#394446 / #DEE2E3) com fundo uniforme, sem catálogo. O canvas transparente mantém a animação da pluma e seus pixels. A preferência Silver anterior abre Petrol. O comparador de auroras usa a [base anterior congelada](../experiments/coal/cream-silver.html).
+- **Conferido** com 13 testes, geradores e navegador integrado em 1080 × 625 e 390 × 844. Verificados os temas, pausa, interação, persistência ao recarregar e retorno ao modo automático. Sem teste em aparelho físico.
+- **Aceite e publicação**. Aguardando avaliação de Alexandre. Sem commit, mesclagem ou deploy. A publicação existente continua em Cream e Silver.
+
 ## Próximo passo sugerido
 
-Conferir a página em um celular físico, em especial toque, pausa e orientação horizontal. Antes de uma eventual publicação, definir qual domínio será o principal e o destino do segundo. Não há hospedagem escolhida nem publicação programada.
+Aguardar o pedido de Alexandre para as operações de Git e Workers. Conferir o estado do repositório antes de prosseguir, pois o trabalho local está em main com alterações anteriores e arquivos novos.

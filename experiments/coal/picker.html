@@ -1,0 +1,11 @@
+<section id="picker" aria-label="Background color">
+  <div class="row"><strong>Background</strong><button id="closePicker" aria-label="Close palette">×</button></div>
+  <div id="tones"></div>
+  <div class="row">
+    <input id="custom" type="color" aria-label="Choose any color">
+    <input id="hex" aria-label="Hex color" maxlength="7" autocomplete="off" spellcheck="false">
+    <button id="restore">Reset</button>
+  </div>
+  <label class="row" for="brightness">Brightness <output id="level"></output></label>
+  <input id="brightness" type="range" min="0" max="255" step="1">
+</section>

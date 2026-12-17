@@ -1,0 +1,28 @@
+{
+  "name": "PlumaByte",
+  "short_name": "PlumaByte",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F3E9",
+  "theme_color": "#F6F3E9",
+  "icons": [
+    {
+      "src": "icon-cream-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-cream-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "maskable-cream-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

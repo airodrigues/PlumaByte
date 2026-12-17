@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PlumaByte — Desktop apps · Concept preview</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Space;src:url(data:font/woff2;base64,@FONT@) format('woff2');font-weight:300 700;font-display:swap}
+@CSS@
+</style>
+</head>
+<body id="top" class="pb">
+<script>
+@THEME@
+</script>
+@ICONS@
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">@LOGO@PlumaByte</a>
+    <nav aria-label="Main"><a href="#apps">Apps</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+    <button class="pb-button outline square" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">
+      <svg class="line moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+      <svg class="line sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    </button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="intro">
+      <h1>Light software.<br>Big <span>impact.<svg viewBox="0 0 300 25" preserveAspectRatio="none" aria-hidden="true"><path d="M3 18Q134 -9 298 12Q302 15 293 16Q156 7 9 24Q-2 24 3 18Z"/></svg></span></h1>
+      <p>Free, lightweight desktop apps to organize your files, find your focus, and create with color.</p>
+      <a class="pb-button primary" href="#apps">Explore apps <svg class="line"><use href="#down"/></svg></a>
+    </div>
+    <div class="art">
+      <canvas aria-hidden="true"></canvas>
+      <button class="pb-button outline square" id="motion" aria-label="Pause motion"><svg viewBox="0 0 20 20"><path id="playicon"/></svg></button>
+    </div>
+  </section>
+  <section id="apps">
+    <div class="row">
+      <h2>Our apps</h2>
+      <label class="filter"><svg class="line"><use href="#filter"/></svg>
+        <select class="pb-input" aria-label="Filter by platform"><option>All platforms</option><option>Windows</option><option>macOS</option><option>Linux</option></select>
+        <svg class="line"><use href="#chevron"/></svg>
+      </label>
+    </div>
+    <div class="grid" aria-live="polite"></div>
+  </section>
+  <div class="info">
+    <section id="about">
+      <h2>About PlumaByte</h2>
+      <p>PlumaByte is an independent software studio. We build small tools for everyday tasks, with a simple rule in mind. You should be able to open an app, do one thing well, and get back to your day.</p>
+    </section>
+    <section id="faq">
+      <h2>FAQ</h2>
+      <details><summary>Can I download these apps?</summary><p>This is a design preview. The three apps are fictional. Try the interactive demos to see how they would work.</p></details>
+      <details><summary>Will the apps be free?</summary><p>Our plan is to make the first PlumaByte tools free to use.</p></details>
+      <details><summary>Do the demos work offline?</summary><p>Yes. Open this page on your desktop. All three demos run locally using sample data, without an account or an internet connection.</p></details>
+    </section>
+  </div>
+</main>
+<footer class="wrap"><a class="brand" href="#top">@LOGO@PlumaByte</a><span>Concept preview · Fictional apps</span><button id="automatic" hidden>Use device theme</button><a href="#top">Back to top ↑</a></footer>
+<dialog class="pb-dialog" aria-labelledby="product">
+  <button class="close pb-button outline square" aria-label="Close preview">×</button>
+  <div id="details"></div>
+  <p class="note">Fictional app · Interactive preview only</p>
+  <button class="pb-button primary" id="download"><svg class="line"><use href="#downloadIcon"/></svg>Simulate download</button>
+  <p id="status" role="status"></p>
+</dialog>
+<script>
+@JS@
+</script>
+<!-- @LICENSE@ -->
+</body>
+</html>

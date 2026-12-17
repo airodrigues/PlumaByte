@@ -1,0 +1,37 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="filter" viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h10m4 0h4"/><circle cx="10" cy="7" r="2.3"/><circle cx="15" cy="17" r="2.3"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <linearGradient id="blue" x2=".35" y2="1"><stop stop-color="#5fe1ff"/><stop offset=".6" stop-color="#218fff"/><stop offset="1" stop-color="#2355ed"/></linearGradient>
+  <linearGradient id="deep" x2=".9" y2=".9"><stop stop-color="#227df8"/><stop offset="1" stop-color="#152aba"/></linearGradient>
+  <linearGradient id="purple" x2=".45" y2="1"><stop stop-color="#ce98ff"/><stop offset=".45" stop-color="#9653ff"/><stop offset="1" stop-color="#5826d9"/></linearGradient>
+  <linearGradient id="rose" x2=".6" y2="1"><stop stop-color="#ffb14e"/><stop offset=".52" stop-color="#ff5859"/><stop offset="1" stop-color="#dc1d7c"/></linearGradient>
+  <symbol id="tidy" viewBox="0 0 88 88">
+    <path fill="url(#deep)" d="M4 23q0-10 10-10h19q4 0 8 5l4 4h27q10 0 10 10v34q0 10-10 10H15Q5 76 5 66Z"/>
+    <rect x="13" y="25" width="61" height="41" rx="5" fill="#afe5ff" transform="rotate(-6 44 44)"/>
+    <rect x="12" y="29" width="63" height="42" rx="5" fill="#f5fcff"/>
+    <path fill="url(#blue)" stroke="#63bfff" d="M5 42q-1-8 8-8h64q8 0 7 8l-4 26q-1 8-10 8H17q-9 0-10-9Z"/>
+    <path fill="white" d="M46 40q1 12 13 14-12 2-13 14-2-12-14-14 12-2 14-14m-13 0q1 5 6 6-5 1-6 6-1-5-6-6 5-1 6-6"/>
+  </symbol>
+  <symbol id="pulse" viewBox="0 0 88 88">
+    <rect x="8" y="10" width="72" height="72" rx="23" fill="#4620ac"/>
+    <rect x="8" y="7" width="72" height="72" rx="23" fill="url(#purple)"/>
+    <circle cx="44" cy="43" r="25" fill="#461bb3" opacity=".48"/>
+    <circle cx="44" cy="43" r="23" fill="none" stroke="#e3cbff" stroke-width="4" opacity=".5"/>
+    <path d="M44 20a23 23 0 1 1-22 16" stroke="white" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M44 30v14l9 6" stroke="#fff" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <circle cx="29" cy="25" r="3" fill="#ffd796"/>
+  </symbol>
+  <symbol id="hue" viewBox="0 0 88 88">
+    <g transform="rotate(-29 28 64)"><rect x="14" y="5" width="29" height="74" rx="10" fill="#7536dc"/></g>
+    <g transform="rotate(5 28 64)"><rect x="14" y="4" width="29" height="75" rx="10" fill="#f53086"/><path fill="#ff71bc" d="M14 22h29v17H14z"/></g>
+    <g transform="rotate(40 28 64)"><rect x="14" y="5" width="29" height="74" rx="10" fill="url(#rose)"/><path d="M14 24h29v17H14z" fill="#ff8652"/></g>
+    <rect x="13" y="50" width="70" height="29" rx="10" fill="url(#rose)"/>
+    <path fill="#ff8455" d="M48 50h16v29H48z"/><path fill="#ffbc53" d="M64 50h9q10 0 10 10v9q0 10-10 10h-9Z"/>
+    <circle cx="28" cy="64" r="6" fill="#fff"/><circle cx="28" cy="64" r="3" fill="#9e165a"/>
+  </symbol>
+</defs>
+</svg>

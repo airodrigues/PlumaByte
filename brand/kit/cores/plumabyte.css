@@ -1,0 +1,46 @@
+:root, [data-theme="Cream"] {
+  --pb-background: #F6F3E9;
+  --pb-title: #181816;
+  --pb-tagline: #181816;
+  --pb-hint: #181816;
+  --pb-shaft: #68E6FF;
+  --pb-upper-1: #392794;
+  --pb-upper-2: #6333EC;
+  --pb-upper-3: #135BE3;
+  --pb-upper-4: #00BFC9;
+  --pb-upper-5: #00A5CE;
+  --pb-upper-6: #006DBF;
+  --pb-lower-1: #682278;
+  --pb-lower-2: #EB2682;
+  --pb-lower-3: #A020D3;
+  --pb-lower-4: #6032E8;
+  --pb-lower-5: #2552DB;
+  --pb-lower-6: #008CB9;
+  --pb-pixel-1: #009CBD;
+  --pb-pixel-2: #295CDF;
+  --pb-pixel-3: #7828DE;
+  --pb-pixel-4: #D8147D;
+}
+[data-theme="Silver"] {
+  --pb-background: #080B1B;
+  --pb-title: #DCE0EB;
+  --pb-tagline: #C5CBD9;
+  --pb-hint: #BDC5D6;
+  --pb-shaft: #8FFBFF;
+  --pb-upper-1: #4434B7;
+  --pb-upper-2: #8C33FF;
+  --pb-upper-3: #006AFF;
+  --pb-upper-4: #29FFEA;
+  --pb-upper-5: #4CFAFF;
+  --pb-upper-6: #B6FFEA;
+  --pb-lower-1: #7C237D;
+  --pb-lower-2: #FF429A;
+  --pb-lower-3: #B42BF0;
+  --pb-lower-4: #623CFF;
+  --pb-lower-5: #3673F5;
+  --pb-lower-6: #27FADA;
+  --pb-pixel-1: #28FBFF;
+  --pb-pixel-2: #326EFF;
+  --pb-pixel-3: #9839FF;
+  --pb-pixel-4: #F6269E;
+}

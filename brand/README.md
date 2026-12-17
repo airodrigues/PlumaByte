@@ -1,4 +1,30 @@
-# Identidade visual · Aurora Silver
+# Identidade visual · Cream e Petrol
+
+## Acervo gráfico
+
+Abra [a galeria](kit/index.html) no navegador para pesquisar e baixar os arquivos. Em [Guia de uso](kit/guia.md) estão os critérios de aplicação, a estrutura dos ícones e os links para os requisitos das lojas. O [mapa visual](kit/midia/identidade.png) resume os dois temas. O [estúdio de capturas](kit/studio.html) monta imagens em PNG RGB ou JPEG com telas reais fornecidas localmente.
+
+- [Símbolo preto](kit/simbolos/pluma-black.svg) · [Símbolo em gradiente](kit/simbolos/pluma-color.svg) · [Logotipo horizontal](kit/assinaturas/horizontal-ink.svg)
+- [Pena Cream](kit/plumas/pluma-cream.svg) · [Pena Silver](kit/plumas/pluma-silver.svg) · [Paletas](kit/cores/plumabyte.json)
+- [Ícone para navegador](kit/web/favicon.ico) · [Google Play](kit/google-play/) · [Android](kit/android/) · [Apple](kit/apple/)
+
+O pacote local `brand/PlumaByte-Brand-Kit.zip` contém a pasta PlumaByte com a galeria, o guia, o estúdio, os arquivos gráficos, as fontes e o inventário. Extraia a pasta inteira. Como os demais ZIPs, é ignorado pelo Git. Os arquivos descompactados e os geradores ficam no projeto.
+
+## Manutenção do kit
+
+O site e os estudos funcionam sem instalar dependências do kit. Para reconstruir apenas o acervo, a partir da raiz, use Node.js e npm. Versão testada do Node.js 26.13.0.
+
+```powershell
+npm --prefix brand/tools ci
+npm --prefix brand/tools run build
+npm --prefix brand/tools test
+```
+
+Edite os arquivos de [tools](tools/), não as saídas de [kit](kit/). A geração lê o desenho em [pluma.svg](pluma.svg), o site e a fonte local. [art.mjs](tools/art.mjs) executa os trechos de desenho de [feather.js](../website/feather.js) com um contexto que grava as curvas da pluma. Se o motor mudar, confira as seções extraídas, os tons e as margens. [mobile.mjs](tools/mobile.mjs) gera os recursos nativos. [package.mjs](tools/package.mjs) permite remontar a galeria e o ZIP com os arquivos existentes. O verificador lê também o ZIP, portanto reconstrua o pacote em uma cópia nova.
+
+## Referências da página
+
+A prévia local usa fundos uniformes. Cream combina fundo `#F6F3E9` e texto `#121212`. Petrol combina fundo `#394446` e texto `#DEE2E3`. A pluma mantém as cores originais nos dois modos. O acervo e a versão publicada ainda usam Cream e Silver. As referências abaixo documentam a Silver original.
 
 A marca se escreve **PlumaByte**, com P e B maiúsculos. O slogan é **Light software. Big impact.** A pena remete à leveza e os pixels ao software. O título tem menos brilho que a pena para manter a ilustração em destaque.
 
