@@ -4,23 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>PlumaByte · Design System</title>
+<title>PlumaByte · Design System v2</title>
 <link rel="icon" href="@favicon@">
 <style id="system">@system@</style>
 <style>@gallery@</style>
 </head>
-<body class="pb" data-theme="Petrol">
+<body class="pb" data-theme="Light">
 <a class="skip pb-button" href="#library">[Skip to components|Ir aos componentes]</a>
 <header class="bar">
  <div class="shell pb-between">
   <div class="pb-row"><button class="mobile" id="openNav" aria-label="Menu" aria-expanded="false" aria-controls="side">@menu@</button>
-  <a class="brand" aria-label="PlumaByte" href="#top">@logo@PlumaByte</a><span class="version">v1.0</span></div>
+  <a class="brand" aria-label="PlumaByte" href="#top">@logo@PlumaByte</a><span class="version">v2.0</span></div>
   <div class="pb-row tools">
    <button id="lang" aria-label="Português" title="Português">@globe@<span>EN</span></button>
    <div class="pb-tabs" aria-label="Theme" role="group">
-    <button aria-pressed="false" data-palette="Cream">@sun@Cream</button>
-    <button aria-pressed="false" data-palette="Silver">@moon@Silver</button>
-    <button aria-pressed="true" data-palette="Petrol">@palette@Petrol</button>
+    <button aria-pressed="true" data-palette="Light">@sun@[Light|Claro]</button>
+    <button aria-pressed="false" data-palette="Dark">@moon@[Dark|Escuro]</button>
    </div>
   </div>
  </div>
@@ -137,18 +136,20 @@
       <div class="pb-alert info">@info@[Works offline. Demos use sample data.|Funciona offline. Os dados são fictícios.]</div>
      </div>
     </article>
-    <article id="typography" data-tags="foundations fonts typography space grotesk fontes tipografia">
+    <article id="typography" data-tags="foundations fonts typography dm sans fontes tipografia">
      <h3>[Typography|Tipografia]</h3>
      <div class="pb-stack">
-      <div class="specimen">Aa <span>Space Grotesk</span></div>
-      <div class="pb-between"><h2>PlumaByte</h2><small>555</small></div>
+      <div class="specimen">Aa <span>DM Sans</span></div>
+      <div class="pb-between"><h2>PlumaByte</h2><small>750</small></div>
       <div class="pb-between"><p style="font-size:1.18em;font-weight:380">Light software. Big impact.</p><small>380</small></div>
       <div class="pb-between">[Body text|Texto corrido]<small>450</small></div>
      </div>
     </article>
-    <article id="foundations" class="wide" data-tags="foundations cores paleta colors palette token espaçamento tipografia">
+    <article id="foundations" class="wide" data-tags="foundations cores gráficos charts paleta colors palette token espaçamento tipografia">
      <h3>[Color palette|Paleta de cores]</h3>
      <div class="swatches"></div>
+     <h4>[Chart colors|Cores dos gráficos]</h4>
+     <div class="swatches chart-colors"></div>
     </article>
     <article id="icons" class="wide" data-tags="icons svg ícones">
      <h3>[Icons|Ícones]</h3>

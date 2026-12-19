@@ -15,27 +15,29 @@ function download(name,text,type){
   setTimeout(()=>URL.revokeObjectURL(a.href),30000);
 }
 function css(){return $('#system').textContent}
-$('#cssDownload').onclick=()=>download('plumabyte.css',css(),'text/css');
+$('#cssDownload').onclick=()=>download('plumabyte-v2.css',css(),'text/css');
 async function copy(text){
   try{await navigator.clipboard.writeText(text);toast(t('Copied to clipboard','Copiado para a área de transferência'))}
   catch{window.prompt(t('Copy this text','Copie o texto'),text)}
 }
 function palette(){
   const vars=getComputedStyle(body);
-  const accent={Cream:['accent','Progress','Progresso'],Petrol:['accent','Aqua','Água'],Silver:['accent','Violet','Violeta']}[body.dataset.theme];
-  const items=[['bg','Canvas','Fundo'],['surface','Surface','Superfície'],['ink','Ink','Texto'],['text','Muted','Secundário'],accent,['good','Success','Sucesso'],['warn','Warning','Atenção'],['bad','Error','Erro'],['info','Info','Info']];
-  $('.swatches').innerHTML=items.map(([key,en,br])=>{
+  const accent=['accent','Action','Ação'];
+  const items=[['bg','Canvas','Fundo'],['surface','Surface','Superfície'],['ink','Ink','Texto'],['text','Muted','Secundário'],accent,['tint','Tint','Realce'],['soft','Track','Trilho'],['line','Divider','Divisória'],['good','Success','Sucesso'],['warn','Warning','Atenção'],['bad','Error','Erro'],['info','Info','Info']];
+  const samples=list=>list.map(([key,en,br])=>{
     const color=vars.getPropertyValue('--'+key).trim().toUpperCase();
     return '<button title="'+t('Copy','Copiar')+' '+color+'"><i style="--color:'+color+'"></i>'+t(en,br)+'<small>'+color+'</small></button>';
   }).join('');
+  $('.swatches').innerHTML=samples(items);
+  $('.chart-colors').innerHTML=samples(Array.from({length:6},(_,i)=>['p'+i,'Series '+(i+1),'Série '+(i+1)]));
 }
-$('.swatches').onclick=e=>{const b=e.target.closest('button');if(b)copy(b.querySelector('small').textContent)};
+$('#foundations').onclick=e=>{const b=e.target.closest('.swatches button');if(b)copy(b.querySelector('small').textContent)};
 $('.iconGrid').onclick=e=>{
   const b=e.target.closest('button');
   if(b)copy(b.querySelector('svg').outerHTML.replace('class="pb-icon"','xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"'));
 };
-const store={get(key){try{return localStorage.getItem('pb.ui.'+key)}catch{return null}},
-  set(key,v){try{localStorage.setItem('pb.ui.'+key,v)}catch{}}};
+const store={get(key){try{return localStorage.getItem('pb.ui.v2.'+key)}catch{return null}},
+  set(key,v){try{localStorage.setItem('pb.ui.v2.'+key,v)}catch{}}};
 const scheme=matchMedia('(prefers-color-scheme: dark)');
 function theme(name){
   body.dataset.theme=name;
@@ -43,7 +45,7 @@ function theme(name){
   palette();
 }
 all('[data-palette]').forEach(b=>b.onclick=()=>{theme(b.dataset.palette);store.set('theme',b.dataset.palette)});
-scheme.addEventListener('change',()=>{if(!store.get('theme'))theme(scheme.matches?'Silver':'Cream')});
+scheme.addEventListener('change',()=>{if(!store.get('theme'))theme(scheme.matches?'Dark':'Light')});
 function language(lang){
   pt=lang==='pt-BR';document.documentElement.lang=lang;$('#language').value=lang;
   for(const b of all('[data-en]'))b.textContent=pt?b.dataset.pt:b.dataset.en;
@@ -166,7 +168,7 @@ all('#views button').forEach((b,i)=>b.onclick=()=>{
   all('#views button').forEach(item=>item.setAttribute('aria-pressed',item===b));
   $('#viewName').textContent=['PlumaByte.svg','Palette.json','Cream.png'][i];
 });
-const files=[['PlumaByte.svg','3 KB',0],['Aurora.png','2.3 MB',1],['Brand kit.zip','35 MB',2],['Cream.jpg','107 KB',0],['Space.woff2','22 KB',0],['Palette.json','1 KB',1]];
+const files=[['PlumaByte.svg','3 KB',0],['Aurora.png','2.3 MB',1],['Brand kit.zip','35 MB',2],['Cream.jpg','107 KB',0],['DM-Sans.woff2','36 KB',0],['Palette.json','1 KB',1]];
 function table(){
   const rows=files.slice(),states=[t('Ready','Pronto'),t('Syncing','Sincronizando'),t('Pending','Pendente')];
   if(order)rows.sort((a,b)=>a[0].localeCompare(b[0])*order);
@@ -202,5 +204,5 @@ $('#reset').onclick=()=>{
   page=order=0;table();search.value='';filter();toast(t('Demos reset','Exemplos restaurados'));
 };
 const savedTheme=store.get('theme');
-theme(['Cream','Silver','Petrol'].includes(savedTheme)?savedTheme:'Petrol');
-language(store.get('lang')==='pt-BR'?'pt-BR':'en');
+theme(['Light','Dark'].includes(savedTheme)?savedTheme:(scheme.matches?'Dark':'Light'));
+language(store.get('lang')==='en'?'en':'pt-BR');

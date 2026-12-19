@@ -4,9 +4,11 @@
 
 **Cream e Petrol** — página oficial publicada com fundo uniforme e pluma interativa. Funciona offline. O [repositório privado da PlumaByte](https://github.com/airodrigues/PlumaByte) reúne o site, o Design System, o acervo e os estudos. A pasta local `Apps/` é ignorada porque cada aplicativo tem seu próprio repositório.
 
-[plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O Worker `plumabyte` serve apenas a saída de `website/dist/`. A publicação é manual. Enviar commits ao GitHub não atualiza o Worker.
+[plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O Worker `plumabyte` serve apenas a saída de `website/dist/`. Na integração do GitHub com o Workers, mantenha `main` como branch de produção, `node website/build.mjs` como comando de build e `./website/dist` como diretório de arquivos públicos. Os estudos em `experiments/` ficam no repositório privado.
 
 ## Abrir agora
+
+[Design System v2](experiments/design-system/index.html) · [Versão anterior](experiments/design-system-v1/index.html) · [Referência do Rachaí](experiments/rachai/index.html)
 
 No Codex, abra a pasta `D:\IA\PlumaByte` como projeto. Comece por [Estado e próximos passos](docs/CONTINUIDADE.md).
 

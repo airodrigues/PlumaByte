@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR" data-layout="comanda">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rachaí · Design System</title>
+<style id="original">@CSS@</style>
+<style>@Gallery@</style>
+</head>
+<body>
+<header><div class="wrap row">
+<a href="#topo" class="marca">Racha<span class="marca__acento">í</span></a>
+<nav><a href="#exemplos">Comanda</a><a href="#cores">Cores</a><a href="#componentes">Componentes</a><a href="#icones">Ícones</a></nav>
+<div id="temas" role="group" aria-label="Tema"><button data-mode="claro">@Sun@Claro</button><button data-mode="escuro">@Moon@Escuro</button></div>
+</div></header>
+<main id="topo" class="wrap">
+<div class="intro row"><div><h1>Design System</h1><p>Comanda Brasileira Contemporânea <span class="selo selo--amarelo">v2</span></p></div>
+<button class="botao botao--contorno botao--pequeno" id="baixar">@Download@Baixar CSS</button></div>
+<div class="dupla" id="exemplos">
+<section class="pulso">
+<div class="row title"><h2>Maresias</h2><span>7–14 de dez.</span></div>
+<div class="comanda-resumo">
+<div class="comanda-resumo__topo"><span class="comanda-resumo__rotulo">Comanda</span><a class="comanda-resumo__link" href="#graficos">@ChartColumn@ Gráficos @ChevronRight@</a></div>
+<div class="comanda-resumo__principal"><div><span class="comanda-resumo__sub">Total da viagem</span><strong class="comanda-resumo__valor"><small>R$ </small>3.060,00</strong></div>
+<button class="comanda-resumo__pessoas" aria-label="Ver participantes"><span class="avatar rosto"></span><span class="avatar avatar--2">J</span><span class="avatar avatar--3">M</span><span class="avatar">T</span></button></div>
+<div class="comanda-barra"></div><div class="comanda-legenda"></div>
+<div class="comanda-picote"></div>
+<button class="comanda-saldo"><span><span class="comanda-saldo__rotulo">Você recebe</span><span class="comanda-saldo__valor">R$ 28,33</span></span><span class="comanda-saldo__pilula">2 acertos @ChevronRight@</span></button>
+</div>
+<div class="pulso__abas" role="group" aria-label="Resumo da viagem"><button aria-pressed="true">Despesas</button><button aria-pressed="false">Saldos</button><button aria-pressed="false">Acertos</button></div>
+<div id="lista" aria-live="polite"></div>
+<button class="botao botao--largo nova">@Plus@Nova despesa</button>
+</section>
+<section id="graficos">
+<div class="row title"><h2>Gráficos</h2><span>8 dias · 4 pessoas</span></div>
+<div class="pilha">
+<div class="graficos__kpis"><div class="graficos__kpi"><span>Total</span><strong>R$ 3.060</strong></div><div class="graficos__kpi"><span>Por pessoa</span><strong>R$ 765</strong></div><div class="graficos__kpi"><span>Por dia</span><strong>R$ 382,50</strong></div></div>
+<div class="graficos__card"><h2>Gastos por dia</h2><div class="graficos__dias" tabindex="0" aria-label="Valores diários"></div></div>
+<div class="graficos__card"><h2>Por pessoa</h2><div class="graficos__media-nota">Média R$ 765</div><div class="graficos__pessoas"></div></div>
+<div class="graficos__card"><div class="row"><h2>Dia × Pessoa</h2><span class="graficos__dica">Deslize ↔</span></div><div class="graficos__matriz-wrap" tabindex="0"><table class="graficos__matriz"></table></div></div>
+</div></section>
+</div>
+<section id="cores" class="bloco">
+<div class="row title"><h2>Paleta de cores</h2><span>Toque para copiar o HEX</span></div>
+<div id="amostras"></div>
+</section>
+<section id="componentes" class="bloco">
+<div class="row title"><h2>Componentes</h2><span>DM Sans</span></div>
+<div class="dupla">
+<article class="card pilha"><h3>Botões</h3>
+<div class="linha-acoes"><button class="botao nova">@Plus@Nova despesa</button><button class="botao botao--contorno" id="grupo">@Plus@Novo grupo</button></div>
+<div class="linha-acoes"><button class="botao botao--perigo" id="excluir">@Trash2@Excluir</button><button class="botao botao--quieto" id="detalhes">Detalhes @ChevronRight@</button><button class="botao" disabled>Inativo</button></div>
+<h3>Textos e valores</h3><h2>Viagem de dezembro</h2><div><strong class="comanda-resumo__valor"><small>R$ </small>1.245,90</strong><p class="texto-2 pequeno">Você pagou · 4 pessoas</p></div>
+<div class="row"><strong class="credito">Recebe R$ 28,33</strong><strong class="debito">Paga R$ 45,00</strong></div>
+</article>
+<article class="card pilha"><h3>Campos e avisos</h3>
+<label class="campo"><span class="campo__rotulo">Descrição</span><input class="campo__entrada" placeholder="Ex. Almoço na praia"></label>
+<label class="campo"><span class="campo__rotulo">Categoria</span><select class="campo__entrada"><option>Comida e bebida</option><option>Transporte</option><option>Hospedagem</option></select></label>
+<label class="campo campo--erro"><span class="campo__rotulo">Valor</span><input id="valor" class="campo__entrada" inputmode="decimal" placeholder="R$ 0,00" aria-describedby="erro"><span id="erro" class="campo__erro">Informe um valor maior que zero.</span></label>
+</article>
+<article class="card pilha"><h3>Grupos e navegação</h3>
+<div class="caderneta"><a class="caderneta__linha" href="#exemplos"><span class="icone-categoria">@Plane@</span><span class="caderneta__corpo"><span class="caderneta__titulo">Maresias</span><span class="caderneta__detalhe">Viagem · 4 pessoas</span></span><strong class="credito pequeno">R$ 28,33</strong></a></div>
+<div class="barra"><button class="abas__item" aria-current="page"><span class="abas__marca">@Users@</span>Grupos</button><button class="abas__item" ><span class="abas__marca">@HeartHandshake@</span>Amigos</button><button class="abas__item" ><span class="abas__marca">@Activity@</span>Atividade</button><button class="abas__item" ><span class="abas__marca">@CircleUserRound@</span>Conta</button></div><p class="texto-2 pequeno" id="selecao" aria-live="polite">Aba selecionada · Grupos</p></article>
+<article class="card pilha"><h3>Avatares e estados</h3><div id="avatares"></div>
+<div class="linha-acoes"><span class="selo">Quites</span><span class="selo selo--amarelo">Pendente</span><span class="selo selo--rosa">Dividido</span></div>
+<div class="aviso">Não foi possível sincronizar. Tente novamente.</div></article>
+</div></section>
+<section id="icones" class="bloco"><div class="row title"><h2>Ícones Lucide</h2><span>Toque para copiar o SVG</span></div><div class="card grade">@Icons@</div></section>
+<footer class="row"><span>Rachaí · Dados de exemplo</span><a href="#topo">Voltar ao topo ↑</a></footer>
+</main>
+<dialog><form method="dialog" class="pilha"><div class="row"><h2 id="titulo"></h2><button class="botao-icone" aria-label="Fechar" formnovalidate value="cancel">@X@</button></div><div id="conteudo" class="pilha"></div><span class="texto-2 pequeno">Demonstração local. Nenhum dado será alterado.</span><button class="botao" id="ok" value="ok">Fechar</button></form></dialog>
+<div id="toast" role="status"></div>
+<script>@Script@</script>
+<!-- @License@ -->
+</body></html>

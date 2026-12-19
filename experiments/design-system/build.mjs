@@ -5,13 +5,13 @@ const read=(file,enc='utf8')=>readFileSync(url(file),enc);
 const data=(path,mime)=>'data:'+mime+';base64,'+read('../../brand/'+path,'base64');
 const icons=JSON.parse(read('icons.json'));
 const icon=key=>`<svg class="pb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[key]}"/></svg>`;
-const license=read('../../brand/fonts/OFL-Space-Grotesk.txt');
+const license=read('../rachai/dm-sans-LICENSE.txt');
 const tokens={
   logo:read('../../brand/pluma.svg').replace('#dce0eb','currentColor').trim(),
   light:data('kit/plumas/pluma-cream-512.png','image/png'),
   dark:data('kit/plumas/pluma-silver-512.png','image/png'),
   favicon:data('kit/web/favicon.svg','image/svg+xml'),
-  system:read('system.css').replace('../../brand/fonts/space-grotesk-latin-wght-normal.woff2',data('fonts/space-grotesk-latin-wght-normal.woff2','font/woff2'))+'\n/* '+license+' */',
+  system:read('system.css').replace('../rachai/dm-sans.woff2','data:font/woff2;base64,'+read('../rachai/dm-sans.woff2','base64'))+'\n/* '+license+' */',
   gallery:read('gallery.css'),
   iconGrid:Object.keys(icons).map(key=>'<button data-icon="'+key+'">'+icon(key)+key+'</button>').join(''),
   js:read('showcase.js'),

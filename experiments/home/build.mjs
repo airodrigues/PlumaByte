@@ -37,7 +37,7 @@ new Script(feather);
 const logo = read("../../brand/pluma.svg").replaceAll("\r\n", "\n").replace('fill="#dce0eb" role="img" aria-label="PlumaByte"', 'fill="currentColor" aria-hidden="true"');
 const values = {
   THEME: read("theme.js"),
-  CSS: read("../design-system/system.css").replace(/^@font-face.*$/m, "") + "\n" + read("home.css"), JS: feather, LOGO: logo, ICONS: read("icons.svg"),
+  CSS: read("../design-system-v1/system.css").replace(/^@font-face.*$/m, "") + "\n" + read("home.css"), JS: feather, LOGO: logo, ICONS: read("icons.svg"),
   FONT: read("../../brand/fonts/space-grotesk-latin-wght-normal.woff2","base64"),
   LICENSE: read("../../brand/fonts/OFL-Space-Grotesk.txt"),
 };

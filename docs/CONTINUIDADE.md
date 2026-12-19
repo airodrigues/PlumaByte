@@ -168,6 +168,45 @@ Na galeria, Cream usa texto #121212 e mantém o progresso #394446. Os botões de
 
 Alexandre autorizou a publicação privada. O remoto `origin` aponta para [airodrigues/PlumaByte](https://github.com/airodrigues/PlumaByte). A visibilidade privada foi confirmada antes do envio. A pasta `/Apps/`, incluindo Zerup, fica fora do Git da PlumaByte. A regra foi conferida com `git check-ignore` e o histórico da main não contém essa pasta. O deploy no Workers continua independente.
 
+## 17/12/2026 · Referência visual do Rachaí
+
+- **Implementado** — [Galeria independente](../experiments/rachai/index.html) em português com temas Claro e Escuro, dados fictícios, paleta copiável, componentes e ícones. O HTML inclui DM Sans, ilustrações e licenças. A preferência usa a chave local `rachai.design.tema`.
+- **Origem** — Cópia local dos estilos do layout Comanda Brasileira Contemporânea v2 de `D:/IA/SplitWise/rachai/src/app/styles` e trechos dos estilos compartilhados em `experiments/rachai/comanda.css`. A composição da galeria e as simulações são próprias. O gerador independe do projeto de origem.
+- **Conferido** — HTML offline no Chrome em 320, 390, 870 e 1200 px, troca e persistência do tema, acertos e modal. Verificações dos geradores da galeria e do site com `--check` e 13 testes do repositório.
+- **Aceite e publicação** — Aguarda avaliação de Alexandre. Sem publicação. Site, Design System da PlumaByte, Rachaí e Zerup preservados. Próximo passo é decidir quais elementos adotar no Zerup.
+
+## 17/12/2026 · PlumaByte Design System v2
+
+- **Implementado** — A [v2](../experiments/design-system/index.html) é a referência atual para apps. Preserva 11 cartões e 37 ícones da PlumaByte, usa DM Sans do estudo Rachaí, abas e botões arredondados e paletas de dados. Aplique a classe `pb` e `data-theme="Light"` ou `data-theme="Dark"`. A galeria segue o aparelho até a primeira escolha e guarda preferências em `pb.ui.v2.*`.
+- **Histórico** — A [v1](../experiments/design-system-v1/index.html) preserva Cream, Silver e Petrol. A demonstração com catálogo importa seu CSS. O site oficial e os apps permanecem inalterados.
+- **Conferido** — 14 testes, geradores das duas versões, Rachaí, catálogo e site com `--check`. Chrome offline em 320, 360, 390, 870 e 1200 px, troca de tema, idioma, persistência e diálogo de código.
+- **Aceite e publicação** — Alexandre solicitou a substituição local. A revisão visual da v2 está pendente. Sem publicação.
+
+## PlumaByte Motion · estudo local
+
+- **Implementado** — [Abertura independente](../experiments/plumabyte-motion/index.html) em Cream e Petrol. A sequência de 12 segundos liga os pixels à formação da pluma, apresenta o slogan em duas partes e forma o nome com o rastro da pena. Ao final o controle volta ao desenho interativo do site. O Canvas 2D projeta a geometria da pluma com profundidade, sem vídeo, som, CDN ou dependências novas.
+- **Operação** — Os arquivos `sequence.js`, `stage.html` e `motion.css` ficam em `experiments/plumabyte-motion/`. O gerador confere os pontos de integração com a página oficial. A galeria anterior em `experiments/motion/` permanece separada.
+- **Conferido** — 14 testes e verificações dos geradores. Chrome em 320×568, 390×844, 700×700, 844×390, 1080×650 e 1440×900, com prévias em arquivo local e servidor local. Testados reprodução, pausa, busca na linha do tempo, troca de tema, preferência salva, repetição, pulo, redução de movimento e clique na pluma ao final. Sem teste em celular físico.
+- **Aceite e publicação** — Aguarda avaliação de Alexandre nos dois temas. Sem publicação nem alteração na página oficial.
+
+## PlumaByte Motion · mais duas aberturas
+
+- **Implementado** — [Drift](../experiments/plumabyte-motion/index.html#drift) abre por padrão no estudo. A pena cai durante 6,55 s, toca o fundo e revela a assinatura até 9 s. Em [Signature](../experiments/plumabyte-motion/index.html#signature) a ponta percorre uma caligrafia vetorial original antes de voltar à posição interativa em 11 s. Os dois movimentos estão em `flights.js`. Pixels preserva a primeira sequência de 12 s, inclusive nos links antigos `#cream` e `#petrol`.
+- **Conferido** — Reprodução das duas versões no Chrome, seletor, troca de tema, pausa, linha do tempo, pulo, repetição, redução de movimento e clique na pluma ao terminar. Revisão visual em janelas de desktop e celular simuladas. Sem teste em aparelho físico.
+- **Aceite e publicação** — Aguardando escolha de Alexandre. Nenhuma mudança no site oficial ou publicação.
+
+## PlumaByte Motion · segunda rodada
+
+- **Implementado** — [Origami](../experiments/plumabyte-motion/index.html#origami) (10 s), [Eclipse](../experiments/plumabyte-motion/index.html#eclipse) (11 s) e [Bounce](../experiments/plumabyte-motion/index.html#bounce) (9 s) em `trio.js`. [A sessão contínua](../experiments/plumabyte-motion/index.html#trio) intercala 1,7 s de interação entre as novas aberturas. Esc ou Skip encerra a sequência. As três anteriores continuam disponíveis. Drift segue como abertura padrão do estudo.
+- **Conferido** — No Chrome, sessão contínua completa em Petrol, controles das seis versões no HTML offline, troca de tema, redução de movimento e interação final. Revisão visual em 840×510 e 375×806 simulados. Geradores do site e do estudo conferidos, 14 testes do repositório passaram. O SHA-256 da página oficial permaneceu igual. Sem teste em celular físico.
+- **Aceite e publicação** — Aguardando avaliação de Alexandre. Experimento local, sem publicação.
+
+## PlumaByte Motion · The Gift
+
+- **Implementado** — [The Gift](../experiments/plumabyte-motion/index.html#gift) é a sétima abertura do comparador. O beija-flor de Origami solta a pena da cauda aos 3,68 s e segue voando. A pena ganha tamanho, toca o fundo aos 9,55 s e assume a interação ao completar os 12 s. O estudo compartilha o movimento de pouso de Drift.
+- **Conferido** — Chrome em Cream e Petrol, com reprodução completa em Petrol, pausa, navegação pela linha do tempo, troca de tema, seletor, repetição, pulo, clique na pluma e redução de movimento. Revisão visual em 840×510 e 390×844 simulados. Sem teste em celular físico.
+- **Aceite e publicação** — Aguardando avaliação de Alexandre. Experimento local, sem publicação. Drift continua como padrão do estudo.
+
 ## Drift oficial · 19/12/2026
 
 - **Aceite e implementação** — Alexandre aprovou Drift no celular. Commit 6ba1ec5 na main. A abertura de 9 s toca na primeira visita por domínio, com Replay, Skip, pausa, linha do tempo e redução de movimento. Cream e Petrol seguem o aparelho e mantêm a preferência manual. Sem seletor de animações ou catálogo.
@@ -180,6 +219,12 @@ Alexandre autorizou a publicação privada. O remoto `origin` aponta para [airod
 - **Conferido** — Gerador atualizado, 15 testes passaram. Chrome em 1280 e 390 px com ícone, dica e nome acessível coerentes nos dois temas.
 - **Publicado** — Commit 8cbade6 na main, Worker plumabyte a 100% na versão 3705ee16-1899-42ab-b055-d3a05118e7bc. Verificados HTTP 200 e alternância Light → Dark → Light no Chrome em plumabyte.com e plumabyte.app. O HTML confere com o local, exceto pelo beacon do Cloudflare Insights.
 
+## Acervo de experimentos no GitHub privado
+
+- Alexandre autorizou versionar os estudos pendentes na main, incluindo o Design System v2, a v1 preservada, a referência do Rachaí e as sete animações do PlumaByte Motion. A pasta Apps continua ignorada e os anexos da conversa ficam fora do envio.
+- Os geradores dos estudos e os 15 testes passaram. Não houve alteração em website. O último deploy verificado antes do envio servia apenas website/dist/index.html. Nos dois domínios a raiz retornou 200 e as páginas de Design System e Motion retornaram 404.
+- A integração automática com o Workers depende da configuração no painel. Manter website/dist como único diretório de arquivos públicos.
+
 ## Próximo passo sugerido
 
-Conferir a versão publicada em aparelho físico. O catálogo fictício e o Design System permanecem locais.
+Avaliar a v2 no celular antes de migrar algum app. O catálogo fictício e o Design System permanecem fora do site público.
