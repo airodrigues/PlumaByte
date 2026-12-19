@@ -56,6 +56,61 @@ p{margin-top:.67vw;font-weight:380;font-size:min(2.24vw,4.55vh);line-height:1.35
  header{top:3vh}footer{bottom:2vh}.ctrl{width:36px;height:36px}#hint{font-size:.8rem}#mark{width:42px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#copy {transition:none}
+#theme {border-radius:30px; width:auto; padding:0 16px;display:flex;gap:10px;font:520 14px Space,system-ui}
+#controls{gap:9px}
+@media(max-width:560px){
+ #mode{display:none}
+ #controls{gap:5px}
+ #controls #theme{width:40px;padding:0;justify-content:center}
+}
+@media(max-width:360px){
+ body #mark{width:32px}
+ body{--edge:12px}
+ #controls .ctrl,#controls #theme{width:36px;height:36px}
+}
+body[data-drift]{--paper:#394446}
+body[data-drift][data-theme=Cream]{--paper:#f6f3e9}
+body[data-drift] .ctrl, #skip{background:color-mix(in srgb,var(--paper) 90%,transparent)}
+body[data-drift] .ctrl{transition-property:transform}
+#transport:before{content:"";position:absolute;inset:-4px -10px;z-index:-1;border-radius:40px;
+ background:color-mix(in srgb,var(--paper) 85%,transparent);pointer-events:none}
+[data-theme=Cream] #mode:after{content:'Cream'}
+[data-theme=Petrol] #mode:after{content:'Petrol'}
+#theme svg{order:-1}
+#theme:hover{transform:none}
+body[data-drift] #copy {opacity:0}
+body[data-drift] canvas {cursor:default}
+body[data-drift] #transport {
+  display:flex;align-items:center;position:absolute;bottom:max(var(--inset),env(safe-area-inset-bottom));
+  left:50%;width:min(580px,91%);transform:translateX(-50%);gap:15px;
+  font-variant-numeric:tabular-nums;font-size:13px;font-weight:500
+}
+#transport span{min-width:2.2em;text-align:center;opacity:.82}
+#rail{position:relative;flex:1;min-width:0;height:44px;display:grid;align-items:center}
+#seek{appearance:none;position:absolute;inset:0;margin:0;width:100%;height:44px;cursor:pointer;color:inherit;touch-action:none;
+ background:linear-gradient(to right,currentColor var(--progress,0%),color-mix(in srgb,currentColor 22%,transparent) 0) center /100% 2px no-repeat}
+#seek::-webkit-slider-thumb{appearance:none;background:currentColor;height:10px;width:10px;border-radius:50%}
+#seek::-moz-range-thumb{border:none;background:currentColor;height:10px;width:10px;border-radius:50%}
+#skip,#restart,#replay{display:flex;align-items:center;justify-content:center;gap:8px;height:44px;font:540 14px Space,system-ui}
+#restart{width:40px}
+#skip,#replay{border:1px solid color-mix(in srgb,currentColor 32%,transparent);border-radius:28px;padding:0 18px}
+#skip:hover,#replay:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+:is(#skip,#restart,#replay) svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#hint {position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+@media(max-aspect-ratio:1/1){
+ footer{gap:14px}
+}
+@media(max-width:550px),(max-height:500px){
+ body[data-drift] #transport{gap:8px;bottom:max(2.5vh,env(safe-area-inset-bottom))}
+ #skip,#replay{padding:0 12px;height:40px;font-size:13px}
+ #restart{width:32px}
+ #automatic{font-size:12px;padding:4px}
+ #theme{font-size:13px;gap:7px;padding:0 12px}
+ #hint{display:none}
+}
+
+#transport,body[data-drift] footer{display:none}
 </style>
 </head>
 <body>
@@ -65,6 +120,16 @@ p{margin-top:.67vw;font-weight:380;font-size:min(2.24vw,4.55vh);line-height:1.35
 <main>
 <canvas aria-hidden="true"></canvas>
 <div id="copy"><h1 aria-label="PlumaByte">PlumaByte</h1><p>Light software. Big impact.</p></div>
+<div id="transport" aria-label="Intro controls" role="group">
+  <button id="restart" aria-label="Restart intro" title="Restart intro"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.2 7M3 4v7h7"/></svg></button>
+  <span id="elapsed">0:00</span>
+  <div id="rail">
+    <input type="range" min="0" max="9" step=".01" value="0" id="seek" aria-label="Intro timeline">
+  </div>
+  <span>0:09</span>
+  <button id="skip">Skip<svg viewBox="0 0 24 24"><path d="m5 5 9 7-9 7ZM19 5v14"/></svg></button>
+</div>
+
 <header>
 <svg id="mark" viewBox="0 0 66 54" fill="currentColor" aria-hidden="true">
 <path d="M1 52C6 32 19 9 49 9c-1 8-6 13-16 18l11-2c-6 11-19 14-29 14C24 27 31 23 37 19 22 25 11 38 3 53Z"/>
@@ -72,7 +137,7 @@ p{margin-top:.67vw;font-weight:380;font-size:min(2.24vw,4.55vh);line-height:1.35
 </svg>
 <div id="controls">
 <button class="ctrl" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">
-      <svg class="line moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+      <span id="mode"></span><svg class="line moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
       <svg class="line sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
     </button>
 <button class="ctrl" id="motion" aria-label="Pause motion" title="Pause motion">
@@ -80,7 +145,7 @@ p{margin-top:.67vw;font-weight:380;font-size:min(2.24vw,4.55vh);line-height:1.35
 <button class="ctrl" id="full" aria-label="Fullscreen" title="Fullscreen"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path id="expand" d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg></button>
 </div>
 </header>
-<footer><div id="hint"><svg viewBox="0 0 18 26" fill="none" stroke="currentColor" stroke-width="1.55"><rect x="1" y="1" width="16" height="24" rx="8"/><path stroke-linecap="round" d="M9 6v4"/></svg><i id="desktop">Move &amp; click</i><i id="mobile">Touch &amp; drag</i></div>
+<footer><button id="replay" title="Replay intro"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.2 7M3 4v7h7"/></svg>Replay</button><div id="hint"><svg viewBox="0 0 18 26" fill="none" stroke="currentColor" stroke-width="1.55"><rect x="1" y="1" width="16" height="24" rx="8"/><path stroke-linecap="round" d="M9 6v4"/></svg><i id="desktop">Move &amp; click</i><i id="mobile">Touch &amp; drag</i></div>
 <button id="automatic" hidden>Use device theme</button></footer>
 </main>
 <script>

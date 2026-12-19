@@ -26,6 +26,13 @@ test("Entrada principal oferece Cream e Petrol sem iluminação, catálogo ou co
   assert.doesNotMatch(site, /swatches|TidyDrop|FocusTick|HueKit|Our apps|Pearl/);
 });
 
+test("Drift é a única abertura e mantém os controles de reprodução", () => {
+  assert.ok(site.includes(read("website/drift.js")));
+  assert.ok(/<input(?=[^>]*id="seek")(?=[^>]*max="9")/.test(site));
+  for (const id of ["restart", "skip", "replay", "motion"]) assert.ok(site.includes('id="'+id+'"'));
+  assert.doesNotMatch(site, /<select|id="films?"|paperBird|plumabyte\.motion\./);
+});
+
 test("HTML autônomo tem código válido, fontes incorporadas e licenças", () => {
   assert.doesNotMatch(site, /@[A-Z]+@|(?:src|href)=["']https?:|url\(["']?https?:/i);
   assert.equal(site.match(/data:font\/woff2;base64,/g)?.length, 2);

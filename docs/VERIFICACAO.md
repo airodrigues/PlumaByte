@@ -13,6 +13,8 @@ A suíte confere a montagem, os temas Cream e Petrol sem Aurora ou catálogo, a 
 
 ## Revisão no navegador após mudanças visuais
 
+Em um perfil novo, verifique os nove segundos da Drift e a ausência do seletor de animações. Teste a pausa, a linha do tempo e Skip. Depois de concluir ou pular, recarregue e confira a assinatura interativa. Replay deve reiniciar a queda. A chave `plumabyte.drift.seen.v1` é independente da preferência de tema.
+
 1. Abra [o HTML principal](../website/dist/index.html) com a rede desligada. Confira o nome, o slogan, o símbolo e a ausência do comparador.
    Teste o botão de tema, recarregue e confira a persistência. Retome o modo automático com “Use device theme”.
 2. Em janela ampla, confira texto à esquerda e pena à direita. Em tela estreita, confira pena acima do texto, sem cortes nem sobreposição com os controles.

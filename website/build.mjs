@@ -10,7 +10,7 @@ const sources = {
   "@OFLSPACE@": read(fonts + "OFL-Space-Grotesk.txt"),
   "@OFL@": read(fonts + "OFL-Plus-Jakarta-Sans.txt"),
   "@THEME@": read("theme.js"),
-  "@ART@": read("feather.js"),
+  "@ART@": read("drift.js") + "\n" + read("feather.js"),
 };
 
 let html = read("page.html");

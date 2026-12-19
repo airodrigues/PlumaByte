@@ -195,11 +195,11 @@ function brush(e) {
   }
 }
 canvas.onpointermove = (e) => {
-  if (!paused && e.isPrimary) brush(e);
+  if (!inIntro() && !paused && e.isPrimary) brush(e);
 };
 canvas.onpointerdown = (e) => {
   if (!e.isPrimary || e.button !== 0) return;
-  if (paused) return;
+  if (inIntro() || paused) return;
   canvas.setPointerCapture(e.pointerId);
   setPointer(e);
   pt.down = true;
@@ -220,7 +220,7 @@ canvas.onpointercancel = () => {
 };
 window.addEventListener("keydown", (e) => {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
-  if (e.code === "Space" && e.target.tagName !== "BUTTON") {
+  if (e.code === "Space" && !e.target.matches("button,input")) {
     e.preventDefault();
     toggle();
   }
@@ -563,6 +563,7 @@ function render(ms) {
     wake();
     return;
   }
+  if (inIntro() && renderIntro(ms)) return;
   const dt = previous ? min(0.07, (ms - previous) / 1000) : 0.016;
   previous = ms;
   if (!paused) {
@@ -691,4 +692,5 @@ connectTheme(find("#theme"), find("#automatic"), () => {
     document.body.dataset.theme === "Petrol" ? "#394446" : "#f6f3e9";
   wake();
 });
+startIntro();
 resize();
