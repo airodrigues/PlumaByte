@@ -229,7 +229,8 @@ Alexandre autorizou a publicação privada. O remoto `origin` aponta para [airod
 
 - **Implementado** — Alexandre autorizou preparar a integração e enviar a configuração para a main. O arquivo `wrangler.jsonc` na raiz aponta para o Worker existente `plumabyte`, com data de compatibilidade `2026-01-01` e arquivos estáticos em `./website/dist`. O README registra os comandos do painel.
 - **Conferido** — Build executado a partir da raiz sem mudar o HTML, gerador em modo de verificação, 15 testes aprovados e simulação com Wrangler 4.176.0. Apenas `index.html` foi identificado para envio. Verificada a disponibilidade de `wrangler preview` sem criar prévia.
-- **Pendente** — Alexandre fará a conexão no painel. Conferir o primeiro build automático e os dois domínios após a ativação. A preparação não altera DNS nem executa deploy.
+- **Conexão** — Alexandre conectou `airodrigues/PlumaByte` ao Worker `plumabyte`. O painel confirmou builds habilitados na `main`, com `node website/build.mjs` e `npx wrangler deploy` na raiz do repositório.
+- **Validação** — Este commit de documentação dispara o primeiro build automático sem alterar o site. Conferir o resultado no GitHub, a versão ativa no Workers e o HTML servido por `plumabyte.com` e `plumabyte.app`.
 
 ## Próximo passo sugerido
 
