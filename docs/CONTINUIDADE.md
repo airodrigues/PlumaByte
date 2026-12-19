@@ -168,6 +168,12 @@ Na galeria, Cream usa texto #121212 e mantém o progresso #394446. Os botões de
 
 Alexandre autorizou a publicação privada. O remoto `origin` aponta para [airodrigues/PlumaByte](https://github.com/airodrigues/PlumaByte). A visibilidade privada foi confirmada antes do envio. A pasta `/Apps/`, incluindo Zerup, fica fora do Git da PlumaByte. A regra foi conferida com `git check-ignore` e o histórico da main não contém essa pasta. O deploy no Workers continua independente.
 
+## Drift oficial · 19/12/2026
+
+- **Aceite e implementação** — Alexandre aprovou Drift no celular. Commit 6ba1ec5 na main. A abertura de 9 s toca na primeira visita por domínio, com Replay, Skip, pausa, linha do tempo e redução de movimento. Cream e Petrol seguem o aparelho e mantêm a preferência manual. Sem seletor de animações ou catálogo.
+- **Conferido** — 15 testes passaram. Chrome local em 390×844 e 1280×768, com pausa, busca, tema salvo, retorno ao automático, interação, pulo, repetição e movimento reduzido.
+- **Publicado** — Worker plumabyte a 100% na versão 461a3e1a-592b-42d8-9f6c-299b175ea2c2. Anterior 4104562b-cd1c-4490-ac57-e74336d25f57. Apenas website/dist/index.html. Prévia e workers.dev iguais ao HTML gerado. Os dois domínios responderam HTTP 200 com a Drift e a única diferença foi o script do Cloudflare Insights (367 bytes). Próxima conferência em aparelho físico na produção.
+
 ## Próximo passo sugerido
 
 Conferir a versão publicada em aparelho físico. O catálogo fictício e o Design System permanecem locais.

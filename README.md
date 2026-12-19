@@ -24,6 +24,8 @@ Mova o ponteiro sobre a pena e o nome. Clique ou toque para dispersar os pixels.
 
 A captura acima é do comparador histórico com Aurora. O seletor no rodapé só aparece no estudo.
 
+A abertura [Drift](website/drift.js) dura nove segundos e toca na primeira visita em cada domínio. Use Replay para repetir e Skip para pular. Quem prefere movimento reduzido entra direto na assinatura estática.
+
 ## Trabalhar no site
 
 Edite [website/page.html](website/page.html) e [website/feather.js](website/feather.js). O primeiro contém o HTML e o CSS. O segundo desenha a pena em Canvas 2D transparente sobre o fundo uniforme do CSS e controla a interação. Para gerar e testar, use Node.js com suporte a `node --test`. A montagem foi verificada no Node.js 26.13.0 e usa apenas módulos nativos.
