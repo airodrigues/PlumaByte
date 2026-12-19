@@ -174,6 +174,12 @@ Alexandre autorizou a publicação privada. O remoto `origin` aponta para [airod
 - **Conferido** — 15 testes passaram. Chrome local em 390×844 e 1280×768, com pausa, busca, tema salvo, retorno ao automático, interação, pulo, repetição e movimento reduzido.
 - **Publicado** — Worker plumabyte a 100% na versão 461a3e1a-592b-42d8-9f6c-299b175ea2c2. Anterior 4104562b-cd1c-4490-ac57-e74336d25f57. Apenas website/dist/index.html. Prévia e workers.dev iguais ao HTML gerado. Os dois domínios responderam HTTP 200 com a Drift e a única diferença foi o script do Cloudflare Insights (367 bytes). Próxima conferência em aparelho físico na produção.
 
+## Botão de tema da Drift
+
+- **Implementado e aprovado** — O botão mostra o destino da troca, Light em Petrol e Dark em Cream. As preferências salvas continuam válidas. Em telas estreitas permanece apenas o ícone.
+- **Conferido** — Gerador atualizado, 15 testes passaram. Chrome em 1280 e 390 px com ícone, dica e nome acessível coerentes nos dois temas.
+- **Publicado** — Commit 8cbade6 na main, Worker plumabyte a 100% na versão 3705ee16-1899-42ab-b055-d3a05118e7bc. Verificados HTTP 200 e alternância Light → Dark → Light no Chrome em plumabyte.com e plumabyte.app. O HTML confere com o local, exceto pelo beacon do Cloudflare Insights.
+
 ## Próximo passo sugerido
 
 Conferir a versão publicada em aparelho físico. O catálogo fictício e o Design System permanecem locais.
