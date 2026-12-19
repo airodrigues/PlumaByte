@@ -4,7 +4,20 @@
 
 **Cream e Petrol** — página oficial publicada com fundo uniforme e pluma interativa. Funciona offline. O [repositório privado da PlumaByte](https://github.com/airodrigues/PlumaByte) reúne o site, o Design System, o acervo e os estudos. A pasta local `Apps/` é ignorada porque cada aplicativo tem seu próprio repositório.
 
-[plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O Worker `plumabyte` serve apenas a saída de `website/dist/`. Na integração do GitHub com o Workers, mantenha `main` como branch de produção, `node website/build.mjs` como comando de build e `./website/dist` como diretório de arquivos públicos. Os estudos em `experiments/` ficam no repositório privado.
+[plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O [wrangler.jsonc](wrangler.jsonc) define o Worker `plumabyte` e limita os arquivos públicos a `./website/dist`. Os estudos em `experiments/` ficam no repositório privado.
+
+## Integração com Workers Builds
+
+Conecte o repositório ao Worker existente. Use a raiz do repositório como diretório de trabalho.
+
+| Campo | Valor |
+| --- | --- |
+| Production branch | `main` |
+| Build command | `node website/build.mjs` |
+| Deploy command | `npx wrangler deploy` |
+| Preview command | `npx wrangler preview` |
+
+Após a ativação, o envio para `main` dispara a publicação. Com prévias habilitadas, outras branches geram prévias separadas. Confira o primeiro build no painel antes de considerar a integração validada.
 
 ## Abrir agora
 

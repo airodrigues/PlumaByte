@@ -225,6 +225,12 @@ Alexandre autorizou a publicação privada. O remoto `origin` aponta para [airod
 - Os geradores dos estudos e os 15 testes passaram. Não houve alteração em website. O último deploy verificado antes do envio servia apenas website/dist/index.html. Nos dois domínios a raiz retornou 200 e as páginas de Design System e Motion retornaram 404.
 - A integração automática com o Workers depende da configuração no painel. Manter website/dist como único diretório de arquivos públicos.
 
+## Preparação do Workers Builds
+
+- **Implementado** — Alexandre autorizou preparar a integração e enviar a configuração para a main. O arquivo `wrangler.jsonc` na raiz aponta para o Worker existente `plumabyte`, com data de compatibilidade `2026-01-01` e arquivos estáticos em `./website/dist`. O README registra os comandos do painel.
+- **Conferido** — Build executado a partir da raiz sem mudar o HTML, gerador em modo de verificação, 15 testes aprovados e simulação com Wrangler 4.176.0. Apenas `index.html` foi identificado para envio. Verificada a disponibilidade de `wrangler preview` sem criar prévia.
+- **Pendente** — Alexandre fará a conexão no painel. Conferir o primeiro build automático e os dois domínios após a ativação. A preparação não altera DNS nem executa deploy.
+
 ## Próximo passo sugerido
 
 Avaliar a v2 no celular antes de migrar algum app. O catálogo fictício e o Design System permanecem fora do site público.
