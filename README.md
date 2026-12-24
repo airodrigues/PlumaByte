@@ -1,29 +1,18 @@
 # PlumaByte
 
-*Light software. Big impact.*
+A pluma da PlumaByte reage ao ponteiro e se desfaz em partículas ao toque. A página acompanha o tema do dispositivo e respeita a preferência por menos movimento.
 
-**Cream e Petrol** — página oficial publicada com fundo uniforme e pluma interativa. Funciona offline. O [repositório privado da PlumaByte](https://github.com/airodrigues/PlumaByte) reúne o site, o Design System, o acervo e os estudos. A pasta local `Apps/` é ignorada porque cada aplicativo tem seu próprio repositório.
+[Visitar o site](https://plumabyte.com/) · [Identidade visual](brand/README.md) · [Galeria de estudos](experiments/README.md)
 
-[plumabyte.com](https://plumabyte.com/) · [plumabyte.app](https://plumabyte.app/) · O [wrangler.jsonc](wrangler.jsonc) define o Worker `plumabyte` e limita os arquivos públicos a `./website/dist`. Os estudos em `experiments/` ficam no repositório privado.
+## Da ilustração à página
 
-## Integração com Workers Builds
+A versão Cream e Petrol combina o [layout em HTML e CSS](website/page.html) com a [pluma em Canvas 2D](website/feather.js). O [gerador](website/build.mjs) reúne os scripts, as fontes e as licenças em um único HTML que abre offline.
 
-Conecte o repositório ao Worker existente. Use a raiz do repositório como diretório de trabalho.
-
-| Campo | Valor |
-| --- | --- |
-| Production branch | `main` |
-| Build command | `node website/build.mjs` |
-| Deploy command | `npx wrangler deploy` |
-| Preview command | `npx wrangler preview` |
-
-Após a ativação, o envio para `main` dispara a publicação. Com prévias habilitadas, outras branches geram prévias separadas. Confira o primeiro build no painel antes de considerar a integração validada.
+O [Worker](wrangler.jsonc) serve apenas os arquivos em `website/dist` nos domínios [plumabyte.com](https://plumabyte.com/) e [plumabyte.app](https://plumabyte.app/). Os estudos de design ficam em [experiments](experiments/).
 
 ## Abrir agora
 
 [Design System v2](experiments/design-system/index.html) · [Versão anterior](experiments/design-system-v1/index.html) · [Referência do Rachaí](experiments/rachai/index.html)
-
-No Codex, abra a pasta `D:\IA\PlumaByte` como projeto. Comece por [Estado e próximos passos](docs/CONTINUIDADE.md).
 
 No Windows, abra [website/dist/index.html](website/dist/index.html) no navegador. Também é possível executar na raiz do repositório, pelo PowerShell,
 
@@ -53,6 +42,19 @@ git status --short
 
 O [gerador](website/build.mjs) incorpora código, fontes e licenças em um único HTML. Inclua o `website/dist/index.html` atualizado no mesmo commit dos fontes. Para detectar diferenças sem escrever arquivos, use `node website/build.mjs --check`. O navegador abre o HTML já pronto sem Node.js, servidor ou instalação de pacotes.
 
+## Integração com Workers Builds
+
+Conecte o repositório ao Worker existente. Use a raiz do repositório como diretório de trabalho.
+
+| Campo | Valor |
+| --- | --- |
+| Production branch | `main` |
+| Build command | `node website/build.mjs` |
+| Deploy command | `npx wrangler deploy` |
+| Preview command | `npx wrangler preview` |
+
+Após a ativação, o envio para `main` dispara a publicação. Com prévias habilitadas, outras branches geram prévias separadas. Confira o primeiro build no painel antes de considerar a integração validada.
+
 ## Referências
 
 - [Acervo gráfico local](brand/kit/index.html) · [Mapa visual](brand/kit/midia/identidade.png) · [Estúdio de capturas para lojas](brand/kit/studio.html)
@@ -60,3 +62,7 @@ O [gerador](website/build.mjs) incorpora código, fontes e licenças em um únic
 - [Identidade visual, símbolo e fontes](brand/README.md)
 - [Galerias e histórico de estudos](experiments/README.md)
 - [Testes e revisão visual](docs/VERIFICACAO.md)
+
+---
+
+[Mais projetos de Alexandre Iglesias Rodrigues](https://github.com/airodrigues)
