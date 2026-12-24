@@ -1,5 +1,9 @@
 # ![PlumaByte](./.github/capa.jpg)
 
+<p align="center">
+  <a href="https://plumabyte.com/"><img src="./.github/botao.svg" alt="Visitar o site" width="168"></a>
+</p>
+
 A pluma da PlumaByte reage ao ponteiro e se desfaz em partículas ao toque. A página acompanha o tema do dispositivo e respeita a preferência por menos movimento.
 
 [Visitar o site](https://plumabyte.com/) · [Identidade visual](brand/README.md) · [Galeria de estudos](experiments/README.md)
