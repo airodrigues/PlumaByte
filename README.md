@@ -1,4 +1,4 @@
-# PlumaByte
+# ![PlumaByte](./.github/capa.jpg)
 
 A pluma da PlumaByte reage ao ponteiro e se desfaz em partículas ao toque. A página acompanha o tema do dispositivo e respeita a preferência por menos movimento.
 
